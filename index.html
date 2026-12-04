@@ -20,10 +20,15 @@ h1{font-size:40px;line-height:1.05;margin:0 0 18px}
 h2{font-size:28px;margin:28px 0 12px}
 .cats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:8px}
 .cats button{min-height:72px;font-family:inherit;font-weight:700;font-size:22px;line-height:1.15;border:0;border-radius:18px;background:var(--card);color:var(--fg);box-shadow:0 0 0 2px var(--line) inset;padding:12px}
+.cats button:last-child:nth-child(odd){grid-column:1/-1}
 .cats button[aria-pressed=true]{background:var(--sky);color:#fff;box-shadow:none}
 ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}
 .item{display:flex;align-items:center;gap:14px;width:100%;min-height:80px;border:0;border-radius:18px;padding:14px 18px;background:var(--sun);color:var(--sunfg);font-family:inherit;font-weight:700;font-size:24px;line-height:1.15;text-align:left;text-decoration:none}
 .item[aria-current=true]{outline:4px solid var(--sky);outline-offset:3px}
+.item small{display:block;font-weight:400;font-size:17px;margin-top:4px}
+.item.libro{flex-direction:column;align-items:flex-start;justify-content:center}
+.item.volver{background:var(--card);color:var(--fg);box-shadow:0 0 0 2px var(--line) inset;min-height:64px;font-size:22px}
+.item.parte{font-size:20px;min-height:64px}
 .vacio{color:var(--muted);font-size:20px}
 .bar{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:2px solid var(--line);padding:12px 16px max(12px,env(safe-area-inset-bottom))}
 .bar .now{max-width:720px;margin:0 auto 10px;font-weight:700;font-size:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -64,40 +69,60 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
 <script>
 (function(){
   var $=function(i){return document.getElementById(i)};
-  var aud=$("aud"),vid=$("vid"),DATA=null,cat=0,cur=-1,rate=1,sleepT=null,sleepMin=0;
+  var aud=$("aud"),vid=$("vid"),DATA=null,cat=0,book=-1,cur=-1,rate=1,sleepT=null,sleepMin=0;
   function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
   function say(t){$("aviso").textContent="";setTimeout(function(){$("aviso").textContent=t},50)}
-  function media(){return cur>=0&&items()[cur]&&/^video\//.test(items()[cur].archivo||"")?vid:aud}
-  function items(){return DATA?DATA.categorias[cat].items:[]}
+  function C(){return DATA.categorias[cat]}
+  function B(){return book>=0?C().items[book]:null}
+  function items(){return DATA?(B()?B().partes:C().items):[]}
+  function isVid(x){return x&&/(^video\/|\.mp4$|\.mov$)/i.test(x.archivo||"")}
+  function media(){return isVid(items()[cur])?vid:aud}
   fetch("medios.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){DATA=d;var c=+store("noemi-cat");if(c>=0&&c<d.categorias.length)cat=c;cats();lista()}).catch(function(){$("lista").innerHTML='<li class="vacio">No se pudo cargar la lista. Revisa el internet.</li>'});
   function cats(){$("cats").innerHTML=DATA.categorias.map(function(c,i){return '<button type="button" aria-pressed="'+(i===cat)+'" data-i="'+i+'">'+esc(c.nombre)+'</button>'}).join("")}
-  $("cats").onclick=function(e){var b=e.target.closest("button");if(!b)return;cat=+b.dataset.i;store("noemi-cat",cat);cur=-1;cats();lista();$("cat-t").focus()};
+  $("cats").onclick=function(e){var b=e.target.closest("button");if(!b)return;cat=+b.dataset.i;book=-1;store("noemi-cat",cat);cats();lista();$("cat-t").focus()};
   function lista(){
-    var c=DATA.categorias[cat];$("cat-t").textContent=c.nombre;$("cat-t").tabIndex=-1;
+    var c=C(),bk=B();$("cat-t").tabIndex=-1;
+    if(bk){
+      $("cat-t").textContent=bk.titulo;
+      $("lista").innerHTML='<li><button type="button" class="item volver" id="volver">‹ Volver a '+esc(c.nombre)+'</button></li>'+
+        bk.partes.map(function(x,i){return '<li><button type="button" class="item parte" data-i="'+i+'"'+(i===cur?' aria-current="true"':'')+'>'+esc(x.titulo)+'</button></li>'}).join("");
+      return;
+    }
+    $("cat-t").textContent=c.nombre;
     $("lista").innerHTML=c.items.length?c.items.map(function(x,i){
-      return x.enlace?'<li><a class="item" href="'+esc(x.enlace)+'" target="_blank" rel="noopener">'+esc(x.titulo)+'<span class="sr"> (abre otra app; para regresar, toca «Volver» arriba a la izquierda)</span></a></li>'
-                     :'<li><button type="button" class="item" data-i="'+i+'"'+(i===cur?' aria-current="true"':'')+'>'+esc(x.titulo)+'</button></li>'}).join("")
+      if(x.enlace)return '<li><a class="item" href="'+esc(x.enlace)+'" target="_blank" rel="noopener">'+esc(x.titulo)+'<span class="sr"> (abre otra app; para regresar, toca «Volver» arriba a la izquierda)</span></a></li>';
+      if(x.partes)return '<li><button type="button" class="item libro" data-b="'+i+'">'+esc(x.titulo)+(x.autor?'<small>'+esc(x.autor)+' · '+x.partes.length+' partes</small>':'')+'</button></li>';
+      return '<li><button type="button" class="item" data-i="'+i+'"'+(i===cur?' aria-current="true"':'')+'>'+esc(x.titulo)+'</button></li>'}).join("")
       :'<li class="vacio">Todavía no hay nada aquí.</li>';
   }
-  $("lista").onclick=function(e){var b=e.target.closest("button.item");if(b)abrir(+b.dataset.i,true)};
+  $("lista").onclick=function(e){
+    var b=e.target.closest("button.item");if(!b)return;
+    if(b.id==="volver"){var ob=book;book=-1;lista();var t=document.querySelector('[data-b="'+ob+'"]');if(t)t.focus();return}
+    if(b.dataset.b!=null){book=+b.dataset.b;var k=+store("noemi-libro:"+B().titulo)||0;lista();abrir(k,true);$("cat-t").focus();return}
+    abrir(+b.dataset.i,true);
+  };
   function abrir(i,go){
     var L=items();if(i<0||i>=L.length)return;
-    while(L[i]&&L[i].enlace){i++;} if(!L[i])return;
+    while(L[i]&&(L[i].enlace||L[i].partes)){i++;} if(!L[i])return;
     aud.pause();vid.pause();cur=i;var x=L[i],m=media();
     vid.hidden=m!==vid;m.src=x.archivo;m.playbackRate=rate;
+    if(B())store("noemi-libro:"+B().titulo,i);
     var pos=+store("noemi-pos:"+x.archivo)||0;
     m.onloadedmetadata=function(){if(pos>5&&pos<m.duration-5)m.currentTime=pos};
-    $("now").textContent=x.titulo;lista();
-    if("mediaSession" in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:x.titulo,artist:"Mi librería",album:DATA.categorias[cat].nombre})}
+    $("now").textContent=(B()?B().titulo+" · ":"")+x.titulo;
+    document.querySelectorAll('#lista [aria-current]').forEach(function(n){n.removeAttribute('aria-current')});
+    var nb=document.querySelector('#lista [data-i="'+i+'"]');if(nb)nb.setAttribute('aria-current','true');
+    if("mediaSession" in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:x.titulo,artist:B()?(B().autor||""):"Mi librería",album:B()?B().titulo:C().nombre})}
     if(go)m.play().catch(function(){});
   }
   function playing(){var m=media();return !m.paused&&!m.ended}
-  function tog(){var m=media();if(cur<0){abrir(0,true);return}if(m.paused)m.play();else m.pause()}
-  function upd(){var p=playing();$("play").textContent=p?"Pausa":"Reproducir"}
+  function tog(){var m=media();if(cur<0||!m.src){abrir(0,true);return}if(m.paused)m.play();else m.pause()}
+  function upd(){$("play").textContent=playing()?"Pausa":"Reproducir"}
   [aud,vid].forEach(function(m){
     m.addEventListener("play",upd);m.addEventListener("pause",function(){upd();save()});
     m.addEventListener("ended",function(){var x=items()[cur];if(x)store("noemi-pos:"+x.archivo,0);abrir(cur+1,true)});
     m.addEventListener("timeupdate",function(){if(Math.floor(m.currentTime)%5===0)save()});
+    m.addEventListener("error",function(){if(m.src)say("No se pudo reproducir. Revisa el internet.")});
   });
   function save(){var x=items()[cur];if(x&&x.archivo)store("noemi-pos:"+x.archivo,media().currentTime)}
   $("play").onclick=tog;
