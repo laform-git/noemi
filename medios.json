@@ -1,8 +1,28 @@
 {
   "categorias": [
-    { "nombre": "Cuentos", "items": [] },
-    { "nombre": "Música", "items": [] },
-    { "nombre": "Fe", "items": [] },
-    { "nombre": "Mensajes de la familia", "items": [] }
+    {
+      "nombre": "Cuentos",
+      "items": []
+    },
+    {
+      "nombre": "Música",
+      "items": []
+    },
+    {
+      "nombre": "Fe",
+      "items": []
+    },
+    {
+      "nombre": "Podcasts",
+      "items": []
+    },
+    {
+      "nombre": "Videos",
+      "items": []
+    },
+    {
+      "nombre": "Mensajes de la familia",
+      "items": []
+    }
   ]
 }

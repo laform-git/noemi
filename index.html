@@ -75,7 +75,7 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
   function lista(){
     var c=DATA.categorias[cat];$("cat-t").textContent=c.nombre;$("cat-t").tabIndex=-1;
     $("lista").innerHTML=c.items.length?c.items.map(function(x,i){
-      return x.enlace?'<li><a class="item" href="'+esc(x.enlace)+'" target="_blank" rel="noopener">'+esc(x.titulo)+'<span class="sr"> (abre otra app)</span></a></li>'
+      return x.enlace?'<li><a class="item" href="'+esc(x.enlace)+'" target="_blank" rel="noopener">'+esc(x.titulo)+'<span class="sr"> (abre otra app; para regresar, toca «Volver» arriba a la izquierda)</span></a></li>'
                      :'<li><button type="button" class="item" data-i="'+i+'"'+(i===cur?' aria-current="true"':'')+'>'+esc(x.titulo)+'</button></li>'}).join("")
       :'<li class="vacio">Todavía no hay nada aquí.</li>';
   }
