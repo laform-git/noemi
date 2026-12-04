@@ -10802,6 +10802,161 @@
    ]
   },
   {
+   "nombre": "Música",
+   "items": [
+    {
+     "titulo": "Piano",
+     "enlaces": [
+      {
+       "titulo": "Ludovico Einaudi: piano solo",
+       "enlace": "https://www.youtube.com/playlist?list=PL9rRqI6iklCUsTRhDw9AbQH4S1RLUGmBX"
+      },
+      {
+       "titulo": "Ludovico Einaudi: Divenire",
+       "enlace": "https://www.youtube.com/playlist?list=PL9rRqI6iklCVX4FKlnHzCjTEBE-sOp6C3"
+      },
+      {
+       "titulo": "Ludovico Einaudi: Underwater",
+       "enlace": "https://www.youtube.com/playlist?list=PL9rRqI6iklCWMaNQk8Z-iea2AZwTwKcpo"
+      },
+      {
+       "titulo": "Ludovico Einaudi: Elements en vivo",
+       "enlace": "https://www.youtube.com/playlist?list=PL9rRqI6iklCXn3krIrQliP2XyATMylC_L"
+      },
+      {
+       "titulo": "Lo mejor de Ludovico Einaudi en vivo",
+       "enlace": "https://www.youtube.com/playlist?list=PL9rRqI6iklCV8FC3XtSKItQzEOLZxtXSn"
+      },
+      {
+       "titulo": "Piano solo: grandes compositores",
+       "enlace": "https://www.youtube.com/playlist?list=PLcGkkXtask_dHvwh2bFXZp5m_XiPB2YnZ"
+      }
+     ]
+    },
+    {
+     "titulo": "Coros",
+     "enlaces": [
+      {
+       "titulo": "Coro del King's College: lo mejor",
+       "enlace": "https://www.youtube.com/playlist?list=PL2LnIk0_D3caSMEte_78Dgu0D8NIsbVEc"
+      },
+      {
+       "titulo": "Coro del King's College: música coral favorita",
+       "enlace": "https://www.youtube.com/playlist?list=PL2LnIk0_D3cYyWBUHFV3NK0wr-Pvp8Zz_"
+      },
+      {
+       "titulo": "VOCES8: momentos sin tiempo",
+       "enlace": "https://www.youtube.com/playlist?list=PL2tFLT5qytwR7yaNJBclPcX94rkpOpeHr"
+      },
+      {
+       "titulo": "VOCES8: Shall We Gather",
+       "enlace": "https://www.youtube.com/playlist?list=PL2tFLT5qytwSdIgTNm_RNZ45QKiMHRuDz"
+      },
+      {
+       "titulo": "Música sacra: Musica Sancta Ensemble",
+       "enlace": "https://www.youtube.com/playlist?list=PLcGkkXtask_cLi3MzdhVMowc9l5Zc8u3d"
+      }
+     ]
+    },
+    {
+     "titulo": "Música clásica",
+     "enlaces": [
+      {
+       "titulo": "Las piezas clásicas más famosas",
+       "enlace": "https://www.youtube.com/playlist?list=PLcGkkXtask_eI44NtdwwcJ2Zxh1miU9Qh"
+      },
+      {
+       "titulo": "Mozart: sinfonías",
+       "enlace": "https://www.youtube.com/playlist?list=PLcGkkXtask_fghbI0Edu-ZmsfgO8dh09I"
+      },
+      {
+       "titulo": "Beethoven: sinfonías",
+       "enlace": "https://www.youtube.com/playlist?list=PLcGkkXtask_cELKtgso7LBE3BsMicZmUo"
+      },
+      {
+       "titulo": "Lo mejor de Händel",
+       "enlace": "https://www.youtube.com/playlist?list=PLcGkkXtask_chym1kMKdNV83Vp1ymObXQ"
+      },
+      {
+       "titulo": "Música de ballet",
+       "enlace": "https://www.youtube.com/playlist?list=PLcGkkXtask_cwevW6zbEJlYcvkHPNcBE-"
+      },
+      {
+       "titulo": "Chaikovski",
+       "enlace": "https://www.youtube.com/playlist?list=PLcGkkXtask_dauqnyO7Z71G7M-f3jU7xK"
+      },
+      {
+       "titulo": "Clásica rápida y alegre, para moverte",
+       "enlace": "https://www.youtube.com/playlist?list=PLcGkkXtask_djh9pNleoB0amq0ocsUTXk"
+      },
+      {
+       "titulo": "El violonchelo",
+       "enlace": "https://www.youtube.com/playlist?list=PLcGkkXtask_frtJic8pTEKlBLsdXCgJ1k"
+      },
+      {
+       "titulo": "La flauta",
+       "enlace": "https://www.youtube.com/playlist?list=PLcGkkXtask_e_o4Kou_SHaRIknQrmzWlw"
+      }
+     ]
+    },
+    {
+     "titulo": "Jazz",
+     "enlaces": [
+      {
+       "titulo": "Lo mejor de Ella Fitzgerald",
+       "enlace": "https://www.youtube.com/playlist?list=PLXjwATHtb4CFkavUmzNf5t5x_FDn3ywa5"
+      },
+      {
+       "titulo": "Lo mejor de Diana Krall",
+       "enlace": "https://www.youtube.com/playlist?list=PLXjwATHtb4CHsH4abCAsIPEYnotaqVe25"
+      },
+      {
+       "titulo": "Bossa nova",
+       "enlace": "https://www.youtube.com/playlist?list=PLXjwATHtb4CEoqiJMFnAB6gAvRxRwwFOj"
+      },
+      {
+       "titulo": "70 años de Verve: clásicos del jazz",
+       "enlace": "https://www.youtube.com/playlist?list=PLXjwATHtb4CFINUd6J7iVCnJAK2kB3RX9"
+      },
+      {
+       "titulo": "Blue Groove: jazz alegre",
+       "enlace": "https://www.youtube.com/playlist?list=PLEz_mLoNZMeSOVJm9W-L344XN75tmHQ_m"
+      }
+     ]
+    },
+    {
+     "titulo": "Navidad",
+     "enlaces": [
+      {
+       "titulo": "Villancicos del King's College",
+       "enlace": "https://www.youtube.com/playlist?list=PL2LnIk0_D3caYzedzguMlmPPvookVudG2"
+      },
+      {
+       "titulo": "Navidad con VOCES8",
+       "enlace": "https://www.youtube.com/playlist?list=PL2tFLT5qytwQWakb7whvlRBg46vOWUX-a"
+      },
+      {
+       "titulo": "Navidad con Ella y Louis",
+       "enlace": "https://www.youtube.com/playlist?list=PLXjwATHtb4CGIh6btOHUvJP8gpGuh5fGH"
+      },
+      {
+       "titulo": "Louis Armstrong: Navidad",
+       "enlace": "https://www.youtube.com/playlist?list=PLXjwATHtb4CE3-SgORacFfJLXhn3a9DzM"
+      }
+     ]
+    },
+    {
+     "titulo": "Instrumentos",
+     "enlaces": [
+      {
+       "titulo": "Los instrumentos de la orquesta sinfónica",
+       "enlace": "https://www.youtube.com/playlist?list=PLZ6TIj4tHEIuRptThLWBRv97xry6gt2We"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "nombre": "Podcasts",
    "items": [
     {
