@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mi librería</title>
+<meta name="apple-mobile-web-app-title" content="Mi librería">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#ffd23f">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#14213d;--muted:#4a5568;--sun:#ffd23f;--sunfg:#5c4400;--sky:#1d4ed8;--line:#e2e8f0;--card:#f5f7fa}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1115;--fg:#f1f3f7;--muted:#a9b1bf;--sun:#ffd23f;--sunfg:#3d2d00;--sky:#7aa2ff;--line:#2a2f3a;--card:#1a1e26}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 20px/1.45 "Atkinson Hyperlegible",Verdana,system-ui,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) 16px 200px}
+h1{font-size:40px;line-height:1.05;margin:0 0 18px}
+h2{font-size:28px;margin:28px 0 12px}
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:8px}
+.cats button{min-height:72px;font-family:inherit;font-weight:700;font-size:22px;line-height:1.15;border:0;border-radius:18px;background:var(--card);color:var(--fg);box-shadow:0 0 0 2px var(--line) inset;padding:12px}
+.cats button[aria-pressed=true]{background:var(--sky);color:#fff;box-shadow:none}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.item{display:flex;align-items:center;gap:14px;width:100%;min-height:80px;border:0;border-radius:18px;padding:14px 18px;background:var(--sun);color:var(--sunfg);font-family:inherit;font-weight:700;font-size:24px;line-height:1.15;text-align:left;text-decoration:none}
+.item[aria-current=true]{outline:4px solid var(--sky);outline-offset:3px}
+.vacio{color:var(--muted);font-size:20px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:2px solid var(--line);padding:12px 16px max(12px,env(safe-area-inset-bottom))}
+.bar .now{max-width:720px;margin:0 auto 10px;font-weight:700;font-size:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctl{max-width:720px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.ctl button{min-height:64px;border:0;border-radius:16px;background:var(--card);color:var(--fg);font-family:inherit;font-weight:700;font-size:18px;line-height:1.15;box-shadow:0 0 0 2px var(--line) inset}
+.ctl #play{background:var(--sky);color:#fff;box-shadow:none}
+.ext{max-width:720px;margin:10px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ext button{min-height:48px;border:0;border-radius:14px;background:transparent;color:var(--sky);font-family:inherit;font-weight:700;font-size:17px;line-height:1.15;box-shadow:0 0 0 2px var(--sky) inset}
+video{width:100%;border-radius:16px;background:#000;margin-top:16px}
+video[hidden],[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset:3px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Mi librería</h1>
+  <nav class="cats" id="cats" aria-label="Categorías"></nav>
+  <h2 id="cat-t"></h2>
+  <ol id="lista"></ol>
+  <video id="vid" controls playsinline hidden></video>
+</main>
+<div class="bar" role="region" aria-label="Reproductor">
+  <p class="now" id="now">Elige algo para escuchar.</p>
+  <div class="ctl">
+    <button type="button" id="prev">Anterior</button>
+    <button type="button" id="back">Atrás 15</button>
+    <button type="button" id="play">Reproducir</button>
+    <button type="button" id="next">Siguiente</button>
+  </div>
+  <div class="ext">
+    <button type="button" id="speed">Velocidad normal</button>
+    <button type="button" id="sleep">Dormir: apagado</button>
+  </div>
+</div>
+<p class="sr" id="aviso" aria-live="polite"></p>
+<audio id="aud" preload="metadata"></audio>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var aud=$("aud"),vid=$("vid"),DATA=null,cat=0,cur=-1,rate=1,sleepT=null,sleepMin=0;
+  function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+  function say(t){$("aviso").textContent="";setTimeout(function(){$("aviso").textContent=t},50)}
+  function media(){return cur>=0&&items()[cur]&&/^video\//.test(items()[cur].archivo||"")?vid:aud}
+  function items(){return DATA?DATA.categorias[cat].items:[]}
+  fetch("medios.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){DATA=d;var c=+store("noemi-cat");if(c>=0&&c<d.categorias.length)cat=c;cats();lista()}).catch(function(){$("lista").innerHTML='<li class="vacio">No se pudo cargar la lista. Revisa el internet.</li>'});
+  function cats(){$("cats").innerHTML=DATA.categorias.map(function(c,i){return '<button type="button" aria-pressed="'+(i===cat)+'" data-i="'+i+'">'+esc(c.nombre)+'</button>'}).join("")}
+  $("cats").onclick=function(e){var b=e.target.closest("button");if(!b)return;cat=+b.dataset.i;store("noemi-cat",cat);cur=-1;cats();lista();$("cat-t").focus()};
+  function lista(){
+    var c=DATA.categorias[cat];$("cat-t").textContent=c.nombre;$("cat-t").tabIndex=-1;
+    $("lista").innerHTML=c.items.length?c.items.map(function(x,i){
+      return x.enlace?'<li><a class="item" href="'+esc(x.enlace)+'" target="_blank" rel="noopener">'+esc(x.titulo)+'<span class="sr"> (abre otra app)</span></a></li>'
+                     :'<li><button type="button" class="item" data-i="'+i+'"'+(i===cur?' aria-current="true"':'')+'>'+esc(x.titulo)+'</button></li>'}).join("")
+      :'<li class="vacio">Todavía no hay nada aquí.</li>';
+  }
+  $("lista").onclick=function(e){var b=e.target.closest("button.item");if(b)abrir(+b.dataset.i,true)};
+  function abrir(i,go){
+    var L=items();if(i<0||i>=L.length)return;
+    while(L[i]&&L[i].enlace){i++;} if(!L[i])return;
+    aud.pause();vid.pause();cur=i;var x=L[i],m=media();
+    vid.hidden=m!==vid;m.src=x.archivo;m.playbackRate=rate;
+    var pos=+store("noemi-pos:"+x.archivo)||0;
+    m.onloadedmetadata=function(){if(pos>5&&pos<m.duration-5)m.currentTime=pos};
+    $("now").textContent=x.titulo;lista();
+    if("mediaSession" in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:x.titulo,artist:"Mi librería",album:DATA.categorias[cat].nombre})}
+    if(go)m.play().catch(function(){});
+  }
+  function playing(){var m=media();return !m.paused&&!m.ended}
+  function tog(){var m=media();if(cur<0){abrir(0,true);return}if(m.paused)m.play();else m.pause()}
+  function upd(){var p=playing();$("play").textContent=p?"Pausa":"Reproducir"}
+  [aud,vid].forEach(function(m){
+    m.addEventListener("play",upd);m.addEventListener("pause",function(){upd();save()});
+    m.addEventListener("ended",function(){var x=items()[cur];if(x)store("noemi-pos:"+x.archivo,0);abrir(cur+1,true)});
+    m.addEventListener("timeupdate",function(){if(Math.floor(m.currentTime)%5===0)save()});
+  });
+  function save(){var x=items()[cur];if(x&&x.archivo)store("noemi-pos:"+x.archivo,media().currentTime)}
+  $("play").onclick=tog;
+  $("next").onclick=function(){abrir(cur+1,true)};
+  $("prev").onclick=function(){var m=media();if(m.currentTime>5)m.currentTime=0;else abrir(Math.max(0,cur-1),true)};
+  $("back").onclick=function(){var m=media();m.currentTime=Math.max(0,m.currentTime-15);say("Atrás quince segundos")};
+  var RATES=[[1,"normal"],[0.8,"lenta"],[1.25,"rápida"]];
+  $("speed").onclick=function(){var k=(RATES.findIndex(function(r){return r[0]===rate})+1)%RATES.length;rate=RATES[k][0];aud.playbackRate=vid.playbackRate=rate;$("speed").textContent="Velocidad "+RATES[k][1];say("Velocidad "+RATES[k][1])};
+  var SL=[0,15,30,60];
+  $("sleep").onclick=function(){sleepMin=SL[(SL.indexOf(sleepMin)+1)%SL.length];clearTimeout(sleepT);
+    if(sleepMin){sleepT=setTimeout(function(){aud.pause();vid.pause();sleepMin=0;$("sleep").textContent="Dormir: apagado"},sleepMin*60000);$("sleep").textContent="Dormir: "+sleepMin+" minutos";say("Se apaga en "+sleepMin+" minutos")}
+    else{$("sleep").textContent="Dormir: apagado";say("Temporizador apagado")}};
+  if("mediaSession" in navigator){var ms=navigator.mediaSession;
+    ms.setActionHandler("play",function(){media().play()});ms.setActionHandler("pause",function(){media().pause()});
+    ms.setActionHandler("nexttrack",function(){abrir(cur+1,true)});ms.setActionHandler("previoustrack",function(){abrir(Math.max(0,cur-1),true)});
+    try{ms.setActionHandler("seekbackward",function(){media().currentTime=Math.max(0,media().currentTime-15)})}catch(e){}}
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+})();
+</script>
+</body>
+</html>

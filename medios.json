@@ -1,0 +1,8 @@
+{
+  "categorias": [
+    { "nombre": "Cuentos", "items": [] },
+    { "nombre": "Música", "items": [] },
+    { "nombre": "Fe", "items": [] },
+    { "nombre": "Mensajes de la familia", "items": [] }
+  ]
+}
