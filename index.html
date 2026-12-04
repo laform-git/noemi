@@ -18,6 +18,8 @@ body{margin:0;background:var(--bg);color:var(--fg);font:400 20px/1.45 "Atkinson 
 .wrap{max-width:720px;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) 16px 200px}
 h1{font-size:40px;line-height:1.05;margin:0 0 18px}
 h2{font-size:28px;margin:28px 0 12px}
+body:not(.encat) #cat-t,body:not(.encat) #lista{display:none}
+body.encat #modo,body.encat #cats,body.encat .wrap>h1{display:none}
 .atrasbar{position:sticky;top:0;z-index:5;background:var(--bg);padding:max(8px,env(safe-area-inset-top)) 0 10px;border-bottom:2px solid var(--line);margin:0 0 12px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .ruta{margin:0;font-weight:700;font-size:20px;line-height:1.25;color:var(--muted)}
 #atrasLib{display:inline-flex;align-items:center;min-height:56px;padding:8px 22px;border-radius:999px;border:3px solid var(--line);background:var(--card);color:var(--fg);font-family:inherit;font-weight:700;font-size:22px}
@@ -80,7 +82,7 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
 (function(){
   var $=function(i){return document.getElementById(i)};
   function store0(k){try{return localStorage.getItem(k)}catch(e){return null}}
-  var aud=$("aud"),vid=$("vid"),DATA=null,cat=0,modo=store0("noemi-modo")==="texto"?"texto":"audio",book=-1,cur=-1,rate=1,sleepT=null,sleepMin=0;
+  var aud=$("aud"),vid=$("vid"),DATA=null,cat=0,enCat=false,modo=store0("noemi-modo")==="texto"?"texto":"audio",book=-1,cur=-1,rate=1,sleepT=null,sleepMin=0;
   function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
   function say(t){$("aviso").textContent="";setTimeout(function(){$("aviso").textContent=t},50)}
   function LST(){return modo==='texto'?(DATA.texto||[]):DATA.categorias}
@@ -89,12 +91,14 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
   function items(){return DATA?(B()?(B().partes||[]):C().items):[]}
   function isVid(x){return x&&/(^video\/|\.mp4$|\.mov$)/i.test(x.archivo||"")}
   function media(){return isVid(items()[cur])?vid:aud}
-  fetch("medios.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){DATA=d;var c=+store("noemi-cat-"+modo);if(c>=0&&c<LST().length)cat=c;modos();cats();lista()}).catch(function(){$("lista").innerHTML='<li class="vacio">No se pudo cargar la lista. Revisa el internet.</li>'});
+  fetch("medios.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){DATA=d;var c=+store("noemi-cat-"+modo);if(c>=0&&c<LST().length)cat=c;modos();cats();lista();vista()}).catch(function(){$("lista").innerHTML='<li class="vacio">No se pudo cargar la lista. Revisa el internet.</li>'});
   function modos(){document.body.classList.toggle("texto",modo==="texto");$("modo").querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.m===modo))})}
-  $("modo").onclick=function(e){var b=e.target.closest("button");if(!b||!DATA)return;modo=b.dataset.m;store("noemi-modo",modo);book=-1;var c=+store("noemi-cat-"+modo);cat=(c>=0&&c<LST().length)?c:0;modos();cats();lista();say(modo==="texto"?"Libros para leer":"Libros para escuchar")};
+  $("modo").onclick=function(e){var b=e.target.closest("button");if(!b||!DATA)return;modo=b.dataset.m;store("noemi-modo",modo);book=-1;enCat=false;var c=+store("noemi-cat-"+modo);cat=(c>=0&&c<LST().length)?c:0;modos();cats();lista();vista();say(modo==="texto"?"Libros para leer":"Libros para escuchar")};
   function cats(){$("cats").innerHTML=LST().map(function(c,i){return '<button type="button" aria-pressed="'+(i===cat)+'" data-i="'+i+'">'+esc(c.nombre)+'</button>'}).join("")}
-  $("cats").onclick=function(e){var b=e.target.closest("button");if(!b)return;cat=+b.dataset.i;book=-1;store("noemi-cat-"+modo,cat);cats();lista();$("cat-t").focus()};
-  function ruta(){var r=["Librería",modo==="texto"?"Texto":"Audio"];if(DATA&&C())r.push(C().nombre);if(B())r.push(B().titulo);$("ruta").textContent=r.join(" / ")}
+  $("cats").onclick=function(e){var b=e.target.closest("button");if(!b)return;cat=+b.dataset.i;book=-1;enCat=true;store("noemi-cat-"+modo,cat);try{history.pushState({nivel:1},"")}catch(x){}cats();lista();vista();window.scrollTo(0,0);$("cat-t").focus()};
+  function vista(){document.body.classList.toggle("encat",enCat);ruta()}
+  function salirCat(){var oc=cat;enCat=false;book=-1;vista();var t=document.querySelector('#cats button[data-i="'+oc+'"]');window.scrollTo(0,0);if(t)t.focus()}
+  function ruta(){var r=["Librería",modo==="texto"?"Texto":"Audio"];if(DATA&&C()&&enCat)r.push(C().nombre);if(B())r.push(B().titulo);$("ruta").textContent=r.join(" / ")}
   function lista(){ruta();
     var c=C(),bk=B();$("cat-t").tabIndex=-1;
     if(bk){
@@ -146,9 +150,10 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
   function cerrarLibro(){var ob=book;book=-1;lista();var t=document.querySelector('[data-b="'+ob+'"]');if(t)t.focus();else $("cat-t").focus()}
   $("atrasLib").onclick=function(){
     if(book>=0){ if(history.state&&history.state.libro){history.back()}else{cerrarLibro()} return }
+    if(enCat){ if(history.state&&history.state.nivel){history.back()}else{salirCat()} return }
     location.href="https://laform-git.github.io/#noemi";
   };
-  window.addEventListener("popstate",function(){ if(book>=0) cerrarLibro(); });
+  window.addEventListener("popstate",function(){ if(book>=0) cerrarLibro(); else if(enCat) salirCat(); });
   $("play").onclick=tog;
   $("next").onclick=function(){abrir(cur+1,true)};
   $("prev").onclick=function(){var m=media();if(m.currentTime>5)m.currentTime=0;else abrir(Math.max(0,cur-1),true)};
