@@ -4,6 +4,9 @@
   var pags=[].slice.call(document.querySelectorAll('.pag')); if(pags.length<2) return;
   var sig=document.getElementById('sig'), ant=document.getElementById('ant'), ind=document.getElementById('indice'), pager=document.getElementById('pager');
   pager.hidden=false; ind.hidden=false; document.body.classList.add('paginado');
+  // Cada página es UN bloque para VoiceOver: se lee completa de una vez (role="text" une los párrafos).
+  pags.forEach(function(p){ var blk=document.createElement('div'); blk.className='bloque'; blk.setAttribute('role','text'); blk.tabIndex=-1;
+    while(p.firstChild) blk.appendChild(p.firstChild); p.appendChild(blk); });
   var key='lectura:'+location.pathname, menu=null;
   // índice
   menu=document.createElement('section'); menu.className='pag indice';
@@ -17,8 +20,8 @@
     ant.hidden=i===0; sig.textContent = i===0 ? 'Empezar' : (i===pags.length-1 ? 'Volver a Mi librería' : 'Siguiente');
     sig.onclick = i===pags.length-1 ? function(){location.href='../'} : function(){go(i+1)};
     ant.onclick=function(){go(i-1)};
-    var h=pags[i].querySelector('h1,h2'); var cnt=pags[i].querySelector('.cnt');
-    if(!cnt && i>0){ cnt=document.createElement('p'); cnt.className='cnt'; cnt.textContent='Página '+i+' de '+(pags.length-1); pags[i].insertBefore(cnt,pags[i].firstChild); }
+    var h=pags[i].querySelector('.bloque')||pags[i].querySelector('h1,h2'); var cnt=pags[i].querySelector('.cnt');
+    if(!cnt && i>0){ cnt=document.createElement('p'); cnt.className='cnt'; cnt.textContent='Página '+i+' de '+(pags.length-1)+'.'; var bl=pags[i].querySelector('.bloque')||pags[i]; bl.insertBefore(cnt,bl.firstChild); }
     try{localStorage.setItem(key,i)}catch(e){}
     if(location.hash!=='#p'+i) history.replaceState(null,'','#p'+i);
     window.scrollTo(0,0); if(h){h.tabIndex=-1; setTimeout(function(){h.focus()},80);}

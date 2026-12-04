@@ -26,3 +26,4 @@ a:focus-visible,button:focus-visible{outline:4px solid var(--sky);outline-offset
 .indice .parte{width:100%;justify-content:flex-start;text-align:left;min-height:60px;border-radius:16px}
 .pag[hidden]{display:none!important}
 .paginado .wrap{min-height:60vh}
+.bloque:focus{outline:none}
