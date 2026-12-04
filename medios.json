@@ -1,28 +1,62 @@
 {
   "categorias": [
     {
+      "nombre": "Libros",
+      "items": []
+    },
+    {
       "nombre": "Cuentos",
       "items": []
     },
     {
-      "nombre": "Música",
+      "nombre": "Historia y biografías",
       "items": []
     },
     {
-      "nombre": "Fe",
+      "nombre": "Ciencia",
+      "items": []
+    },
+    {
+      "nombre": "Matemáticas",
       "items": []
     },
     {
       "nombre": "Podcasts",
-      "items": []
+      "items": [
+        {
+          "titulo": "Cráneo: ciencia para niños curiosos",
+          "enlace": "https://podcasts.apple.com/mx/podcast/cr%C3%A1neo-ciencia-para-ni%C3%B1os-curiosos/id1701287435"
+        },
+        {
+          "titulo": "Cuentos para niños y niñas",
+          "enlace": "https://podcasts.apple.com/mx/podcast/cuentos-para-ni%C3%B1os-y-ni%C3%B1as/id1504016736"
+        },
+        {
+          "titulo": "Cuentopía",
+          "enlace": "https://podcasts.apple.com/mx/podcast/cuentop%C3%ADa/id801041888"
+        }
+      ]
     },
     {
       "nombre": "Videos",
-      "items": []
-    },
-    {
-      "nombre": "Mensajes de la familia",
-      "items": []
+      "items": [
+        {
+          "titulo": "Happy Learning: historia y ciencia",
+          "enlace": "https://www.youtube.com/channel/UCGkVdu_EVrqqxQ7OnLFK8RQ"
+        },
+        {
+          "titulo": "Smile and Learn: ciencia, historia y valores",
+          "enlace": "https://www.youtube.com/channel/UCCZpm6436NiU__lcBAlEZmQ"
+        },
+        {
+          "titulo": "La Eduteca: lenguaje, matemáticas y ciencias",
+          "enlace": "https://www.youtube.com/user/lavideoeduteca"
+        },
+        {
+          "titulo": "Toycantando: canciones y cuentos",
+          "enlace": "https://www.youtube.com/user/toycantando"
+        }
+      ]
     }
   ]
 }
