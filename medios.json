@@ -3338,7 +3338,16 @@
   },
   {
    "nombre": "Matemáticas",
-   "items": []
+   "items": [
+    {
+     "titulo": "Las matemáticas en la naturaleza (video)",
+     "enlace": "https://www.youtube.com/playlist?list=PLVBlddRXYB8cNkrGTZdU9V78vaA0hwQbt"
+    },
+    {
+     "titulo": "Números y figuras (video)",
+     "enlace": "https://www.youtube.com/playlist?list=PLp4PFtsMaRqUDg__IMyL7JZBbj6tJq4s9"
+    }
+   ]
   },
   {
    "nombre": "Podcasts",
@@ -3361,20 +3370,64 @@
    "nombre": "Videos",
    "items": [
     {
-     "titulo": "Happy Learning: historia y ciencia",
-     "enlace": "https://www.youtube.com/channel/UCGkVdu_EVrqqxQ7OnLFK8RQ"
+     "titulo": "Ciencias naturales, 9 a 10 años",
+     "enlace": "https://www.youtube.com/playlist?list=PLBal9AttAE0upbOvsI4bZZH924eYmWo_N"
     },
     {
-     "titulo": "Smile and Learn: ciencia, historia y valores",
-     "enlace": "https://www.youtube.com/channel/UCCZpm6436NiU__lcBAlEZmQ"
+     "titulo": "Ciencias sociales, 9 a 10 años",
+     "enlace": "https://www.youtube.com/playlist?list=PLBal9AttAE0u3016r2xgLWIAZges1mgKF"
     },
     {
-     "titulo": "La Eduteca: lenguaje, matemáticas y ciencias",
-     "enlace": "https://www.youtube.com/user/lavideoeduteca"
+     "titulo": "La historia tiene voz: personajes que cuentan su vida",
+     "enlace": "https://www.youtube.com/playlist?list=PLBal9AttAE0vWOUuDRUXhvBq4wb-JjuNF"
     },
     {
-     "titulo": "Toycantando: canciones y cuentos",
-     "enlace": "https://www.youtube.com/user/toycantando"
+     "titulo": "La historia, de la Prehistoria a la Revolución Industrial",
+     "enlace": "https://www.youtube.com/playlist?list=PLBal9AttAE0ukoVXGmqpmXHf71MqxrBuS"
+    },
+    {
+     "titulo": "Los sentidos del cuerpo humano",
+     "enlace": "https://www.youtube.com/playlist?list=PLBal9AttAE0tZyyV-WbvkRd-sqllOPZwg"
+    },
+    {
+     "titulo": "El sistema solar",
+     "enlace": "https://www.youtube.com/playlist?list=PLBal9AttAE0uOyD0FIYXy3-AlyK7P1kqJ"
+    },
+    {
+     "titulo": "Dinosaurios",
+     "enlace": "https://www.youtube.com/playlist?list=PLBal9AttAE0v0HXZ5V9MaM2eJaWJ0Zlj1"
+    },
+    {
+     "titulo": "Los animales, uno por uno",
+     "enlace": "https://www.youtube.com/playlist?list=PLBal9AttAE0ugk3vmKHh0Qme3JB_jyB1P"
+    },
+    {
+     "titulo": "Inventos que cambiaron al mundo",
+     "enlace": "https://www.youtube.com/playlist?list=PLVBlddRXYB8fOK1GKsOLExijs7VHqiNMj"
+    },
+    {
+     "titulo": "Cuentos para soñar",
+     "enlace": "https://www.youtube.com/playlist?list=PLVBlddRXYB8d4jfnkgYLYv2iMim149z6n"
+    },
+    {
+     "titulo": "Estrellas, galaxias y el espacio",
+     "enlace": "https://www.youtube.com/playlist?list=PLp4PFtsMaRqUrudkW6omX2nilbhkNLWmb"
+    },
+    {
+     "titulo": "Nuestro cuerpo humano",
+     "enlace": "https://www.youtube.com/playlist?list=PLp4PFtsMaRqVDWAN-oYwg0BWVBE3HYlTA"
+    },
+    {
+     "titulo": "Seres vivos y evolución",
+     "enlace": "https://www.youtube.com/playlist?list=PLp4PFtsMaRqUBOkZwQhQ1SEJ4EEm3GhBZ"
+    },
+    {
+     "titulo": "La Tierra, nuestro planeta",
+     "enlace": "https://www.youtube.com/playlist?list=PLp4PFtsMaRqX-1HduO6plHIZi2RspYp8d"
+    },
+    {
+     "titulo": "Documental: Olas de vida, un arrecife mexicano",
+     "enlace": "https://www.youtube.com/playlist?list=PLp4PFtsMaRqVbOn5qrrV24XC8Dvr3bKu9"
     }
    ]
   }

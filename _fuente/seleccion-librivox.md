@@ -38,3 +38,6 @@ Para comparar con las descargas de Oscar. Cada línea: título · autor · parte
 ## Ciencia y naturaleza
 - El Arroyo · Élisée Reclus · 20 partes · `arroyo_2207_librivox` · https://archive.org/details/arroyo_2207_librivox
 - Las criaturas acuaticas · Charles Kingsley · 26 partes · `criaturasacuaticas_1904_librivox` · https://archive.org/details/criaturasacuaticas_1904_librivox
+
+# Videos (YouTube, listas de reproducción) · 261203
+Canales oficiales: Smile and Learn - Español, Once Niñas y Niños (Canal Once, México), CuriosaMente. Listas narradas, 9 años en adelante. Se quitaron canales completos y Toycantando (para niños más chicos).
