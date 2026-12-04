@@ -5,3 +5,4 @@
 - Titles in Spanish, short, clear: VoiceOver reads them as buttons.
 - Replacing a file keeps the old copy in git history; avoid re-uploading big files.
 - No family names, addresses or private notes beyond the first name.
+- Lecturas (Texto): source = _fuente/lecturas/<name>.md (format in _fuente/lecturas/LEEME.md). Edit the .md, run python3 _fuente/lecturas/build.py, then list it in medios.json → "texto". Never hand-edit lecturas/*.html.
