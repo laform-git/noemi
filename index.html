@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Mi librería</title>
+<title>Librería</title>
 <meta name="apple-mobile-web-app-title" content="Mi librería">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -18,8 +18,10 @@ body{margin:0;background:var(--bg);color:var(--fg);font:400 20px/1.45 "Atkinson 
 .wrap{max-width:720px;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) 16px 200px}
 h1{font-size:40px;line-height:1.05;margin:0 0 18px}
 h2{font-size:28px;margin:28px 0 12px}
-body:not(.encat) #cat-t,body:not(.encat) #lista{display:none}
-body.encat #modo,body.encat #cats,body.encat .wrap>h1{display:none}
+body.n0 #cats,body.n0 #cat-t,body.n0 #lista,body.n1 #modo,body.n1 #cat-t,body.n1 #lista,body.n1 .wrap>h1,body.n2 #modo,body.n2 #cats,body.n2 .wrap>h1,body.n3 #modo,body.n3 #cats,body.n3 .wrap>h1{display:none}
+.ruta button{background:none;border:0;padding:6px 2px;font:inherit;color:var(--sky);text-decoration:underline;cursor:pointer}
+.ruta .sep{margin:0 6px}
+body.n0 .modo button{min-height:120px;font-size:30px}
 .atrasbar{position:sticky;top:0;z-index:5;background:var(--bg);padding:max(8px,env(safe-area-inset-top)) 0 10px;border-bottom:2px solid var(--line);margin:0 0 12px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .ruta{margin:0;font-weight:700;font-size:20px;line-height:1.25;color:var(--muted)}
 #atrasLib{display:inline-flex;align-items:center;min-height:56px;padding:8px 22px;border-radius:999px;border:3px solid var(--line);background:var(--card);color:var(--fg);font-family:inherit;font-weight:700;font-size:22px}
@@ -55,8 +57,8 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
 </head>
 <body>
 <main class="wrap">
-  <nav class="atrasbar" aria-label="Regresar"><button type="button" id="atrasLib">‹ Atrás</button><p class="ruta" id="ruta">Librería</p></nav>
-  <h1>Mi librería</h1>
+  <nav class="atrasbar" aria-label="Regresar"><button type="button" id="atrasLib">‹ Atrás</button><p class="ruta" id="ruta" aria-label="Estás en">Librería</p></nav>
+  <h1>Librería</h1>
   <nav class="modo" id="modo" aria-label="Escuchar o leer"><button type="button" data-m="audio">🎧 Audio</button><button type="button" data-m="texto">📖 Texto</button></nav>
   <nav class="cats" id="cats" aria-label="Categorías"></nav>
   <h2 id="cat-t"></h2>
@@ -82,7 +84,7 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
 (function(){
   var $=function(i){return document.getElementById(i)};
   function store0(k){try{return localStorage.getItem(k)}catch(e){return null}}
-  var aud=$("aud"),vid=$("vid"),DATA=null,cat=0,enCat=false,modo=store0("noemi-modo")==="texto"?"texto":"audio",book=-1,cur=-1,rate=1,sleepT=null,sleepMin=0;
+  var aud=$("aud"),vid=$("vid"),DATA=null,cat=0,enCat=false,depth=0,modo=store0("noemi-modo")==="texto"?"texto":"audio",book=-1,cur=-1,rate=1,sleepT=null,sleepMin=0;
   function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
   function say(t){$("aviso").textContent="";setTimeout(function(){$("aviso").textContent=t},50)}
   function LST(){return modo==='texto'?(DATA.texto||[]):DATA.categorias}
@@ -91,21 +93,27 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
   function items(){return DATA?(B()?(B().partes||[]):C().items):[]}
   function isVid(x){return x&&/(^video\/|\.mp4$|\.mov$)/i.test(x.archivo||"")}
   function media(){return isVid(items()[cur])?vid:aud}
-  fetch("medios.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){DATA=d;var c=+store("noemi-cat-"+modo);if(c>=0&&c<LST().length)cat=c;modos();cats();lista();vista()}).catch(function(){$("lista").innerHTML='<li class="vacio">No se pudo cargar la lista. Revisa el internet.</li>'});
-  function modos(){document.body.classList.toggle("texto",modo==="texto");$("modo").querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.m===modo))})}
-  $("modo").onclick=function(e){var b=e.target.closest("button");if(!b||!DATA)return;modo=b.dataset.m;store("noemi-modo",modo);book=-1;enCat=false;var c=+store("noemi-cat-"+modo);cat=(c>=0&&c<LST().length)?c:0;modos();cats();lista();vista();say(modo==="texto"?"Libros para leer":"Libros para escuchar")};
+  fetch("medios.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){DATA=d;var c=+store("noemi-cat-"+modo);if(c>=0&&c<LST().length)cat=c;try{history.replaceState({d:0},"")}catch(x){}modos();cats();vista()}).catch(function(){$("lista").innerHTML='<li class="vacio">No se pudo cargar la lista. Revisa el internet.</li>'});
+  function modos(){document.body.classList.toggle("texto",modo==="texto");}
+  $("modo").onclick=function(e){var b=e.target.closest("button");if(!b||!DATA)return;modo=b.dataset.m;store("noemi-modo",modo);book=-1;var c=+store("noemi-cat-"+modo);cat=(c>=0&&c<LST().length)?c:0;modos();cats();bajar(1);var f=$("cats").querySelector("button");if(f)f.focus()};
   function cats(){$("cats").innerHTML=LST().map(function(c,i){return '<button type="button" aria-pressed="'+(i===cat)+'" data-i="'+i+'">'+esc(c.nombre)+'</button>'}).join("")}
-  $("cats").onclick=function(e){var b=e.target.closest("button");if(!b)return;cat=+b.dataset.i;book=-1;enCat=true;store("noemi-cat-"+modo,cat);try{history.pushState({nivel:1},"")}catch(x){}cats();lista();vista();window.scrollTo(0,0);$("cat-t").focus()};
-  function vista(){document.body.classList.toggle("encat",enCat);ruta()}
-  function salirCat(){var oc=cat;enCat=false;book=-1;vista();var t=document.querySelector('#cats button[data-i="'+oc+'"]');window.scrollTo(0,0);if(t)t.focus()}
-  function ruta(){var r=["Librería",modo==="texto"?"Texto":"Audio"];if(DATA&&C()&&enCat)r.push(C().nombre);if(B())r.push(B().titulo);$("ruta").textContent=r.join(" / ")}
+  $("cats").onclick=function(e){var b=e.target.closest("button");if(!b)return;cat=+b.dataset.i;book=-1;store("noemi-cat-"+modo,cat);cats();bajar(2);lista();$("cat-t").focus()};
+  function bajar(d){depth=d;enCat=d>=2;try{history.pushState({d:d},"")}catch(x){}vista();window.scrollTo(0,0)}
+  function vista(){var b=document.body;for(var k=0;k<4;k++)b.classList.toggle("n"+k,k===depth);b.classList.toggle("encat",depth>=2);ruta()}
+  function irA(d){if(d>=depth)return;if(history.state&&history.state.d===depth){history.go(d-depth)}else{subir(d)}}
+  function subir(d){var ob=book,oc=cat,od=depth;depth=d;enCat=d>=2;if(d<3)book=-1;vista();if(d>=2)lista();window.scrollTo(0,0);
+    var t=null;if(d===2&&od===3)t=document.querySelector('#lista [data-b="'+ob+'"]');else if(d===1)t=document.querySelector('#cats button[data-i="'+oc+'"]');else if(d===0)t=document.querySelector('#modo button[data-m="'+modo+'"]');
+    if(!t)t=$("atrasLib");setTimeout(function(){t.focus()},60)}
+  function ruta(){var r=[["Librería",0]];if(depth>=1)r.push([modo==="texto"?"Texto":"Audio",1]);if(depth>=2&&DATA&&C())r.push([C().nombre,2]);if(depth>=3&&B())r.push([B().titulo,3]);
+    $("ruta").innerHTML=r.map(function(p,k){var last=k===r.length-1;return (k?'<span class="sep" aria-hidden="true">/</span>':'')+(last?'<span aria-current="page">'+esc(p[0])+'</span>':'<button type="button" data-d="'+p[1]+'">'+esc(p[0])+'</button>')}).join("")}
+  $("ruta").onclick=function(e){var b=e.target.closest("button");if(b)irA(+b.dataset.d)};
   function lista(){ruta();
     var c=C(),bk=B();$("cat-t").tabIndex=-1;
     if(bk){
       $("cat-t").textContent=bk.titulo;
-      if(bk.enlaces){$("lista").innerHTML='<li><button type="button" class="item volver" id="volver">‹ Volver a '+esc(c.nombre)+'</button></li>'+
+      if(bk.enlaces){$("lista").innerHTML=
         bk.enlaces.map(function(x){return '<li><a class="item" href="'+esc(x.enlace)+'" target="_blank" rel="noopener">'+esc(x.titulo)+'<span class="sr"> (abre otra app; para regresar, toca «Volver» arriba a la izquierda)</span></a></li>'}).join("");return}
-      $("lista").innerHTML='<li><button type="button" class="item volver" id="volver">‹ Volver a '+esc(c.nombre)+'</button></li>'+
+      $("lista").innerHTML=
         bk.partes.map(function(x,i){return '<li><button type="button" class="item parte" data-i="'+i+'"'+(i===cur?' aria-current="true"':'')+'>'+esc(x.titulo)+'</button></li>'}).join("");
       return;
     }
@@ -120,7 +128,7 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
   $("lista").onclick=function(e){
     var b=e.target.closest("button.item");if(!b)return;
     if(b.id==="volver"){$("atrasLib").onclick();return}
-    if(b.dataset.b!=null){book=+b.dataset.b;try{history.pushState({libro:1},"")}catch(e){}if(B().enlaces){lista();$("cat-t").focus();return}var k=+store("noemi-libro:"+B().titulo)||0;lista();abrir(k,true);$("cat-t").focus();return}
+    if(b.dataset.b!=null){book=+b.dataset.b;bajar(3);if(B().enlaces){lista();$("cat-t").focus();return}var k=+store("noemi-libro:"+B().titulo)||0;lista();abrir(k,true);$("cat-t").focus();return}
     abrir(+b.dataset.i,true);
   };
   function abrir(i,go){
@@ -134,7 +142,7 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
     $("now").textContent=(B()?B().titulo+" · ":"")+x.titulo;
     document.querySelectorAll('#lista [aria-current]').forEach(function(n){n.removeAttribute('aria-current')});
     var nb=document.querySelector('#lista [data-i="'+i+'"]');if(nb)nb.setAttribute('aria-current','true');
-    if("mediaSession" in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:x.titulo,artist:B()?(B().autor||""):"Mi librería",album:B()?B().titulo:C().nombre})}
+    if("mediaSession" in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:x.titulo,artist:B()?(B().autor||""):"Librería",album:B()?B().titulo:C().nombre})}
     if(go)m.play().catch(function(){});
   }
   function playing(){var m=media();return !m.paused&&!m.ended}
@@ -147,13 +155,8 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
     m.addEventListener("error",function(){if(m.src)say("No se pudo reproducir. Revisa el internet.")});
   });
   function save(){var x=items()[cur];if(x&&x.archivo)store("noemi-pos:"+x.archivo,media().currentTime)}
-  function cerrarLibro(){var ob=book;book=-1;lista();var t=document.querySelector('[data-b="'+ob+'"]');if(t)t.focus();else $("cat-t").focus()}
-  $("atrasLib").onclick=function(){
-    if(book>=0){ if(history.state&&history.state.libro){history.back()}else{cerrarLibro()} return }
-    if(enCat){ if(history.state&&history.state.nivel){history.back()}else{salirCat()} return }
-    location.href="https://laform-git.github.io/#noemi";
-  };
-  window.addEventListener("popstate",function(){ if(book>=0) cerrarLibro(); else if(enCat) salirCat(); });
+  $("atrasLib").onclick=function(){ if(depth>0){irA(depth-1)} else {location.href="https://laform-git.github.io/#noemi"} };
+  window.addEventListener("popstate",function(e){var d=(e.state&&typeof e.state.d==="number")?e.state.d:0;if(d<depth)subir(d)});
   $("play").onclick=tog;
   $("next").onclick=function(){abrir(cur+1,true)};
   $("prev").onclick=function(){var m=media();if(m.currentTime>5)m.currentTime=0;else abrir(Math.max(0,cur-1),true)};
