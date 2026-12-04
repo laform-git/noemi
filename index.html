@@ -113,8 +113,8 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
   }
   $("lista").onclick=function(e){
     var b=e.target.closest("button.item");if(!b)return;
-    if(b.id==="volver"){var ob=book;book=-1;lista();var t=document.querySelector('[data-b="'+ob+'"]');if(t)t.focus();return}
-    if(b.dataset.b!=null){book=+b.dataset.b;if(B().enlaces){lista();$("cat-t").focus();return}var k=+store("noemi-libro:"+B().titulo)||0;lista();abrir(k,true);$("cat-t").focus();return}
+    if(b.id==="volver"){$("atrasLib").onclick();return}
+    if(b.dataset.b!=null){book=+b.dataset.b;try{history.pushState({libro:1},"")}catch(e){}if(B().enlaces){lista();$("cat-t").focus();return}var k=+store("noemi-libro:"+B().titulo)||0;lista();abrir(k,true);$("cat-t").focus();return}
     abrir(+b.dataset.i,true);
   };
   function abrir(i,go){
@@ -141,11 +141,12 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
     m.addEventListener("error",function(){if(m.src)say("No se pudo reproducir. Revisa el internet.")});
   });
   function save(){var x=items()[cur];if(x&&x.archivo)store("noemi-pos:"+x.archivo,media().currentTime)}
+  function cerrarLibro(){var ob=book;book=-1;lista();var t=document.querySelector('[data-b="'+ob+'"]');if(t)t.focus();else $("cat-t").focus()}
   $("atrasLib").onclick=function(){
-    if(book>=0){var ob=book;book=-1;lista();var t=document.querySelector('[data-b="'+ob+'"]');if(t)t.focus();else $("cat-t").focus();return}
-    if(document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return}
-    location.href="../#noemi";
+    if(book>=0){ if(history.state&&history.state.libro){history.back()}else{cerrarLibro()} return }
+    location.href="https://laform-git.github.io/#noemi";
   };
+  window.addEventListener("popstate",function(){ if(book>=0) cerrarLibro(); });
   $("play").onclick=tog;
   $("next").onclick=function(){abrir(cur+1,true)};
   $("prev").onclick=function(){var m=media();if(m.currentTime>5)m.currentTime=0;else abrir(Math.max(0,cur-1),true)};
