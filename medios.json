@@ -11054,6 +11054,16 @@
      "enlace": "lecturas/guadalupe.html"
     }
    ]
+  },
+  {
+   "nombre": "Mi cuerpo y mi salud",
+   "items": [
+    {
+     "titulo": "Mi cuerpo fuerte",
+     "autor": "Moverme, medir con mis pasos, comer y descansar",
+     "enlace": "lecturas/cuerpo-fuerte.html"
+    }
+   ]
   }
  ]
 }
