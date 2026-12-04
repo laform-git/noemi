@@ -1526,6 +1526,56 @@
        "archivo": "https://archive.org/download/azabache_2308_librivox/azabache_30_sewell_64kb.mp3"
       }
      ]
+    },
+    {
+     "titulo": "La Navidad en las montañas",
+     "autor": "Ignacio Manuel Altamirano",
+     "partes": [
+      {
+       "titulo": "1. Dedicatoria y CapÃ­tulo 01",
+       "archivo": "https://archive.org/download/navidad_montanas_1207_librivox/navidad_01_altamirano_64kb.mp3"
+      },
+      {
+       "titulo": "2. CapÃ­tulo 02",
+       "archivo": "https://archive.org/download/navidad_montanas_1207_librivox/navidad_02_altamirano_64kb.mp3"
+      },
+      {
+       "titulo": "3. CapÃ­tulo 03",
+       "archivo": "https://archive.org/download/navidad_montanas_1207_librivox/navidad_03_altamirano_64kb.mp3"
+      },
+      {
+       "titulo": "4. CapÃ­tulo 04",
+       "archivo": "https://archive.org/download/navidad_montanas_1207_librivox/navidad_04_altamirano_64kb.mp3"
+      },
+      {
+       "titulo": "5. CapÃ­tulo 05",
+       "archivo": "https://archive.org/download/navidad_montanas_1207_librivox/navidad_05_altamirano_64kb.mp3"
+      },
+      {
+       "titulo": "6. CapÃ­tulo 06",
+       "archivo": "https://archive.org/download/navidad_montanas_1207_librivox/navidad_06_altamirano_64kb.mp3"
+      },
+      {
+       "titulo": "7. CapÃ­tulo 07",
+       "archivo": "https://archive.org/download/navidad_montanas_1207_librivox/navidad_07_altamirano_64kb.mp3"
+      },
+      {
+       "titulo": "8. CapÃ­tulo 08",
+       "archivo": "https://archive.org/download/navidad_montanas_1207_librivox/navidad_08_altamirano_64kb.mp3"
+      },
+      {
+       "titulo": "9. CapÃ­tulo 09",
+       "archivo": "https://archive.org/download/navidad_montanas_1207_librivox/navidad_09_altamirano_64kb.mp3"
+      },
+      {
+       "titulo": "10. CapÃ­tulo 10",
+       "archivo": "https://archive.org/download/navidad_montanas_1207_librivox/navidad_10_altamirano_64kb.mp3"
+      },
+      {
+       "titulo": "11. CapÃ­tulo 11",
+       "archivo": "https://archive.org/download/navidad_montanas_1207_librivox/navidad_11_altamirano_64kb.mp3"
+      }
+     ]
     }
    ]
   },
@@ -1819,6 +1869,572 @@
       {
        "titulo": "30. El lobo y el cordero en el arroyo",
        "archivo": "https://archive.org/download/fabulas_esopo_02_librivox/fabula_02_060_esopo_64kb.mp3"
+      }
+     ]
+    },
+    {
+     "titulo": "Fábulas de Esopo 3",
+     "autor": "Esopo",
+     "partes": [
+      {
+       "titulo": "1. El lobo y el cordero en el templo",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_061_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "2. El lobo y la cabra",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_062_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "3. El lobo, la nana y el niño",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_063_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "4. El lobo y la grulla",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_064_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "5. El lobo y el caballo",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_065_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "6. El Lobo y el asno",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_066_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "7. El lobo y el león",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_067_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "8. El Lobo y el Perro",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_068_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "9. El Lobo y el Pastor",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_069_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "10. El Lobo harto y la oveja",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_070_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "11. El lobo herido y la oveja",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_071_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "12. El lobo y el labrador",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_072_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "13. El lobo y el perro dormido",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_073_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "14. El lobo y el cabrito encerrado",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_074_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "15. El lobo flautista y el cabrito",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_075_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "16. Los dos perros",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_076_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "17. Los perros hambrientos",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_077_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "18. El hombre al que mordió un perro",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_078_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "19. El perro y el cocinero",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_079_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "20. El perro de pelea y los perros sencillos",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_080_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "21. El perro, el gallo y la zorra",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_081_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "22. El perro y la almeja",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_082_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "23. El perro y la liebre",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_083_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "24. El perro y el reflejo en el río",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_084_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "25. El perro y el carnicero",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_085_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "26. El perro con campanilla",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_086_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "27. El perro que perseguí al león",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_087_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "28. El perro y la corneja",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_088_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "29. La corneja y el cuervo",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_089_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "30. La corneja con los cuervos",
+       "archivo": "https://archive.org/download/fabulas_esopo_03_librivox/fabula_03_090_esopo_64kb.mp3"
+      }
+     ]
+    },
+    {
+     "titulo": "Fábulas de Esopo 4",
+     "autor": "Esopo",
+     "partes": [
+      {
+       "titulo": "1. La corneja y las aves",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_091_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "2. La corneja y los pichones",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_092_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "3. La corneja fugitiva",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_093_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "4. El cuervo y la culebra",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_094_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "5. El cuervo y Hermes",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_095_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "6. El Cuervo Enfermo",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_096_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "7. El RuiseÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ±or y el GavilÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¡n",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_097_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "8. El ruiseÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ±or y la golondrina",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_098_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "9. El gallo y la comadreja",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_099_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "10. Los gallos y la perdiz",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_100_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "11. El ciervo, el manantial y el leÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ³n",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_101_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "12. La cierva y la viÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ±a",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_102_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "13. La cierva en la gruta del leÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ³n",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_103_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "14. La cierva tuerta",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_104_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "15. El ciervo y el cervatillo",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_105_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "16. El caballo viejo",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_106_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "17. El caballo, el buey, el perro y el hombre",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_107_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "18. El caballo y el palafrenero",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_108_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "19. El caballo y el asno",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_109_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "20. El caballo y el soldado",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_110_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "21. La mula",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_111_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "22. El camello que estercolÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ³ en el rÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ­o",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_112_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "23. El camello, el elefante y el mono",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_113_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "24. El camello visto por primera vez",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_114_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "25. El camello bailarÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ­n",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_115_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "26. El camello y Zeus",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_116_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "27. La cabra y el cabrero",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_117_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "28. El asno y la cabra",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_118_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "29. Las cabras monteses y el cabrero",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_119_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "30. El buey y la becerra",
+       "archivo": "https://archive.org/download/fabulas_esopo_04_librivox/fabula_04_120_esopo_64kb.mp3"
+      }
+     ]
+    },
+    {
+     "titulo": "Fábulas de Esopo 5",
+     "autor": "Esopo",
+     "partes": [
+      {
+       "titulo": "1. Los bueyes y el eje de la carreta",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_121_64kb.mp3"
+      },
+      {
+       "titulo": "2. El buey y el mosquito",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_122_64kb.mp3"
+      },
+      {
+       "titulo": "3. La vibora y la zorra",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_123_64kb.mp3"
+      },
+      {
+       "titulo": "4. La vibora y la lima",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_124_64kb.mp3"
+      },
+      {
+       "titulo": "5. La vibora y la culebra de agua",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_125_64kb.mp3"
+      },
+      {
+       "titulo": "6. El cisne tomado por ganso",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_126_64kb.mp3"
+      },
+      {
+       "titulo": "7. El cisne y su dueno",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_127_64kb.mp3"
+      },
+      {
+       "titulo": "8. El gato y las ratas",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_128_64kb.mp3"
+      },
+      {
+       "titulo": "9. Los ratones y las comadrejas",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_129_64kb.mp3"
+      },
+      {
+       "titulo": "10. El raton campestre y el cortesano",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_130_64kb.mp3"
+      },
+      {
+       "titulo": "11. El raton y la rana",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_131_64kb.mp3"
+      },
+      {
+       "titulo": "12. El milano que quiso relinchar",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_132_64kb.mp3"
+      },
+      {
+       "titulo": "13. El milano y la culebra",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_133_64kb.mp3"
+      },
+      {
+       "titulo": "14. El milano y la gaviota",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_134_64kb.mp3"
+      },
+      {
+       "titulo": "15. El alcion",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_135_64kb.mp3"
+      },
+      {
+       "titulo": "16. El gallo y la joya",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_136_64kb.mp3"
+      },
+      {
+       "titulo": "17. La paloma y la hormiga",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_137_64kb.mp3"
+      },
+      {
+       "titulo": "18. La golondrina y el hijo prodigo",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_138_64kb.mp3"
+      },
+      {
+       "titulo": "19. La gaviota, el espino y el murcielago",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_139_64kb.mp3"
+      },
+      {
+       "titulo": "20. Los murcielagos y las comadrejas",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_140_64kb.mp3"
+      },
+      {
+       "titulo": "21. El murcielago y el jilguero",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_141_64kb.mp3"
+      },
+      {
+       "titulo": "22. El asno y la perrita",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_142_64kb.mp3"
+      },
+      {
+       "titulo": "23. El oso y la zorra",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_143_64kb.mp3"
+      },
+      {
+       "titulo": "24. La alondra monudo",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_144_64kb.mp3"
+      },
+      {
+       "titulo": "25. Los caracoles",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_145_64kb.mp3"
+      },
+      {
+       "titulo": "26. Las liebres y las ranas",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_146_64kb.mp3"
+      },
+      {
+       "titulo": "27. La comadreja y la lima",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_147_64kb.mp3"
+      },
+      {
+       "titulo": "28. El cerdo y los carneros",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_148_64kb.mp3"
+      },
+      {
+       "titulo": "29. El atun y el delfin",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_149_64kb.mp3"
+      },
+      {
+       "titulo": "30. La mosca",
+       "archivo": "https://archive.org/download/fabulas_esopo_05/fabulas_05_150_64kb.mp3"
+      }
+     ]
+    },
+    {
+     "titulo": "Fábulas de Esopo 6",
+     "autor": "Esopo",
+     "partes": [
+      {
+       "titulo": "1. Las moscas",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_151_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "2. La hormiga",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_152_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "3. La hormiga y el escarabajo",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_153_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "4. Los dos escarabajos",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_154_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "5. Los delfines, la ballena y la caballa",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_155_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "6. La langosta y su madre",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_156_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "7. El tordo",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_157_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "8. El castor",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_158_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "9. El sol y las ranas",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_159_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "10. Los arboles que querian rey",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_160_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "11. El nogal",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_161_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "12. El abeto y el espino",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_162_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "13. La lampara",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_163_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "14. La bruja",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_164_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "15. La esclava fea y Afrodita",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_165_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "16. La mujer y la gallina",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_166_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "17. La mujer y el marido borracho",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_167_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "18. La vieja y el medico",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_168_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "19. La viuda y las criadas",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_169_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "20. El adivino",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_170_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "21. El apicultor",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_171_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "22. El astronomo",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_172_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "23. El semidios",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_173_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "24. Los dos enemigos",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_174_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "25. El anciano y la muerte",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_175_esopo-cleaned_64kb.mp3"
+      },
+      {
+       "titulo": "26. El bandido y la morera",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_176_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "27. El cazador miedoso y el lenador",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_177_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "28. El cazador de pajaros y el aspid",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_178_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "29. El enfermo y su doctor",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_179_esopo_64kb.mp3"
+      },
+      {
+       "titulo": "30. El medico ignorante",
+       "archivo": "https://archive.org/download/fabulas_esopo_06_librivox/fabulas_06_180_esopo_64kb.mp3"
+      }
+     ]
+    },
+    {
+     "titulo": "Fábulas de Samaniego",
+     "autor": "Félix María de Samaniego",
+     "partes": [
+      {
+       "titulo": "1. Introducción - Samaniego - Prólogo del Autor - Advertencia",
+       "archivo": "https://archive.org/download/fabulas_2412_librivox/fabulas_00_samaniego_64kb.mp3"
+      },
+      {
+       "titulo": "2. Libro Primero",
+       "archivo": "https://archive.org/download/fabulas_2412_librivox/fabulas_01_samaniego_64kb.mp3"
+      },
+      {
+       "titulo": "3. Libro Segundo",
+       "archivo": "https://archive.org/download/fabulas_2412_librivox/fabulas_02_samaniego_64kb.mp3"
+      },
+      {
+       "titulo": "4. Libro Tercero",
+       "archivo": "https://archive.org/download/fabulas_2412_librivox/fabulas_03_samaniego_64kb.mp3"
+      },
+      {
+       "titulo": "5. Libro Cuarto, fábulas I a XIII",
+       "archivo": "https://archive.org/download/fabulas_2412_librivox/fabulas_04_samaniego_64kb.mp3"
+      },
+      {
+       "titulo": "6. Libro Cuarto, fábulas XIV a XXV",
+       "archivo": "https://archive.org/download/fabulas_2412_librivox/fabulas_05_samaniego_64kb.mp3"
+      },
+      {
+       "titulo": "7. Libro Quinto, fábulas I a XI",
+       "archivo": "https://archive.org/download/fabulas_2412_librivox/fabulas_06_samaniego_64kb.mp3"
+      },
+      {
+       "titulo": "8. Libro Quinto, fábulas XII a XXV",
+       "archivo": "https://archive.org/download/fabulas_2412_librivox/fabulas_07_samaniego_64kb.mp3"
+      },
+      {
+       "titulo": "9. Libro Sexto",
+       "archivo": "https://archive.org/download/fabulas_2412_librivox/fabulas_08_samaniego_64kb.mp3"
+      },
+      {
+       "titulo": "10. Libro Séptimo",
+       "archivo": "https://archive.org/download/fabulas_2412_librivox/fabulas_09_samaniego_64kb.mp3"
+      },
+      {
+       "titulo": "11. Libro Octavo",
+       "archivo": "https://archive.org/download/fabulas_2412_librivox/fabulas_10_samaniego_64kb.mp3"
+      },
+      {
+       "titulo": "12. Libro Nono, fábulas I a X",
+       "archivo": "https://archive.org/download/fabulas_2412_librivox/fabulas_11_samaniego_64kb.mp3"
+      },
+      {
+       "titulo": "13. Libro Nono, fábulas XI a XIX",
+       "archivo": "https://archive.org/download/fabulas_2412_librivox/fabulas_12_samaniego_64kb.mp3"
+      },
+      {
+       "titulo": "14. Apéndice",
+       "archivo": "https://archive.org/download/fabulas_2412_librivox/fabulas_13_samaniego_64kb.mp3"
       }
      ]
     },
@@ -2321,7 +2937,7 @@
      ]
     },
     {
-     "titulo": "Cuentos de los hermanos Grimm",
+     "titulo": "Cuentos de los hermanos Grimm 1",
      "autor": "Hermanos Grimm",
      "partes": [
       {
@@ -2403,6 +3019,178 @@
       {
        "titulo": "20. Hansel y Grethel",
        "archivo": "https://archive.org/download/cuentos_grimm_01_1109_librivox/cuentos_20_grimm_64kb.mp3"
+      }
+     ]
+    },
+    {
+     "titulo": "Cuentos de los hermanos Grimm 2",
+     "autor": "Hermanos Grimm",
+     "partes": [
+      {
+       "titulo": "1. La Paja, la Brasa y la Judía",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_01_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "2. Elsie la Lista",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_02_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "3. El Señor Korbes",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_03_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "4. Hermano y Hermana",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_04_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "5. La Bella Durmiente del Bosque",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_05_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "6. Yorinda y Yoringel",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_06_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "7. Allerleirauh",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_07_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "8. El Pastor Sabio",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_08_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "9. Los Dos Caminantes",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_09_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "10. El Doctor Sábelotodo",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_10_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "11. El Erizo y el Esposo de la Liebre",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_11_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "12. Los Duendes",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_12_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "13. El Mantel, la Mochila, el Sombrero y el Cuerno",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_13_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "14. El Campesino y el Diablo",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_14_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "15. Piel de Oso",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_15_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "16. La Abeja Reina",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_16_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "17. El Enigma",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_17_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "18. El Azote del Cielo",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_18_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "19. El Gato con Botas",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_19_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "20. El Manto",
+       "archivo": "https://archive.org/download/cuentos_grimm_02_1302_librivox/cuentosdehadasv2_20_grimm_64kb.mp3"
+      }
+     ]
+    },
+    {
+     "titulo": "Cuentos de los hermanos Grimm 3",
+     "autor": "Hermanos Grimm",
+     "partes": [
+      {
+       "titulo": "1. La Serpiente Blanca",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_01_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "2. La Zorra y el Caballo",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_02_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "3. El Pescador y su Esposa",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_03_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "4. El Alimento de Dios",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_04_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "5. El Bú\\",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_05_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "6. Las Zapatillas Desgastadas por Danzar",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_06_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "7. La Comadre Loba y el Zorro",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_07_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "8. El Agua de la Vida",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_08_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "9. Las Tres Plumas",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_09_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "10. La Viga",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_10_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "11. El Ladró\\",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_11_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "12. Las Novias a Prueba",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_12_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "13. El Viejo Sultá\\",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_13_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "14. Pobreza y Humildad Llevan al Cielo",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_14_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "15. El Mú\\",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_15_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "16. La Novia Clara y la Oscura",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_16_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "17. El Pequeñ\\",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_17_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "18. El Hermano Lustig",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_18_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "19. Los Seis Cisnes",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_19_grimm_64kb.mp3"
+      },
+      {
+       "titulo": "20. El Rató\\",
+       "archivo": "https://archive.org/download/cuentoshadas_v3_1401_librivox/cuentosdehadas03_20_grimm_64kb.mp3"
       }
      ]
     },
@@ -2751,6 +3539,551 @@
        "archivo": "https://archive.org/download/cantico_de_navidad_2112_librivox/canticonavidad_05_dickens_64kb.mp3"
       }
      ]
+    },
+    {
+     "titulo": "Cuentos de hadas de Madame d'Aulnoy",
+     "autor": "Madame d'Aulnoy",
+     "partes": [
+      {
+       "titulo": "1. Introducción",
+       "archivo": "https://archive.org/download/cuentos_1910_librivox/cuentos_00_aulnoy_64kb.mp3"
+      },
+      {
+       "titulo": "2. La bella de los cabellos de oro",
+       "archivo": "https://archive.org/download/cuentos_1910_librivox/cuentos_01_aulnoy_64kb.mp3"
+      },
+      {
+       "titulo": "3. El ramo de oro (Primera parte)",
+       "archivo": "https://archive.org/download/cuentos_1910_librivox/cuentos_02_aulnoy_64kb.mp3"
+      },
+      {
+       "titulo": "4. El ramo de oro (Segunda parte)",
+       "archivo": "https://archive.org/download/cuentos_1910_librivox/cuentos_03_aulnoy_64kb.mp3"
+      },
+      {
+       "titulo": "5. El buen ratoncillo",
+       "archivo": "https://archive.org/download/cuentos_1910_librivox/cuentos_04_aulnoy_64kb.mp3"
+      },
+      {
+       "titulo": "6. El carnero",
+       "archivo": "https://archive.org/download/cuentos_1910_librivox/cuentos_05_aulnoy_64kb.mp3"
+      },
+      {
+       "titulo": "7. Fineta la Cenicienta (Primera parte)",
+       "archivo": "https://archive.org/download/cuentos_1910_librivox/cuentos_06_aulnoy_64kb.mp3"
+      },
+      {
+       "titulo": "8. Fineta la Cenicienta (Segunda parte)",
+       "archivo": "https://archive.org/download/cuentos_1910_librivox/cuentos_07_aulnoy_64kb.mp3"
+      },
+      {
+       "titulo": "9. La princesa Rosita",
+       "archivo": "https://archive.org/download/cuentos_1910_librivox/cuentos_08_aulnoy_64kb.mp3"
+      },
+      {
+       "titulo": "10. El pájaro azul (Primera parte)",
+       "archivo": "https://archive.org/download/cuentos_1910_librivox/cuentos_09_aulnoy_64kb.mp3"
+      },
+      {
+       "titulo": "11. El pájaro azul (Segunda parte)",
+       "archivo": "https://archive.org/download/cuentos_1910_librivox/cuentos_10_aulnoy_64kb.mp3"
+      },
+      {
+       "titulo": "12. La gata blanca (Primera parte)",
+       "archivo": "https://archive.org/download/cuentos_1910_librivox/cuentos_11_aulnoy_64kb.mp3"
+      },
+      {
+       "titulo": "13. La gata blanca (Segunda parte)",
+       "archivo": "https://archive.org/download/cuentos_1910_librivox/cuentos_12_aulnoy_64kb.mp3"
+      }
+     ]
+    },
+    {
+     "titulo": "Cuentos nuevos",
+     "autor": "Christoph von Schmid",
+     "partes": [
+      {
+       "titulo": "1. La capilla del bosque",
+       "archivo": "https://archive.org/download/cuentos_nuevos_2102_librivox/cuentosnuevos_01_schmid_64kb.mp3"
+      },
+      {
+       "titulo": "2. Las guindas",
+       "archivo": "https://archive.org/download/cuentos_nuevos_2102_librivox/cuentosnuevos_02_schmid_64kb.mp3"
+      },
+      {
+       "titulo": "3. La miosotis o no me olvides",
+       "archivo": "https://archive.org/download/cuentos_nuevos_2102_librivox/cuentosnuevos_03_schmid_64kb.mp3"
+      },
+      {
+       "titulo": "4. La bellorita",
+       "archivo": "https://archive.org/download/cuentos_nuevos_2102_librivox/cuentosnuevos_04_schmid_64kb.mp3"
+      },
+      {
+       "titulo": "5. La torta",
+       "archivo": "https://archive.org/download/cuentos_nuevos_2102_librivox/cuentosnuevos_05_schmid_64kb.mp3"
+      },
+      {
+       "titulo": "6. Los cangrejos",
+       "archivo": "https://archive.org/download/cuentos_nuevos_2102_librivox/cuentosnuevos_06_schmid_64kb.mp3"
+      },
+      {
+       "titulo": "7. El nido de pájaro",
+       "archivo": "https://archive.org/download/cuentos_nuevos_2102_librivox/cuentosnuevos_07_schmid_64kb.mp3"
+      },
+      {
+       "titulo": "8. El petirrojo",
+       "archivo": "https://archive.org/download/cuentos_nuevos_2102_librivox/cuentosnuevos_08_schmid_64kb.mp3"
+      },
+      {
+       "titulo": "9. El antiguo castillo",
+       "archivo": "https://archive.org/download/cuentos_nuevos_2102_librivox/cuentosnuevos_09_schmid_64kb.mp3"
+      }
+     ]
+    },
+    {
+     "titulo": "Cuentos populares rusos",
+     "autor": "Aleksandr Afanásiev",
+     "partes": [
+      {
+       "titulo": "1. El zarevich cabrito",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_01_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "2. El campesino, el oso y la zorra",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_02_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "3. La rana zarevna",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_03_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "4. El gigante Verlioka",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_04_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "5. El gallito de cresta de oro",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_05_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "6. La invernada de los animales",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_06_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "7. El niño prodigioso",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_07_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "8. La araña Mizguir",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_08_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "9. La zorra la liebre y el gallo",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_09_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "10. La vejiga, la paja y el calzón de líber",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_10_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "11. El Sol, la Luna y el cuervo",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_11_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "12. El Rey del fŕio",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_12_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "13. El pez de oro",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_13_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "14. Marco el rico y Basilio el desgraciado",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_14_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "15. El zarevich Iván y el lobo gris",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_15_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "16. Basilisa la hermosa",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_16_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "17. El corredor veloz",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_17_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "18. La bruja Baba-Yaga",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_18_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "19. La vaquita parda",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_19_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "20. Fommá Berennikov",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_20_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "21. El soldado y la muerte",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_21_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "22. El gato y la zorra",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_22_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "23. El pŕíncipe Danilo",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_23_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "24. El infortunio",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_24_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "25. La bruja y la hermana del Sol",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_25_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "26. La niña lista",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_26_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "27. El adivino",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_27_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "28. Gorrioncito",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_28_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "29. El gato, el gallo y la zorra",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_29_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "30. La ciencia mágica",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_30_afanasyev_64kb.mp3"
+      },
+      {
+       "titulo": "31. El hombre bueno y el hombre malo",
+       "archivo": "https://archive.org/download/cuentospopularesrusos_2401_librivox/cuentospopularesrusos_31_afanasyev_64kb.mp3"
+      }
+     ]
+    },
+    {
+     "titulo": "El Caballero Carmelo",
+     "autor": "Abraham Valdelomar",
+     "partes": [
+      {
+       "titulo": "1. I",
+       "archivo": "https://archive.org/download/caballerocarmelo_1707_librivox/caballerocarmelo_01_valdelomar_64kb.mp3"
+      },
+      {
+       "titulo": "2. II",
+       "archivo": "https://archive.org/download/caballerocarmelo_1707_librivox/caballerocarmelo_02_valdelomar_64kb.mp3"
+      },
+      {
+       "titulo": "3. III",
+       "archivo": "https://archive.org/download/caballerocarmelo_1707_librivox/caballerocarmelo_03_valdelomar_64kb.mp3"
+      },
+      {
+       "titulo": "4. IV",
+       "archivo": "https://archive.org/download/caballerocarmelo_1707_librivox/caballerocarmelo_04_valdelomar_64kb.mp3"
+      },
+      {
+       "titulo": "5. V",
+       "archivo": "https://archive.org/download/caballerocarmelo_1707_librivox/caballerocarmelo_05_valdelomar_64kb.mp3"
+      }
+     ]
+    },
+    {
+     "titulo": "El fantasma de Canterville y otros cuentos",
+     "autor": "Oscar Wilde",
+     "partes": [
+      {
+       "titulo": "1. El Fantasma de Canterville Capitulo Primero",
+       "archivo": "https://archive.org/download/elfantasmadecantervilleyotroscuentos_1712_librivox/cuentosdewilde_01_wilde_64kb.mp3"
+      },
+      {
+       "titulo": "2. El Fantasma de Canterville Capitulo Segundo",
+       "archivo": "https://archive.org/download/elfantasmadecantervilleyotroscuentos_1712_librivox/cuentosdewilde_02_wilde_64kb.mp3"
+      },
+      {
+       "titulo": "3. El Fantasma de Canterville Capitulo Tercero",
+       "archivo": "https://archive.org/download/elfantasmadecantervilleyotroscuentos_1712_librivox/cuentosdewilde_03_wilde_64kb.mp3"
+      },
+      {
+       "titulo": "4. El Fantasma de Canterville Capitulo Cuarto",
+       "archivo": "https://archive.org/download/elfantasmadecantervilleyotroscuentos_1712_librivox/cuentosdewilde_04_wilde_64kb.mp3"
+      },
+      {
+       "titulo": "5. El Fantasma de Canterville Capitulo Quinto",
+       "archivo": "https://archive.org/download/elfantasmadecantervilleyotroscuentos_1712_librivox/cuentosdewilde_05_wilde_64kb.mp3"
+      },
+      {
+       "titulo": "6. El Fantasma de Canterville Capitulo Sexto",
+       "archivo": "https://archive.org/download/elfantasmadecantervilleyotroscuentos_1712_librivox/cuentosdewilde_06_wilde_64kb.mp3"
+      },
+      {
+       "titulo": "7. El Fantasma de Canterville Capitulo Séptimo",
+       "archivo": "https://archive.org/download/elfantasmadecantervilleyotroscuentos_1712_librivox/cuentosdewilde_07_wilde_64kb.mp3"
+      },
+      {
+       "titulo": "8. El gigante egoísta",
+       "archivo": "https://archive.org/download/elfantasmadecantervilleyotroscuentos_1712_librivox/cuentosdewilde_08_wilde_64kb.mp3"
+      },
+      {
+       "titulo": "9. El hombre que contaba historias",
+       "archivo": "https://archive.org/download/elfantasmadecantervilleyotroscuentos_1712_librivox/cuentosdewilde_09_wilde_64kb.mp3"
+      },
+      {
+       "titulo": "10. El príncipe feliz",
+       "archivo": "https://archive.org/download/elfantasmadecantervilleyotroscuentos_1712_librivox/cuentosdewilde_10_wilde_64kb.mp3"
+      },
+      {
+       "titulo": "11. El cumpleaños de la Infanta (Primera parte)",
+       "archivo": "https://archive.org/download/elfantasmadecantervilleyotroscuentos_1712_librivox/cuentosdewilde_12_wilde_64kb.mp3"
+      },
+      {
+       "titulo": "12. El cumpleaños de la Infanta (Segunda parte)",
+       "archivo": "https://archive.org/download/elfantasmadecantervilleyotroscuentos_1712_librivox/cuentosdewilde_13_wilde_64kb.mp3"
+      },
+      {
+       "titulo": "13. El niño estrella (Primera parte)",
+       "archivo": "https://archive.org/download/elfantasmadecantervilleyotroscuentos_1712_librivox/cuentosdewilde_15_wilde_64kb.mp3"
+      },
+      {
+       "titulo": "14. El niño estrella (Segunda parte)",
+       "archivo": "https://archive.org/download/elfantasmadecantervilleyotroscuentos_1712_librivox/cuentosdewilde_16_wilde_64kb.mp3"
+      },
+      {
+       "titulo": "15. El niño estrella (Tercera parte)",
+       "archivo": "https://archive.org/download/elfantasmadecantervilleyotroscuentos_1712_librivox/cuentosdewilde_17_wilde_64kb.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Leyendas y mitos",
+   "items": [
+    {
+     "titulo": "La mitología contada a los niños",
+     "autor": "Fernán Caballero",
+     "partes": [
+      {
+       "titulo": "1. Censura y aprobación de la obra - Prólogo de los editores",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_01_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "2. PRIMERA PARTE : Capítulos I y II",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_02_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "3. Capítulo III (Saturno) - IV (Cibeles) y V (Júpiter)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_03_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "4. Capítulo VI (Neptuno y las Ninfas Marinas) - VII (Plutón y el orco)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_04_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "5. Capítulo VIII (Minerva) - IX (Venus y Cupido)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_05_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "6. Capítulo X (Baco - Ariadna) - XI (Apolo y las musas)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_06_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "7. Capítulo XII (Diana) - Capítulo XIII (Hesculapio - Hebe - Némesis - Los cíclopes - Argos)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_07_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "8. Capítulo XIV (Atlas - Mercurio - Lares - Penates) - Capítulo XV ( Infierno, Averno u orco )",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_08_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "9. Capítulo XVI (Eolo - Boreas - Zéfiro - Eco - Proteo) - XVII (Animales Fabulosos)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_09_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "10. Capítulo XVIII (Divinidades campestres) - Capítulo XIX (Locuciones tomadas de la Mitología)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_10_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "11. SEGUNDA PARTE: Capítulo I (Hércules) - Capítulo II (Teseo )",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_11_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "12. Capítulo III (Agamenón y Orestes) - Capítulo IV (Ulises) - Capítulo V (Ulises)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_12_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "13. Capítulo VI (Castor y Pólux) - Capítulo VII (Edipo) - Capítulo VIII (Aquiles)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_13_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "14. Capítulo IX (Deucalion y Pirra) - Capítulo X (Jano)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_14_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "15. TERCERA PARTE: Capítulo I (Los siete sabios)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_15_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "16. Capítulo II (Licurgo) - Capítulo III (Sócrates) - Capítulo IV (Platón)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_16_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "17. Capítulo V (Aristóteles) - Capítulo VI (Heráclito) - Capítulo VII (Demócrito)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_17_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "18. Capítulo VIII (Crates) - Capítulo IX (Diógenes) - Capítulo X (Arístipo)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_18_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "19. Capítulo XI (Pitágoras) - Capítulo XII (Epicuro) - Capítulo XIII (Epitecto)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_19_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "20. Capítulo XIV (Teofrasto) - Capítulo XV (Herodoto) - Capítulo XVI (Hepaminondas)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_20_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "21. Capítulo XVII (Pelópidas) - Capítulo XVIII (Jenofonte) - Capítulo XIX (Mileíades y Cimon) - Capítulo XX (Homero)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_21_caballero_64kb.mp3"
+      },
+      {
+       "titulo": "22. Capítulo XXI (Esopo) - Capítulo XXII (Hesiodo, Pausanias, Píndaro, Sófocles, Eurípides, Esquiles) - Capítulo XXIII (Hipócrates)",
+       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_22_caballero_64kb.mp3"
+      }
+     ]
+    },
+    {
+     "titulo": "Leyendas de los indios guaraníes",
+     "autor": "Filiberto de Oliveira Cézar",
+     "partes": [
+      {
+       "titulo": "1. Advertencia - Los Guaraníes y las Misiones",
+       "archivo": "https://archive.org/download/leyendas_2411_librivox/leyendasguaranies_01_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "2. El Hogaraitèg (Hornero, ave)",
+       "archivo": "https://archive.org/download/leyendas_2411_librivox/leyendasguaranies_02_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "3. Kalila",
+       "archivo": "https://archive.org/download/leyendas_2411_librivox/leyendasguaranies_03_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "4. Ê- Yara (Padre de las Aguas)",
+       "archivo": "https://archive.org/download/leyendas_2411_librivox/leyendasguaranies_04_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "5. El Payé del Curundú (Amuleto indio)",
+       "archivo": "https://archive.org/download/leyendas_2411_librivox/leyendasguaranies_05_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "6. El Rio Agua Caliente",
+       "archivo": "https://archive.org/download/leyendas_2411_librivox/leyendasguaranies_06_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "7. Roè-Chovèg (El frio azul)",
+       "archivo": "https://archive.org/download/leyendas_2411_librivox/leyendasguaranies_07_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "8. Tepeig-porá (Baile de los lindos sueños)",
+       "archivo": "https://archive.org/download/leyendas_2411_librivox/leyendasguaranies_08_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "9. La Cadena de Oro",
+       "archivo": "https://archive.org/download/leyendas_2411_librivox/leyendasguaranies_09_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "10. El Padre de los Minuanes",
+       "archivo": "https://archive.org/download/leyendas_2411_librivox/leyendasguaranies_10_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "11. Aventuras de Juan Tuyá",
+       "archivo": "https://archive.org/download/leyendas_2411_librivox/leyendasguaranies_11_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "12. Orígen del Maíz",
+       "archivo": "https://archive.org/download/leyendas_2411_librivox/leyendasguaranies_12_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "13. El Hermano de los Zorros",
+       "archivo": "https://archive.org/download/leyendas_2411_librivox/leyendasguaranies_13_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "14. La Tumba Aérea",
+       "archivo": "https://archive.org/download/leyendas_2411_librivox/leyendasguaranies_14_oliveiracezar_64kb.mp3"
+      }
+     ]
+    },
+    {
+     "titulo": "Leyendas de los indios quechuas",
+     "autor": "Filiberto de Oliveira Cézar",
+     "partes": [
+      {
+       "titulo": "1. El Colla",
+       "archivo": "https://archive.org/download/leyendasdelosindiosquichuas_2411_librivox/leyendasquichuas_01_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "2. El puente del diablo",
+       "archivo": "https://archive.org/download/leyendasdelosindiosquichuas_2411_librivox/leyendasquichuas_02_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "3. Los Jigantes",
+       "archivo": "https://archive.org/download/leyendasdelosindiosquichuas_2411_librivox/leyendasquichuas_03_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "4. Los últimos Chulpas (Guerreros enanos)",
+       "archivo": "https://archive.org/download/leyendasdelosindiosquichuas_2411_librivox/leyendasquichuas_04_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "5. Pachac Coillatica (El Dios Iris)",
+       "archivo": "https://archive.org/download/leyendasdelosindiosquichuas_2411_librivox/leyendasquichuas_05_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "6. Origen de la lluvia (Illapantac)",
+       "archivo": "https://archive.org/download/leyendasdelosindiosquichuas_2411_librivox/leyendasquichuas_06_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "7. El Cumurí (Arriero de las montañas)",
+       "archivo": "https://archive.org/download/leyendasdelosindiosquichuas_2411_librivox/leyendasquichuas_07_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "8. La piedra cansada",
+       "archivo": "https://archive.org/download/leyendasdelosindiosquichuas_2411_librivox/leyendasquichuas_08_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "9. El águila agorera",
+       "archivo": "https://archive.org/download/leyendasdelosindiosquichuas_2411_librivox/leyendasquichuas_09_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "10. La maga de las serpientes",
+       "archivo": "https://archive.org/download/leyendasdelosindiosquichuas_2411_librivox/leyendasquichuas_10_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "11. Descubrimiento del Potosí",
+       "archivo": "https://archive.org/download/leyendasdelosindiosquichuas_2411_librivox/leyendasquichuas_11_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "12. Idilio de las montañas",
+       "archivo": "https://archive.org/download/leyendasdelosindiosquichuas_2411_librivox/leyendasquichuas_12_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "13. La Apacheta (Descanso en los caminos)",
+       "archivo": "https://archive.org/download/leyendasdelosindiosquichuas_2411_librivox/leyendasquichuas_13_oliveiracezar_64kb.mp3"
+      },
+      {
+       "titulo": "14. Champa Makanacui (Batalla sin orden)",
+       "archivo": "https://archive.org/download/leyendasdelosindiosquichuas_2411_librivox/leyendasquichuas_14_oliveiracezar_64kb.mp3"
+      }
+     ]
     }
    ]
   },
@@ -2872,100 +4205,6 @@
       {
        "titulo": "28. La ultima pagina",
        "archivo": "https://archive.org/download/edad_de_oro_1001_librivox/edaddeoro_27_marti_64kb.mp3"
-      }
-     ]
-    },
-    {
-     "titulo": "La mitología contada a los niños",
-     "autor": "Fernán Caballero",
-     "partes": [
-      {
-       "titulo": "1. Censura y aprobación de la obra - Prólogo de los editores",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_01_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "2. PRIMERA PARTE : Capítulos I y II",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_02_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "3. Capítulo III (Saturno) - IV (Cibeles) y V (Júpiter)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_03_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "4. Capítulo VI (Neptuno y las Ninfas Marinas) - VII (Plutón y el orco)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_04_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "5. Capítulo VIII (Minerva) - IX (Venus y Cupido)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_05_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "6. Capítulo X (Baco - Ariadna) - XI (Apolo y las musas)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_06_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "7. Capítulo XII (Diana) - Capítulo XIII (Hesculapio - Hebe - Némesis - Los cíclopes - Argos)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_07_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "8. Capítulo XIV (Atlas - Mercurio - Lares - Penates) - Capítulo XV ( Infierno, Averno u orco )",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_08_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "9. Capítulo XVI (Eolo - Boreas - Zéfiro - Eco - Proteo) - XVII (Animales Fabulosos)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_09_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "10. Capítulo XVIII (Divinidades campestres) - Capítulo XIX (Locuciones tomadas de la Mitología)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_10_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "11. SEGUNDA PARTE: Capítulo I (Hércules) - Capítulo II (Teseo )",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_11_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "12. Capítulo III (Agamenón y Orestes) - Capítulo IV (Ulises) - Capítulo V (Ulises)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_12_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "13. Capítulo VI (Castor y Pólux) - Capítulo VII (Edipo) - Capítulo VIII (Aquiles)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_13_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "14. Capítulo IX (Deucalion y Pirra) - Capítulo X (Jano)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_14_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "15. TERCERA PARTE: Capítulo I (Los siete sabios)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_15_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "16. Capítulo II (Licurgo) - Capítulo III (Sócrates) - Capítulo IV (Platón)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_16_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "17. Capítulo V (Aristóteles) - Capítulo VI (Heráclito) - Capítulo VII (Demócrito)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_17_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "18. Capítulo VIII (Crates) - Capítulo IX (Diógenes) - Capítulo X (Arístipo)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_18_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "19. Capítulo XI (Pitágoras) - Capítulo XII (Epicuro) - Capítulo XIII (Epitecto)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_19_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "20. Capítulo XIV (Teofrasto) - Capítulo XV (Herodoto) - Capítulo XVI (Hepaminondas)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_20_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "21. Capítulo XVII (Pelópidas) - Capítulo XVIII (Jenofonte) - Capítulo XIX (Mileíades y Cimon) - Capítulo XX (Homero)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_21_caballero_64kb.mp3"
-      },
-      {
-       "titulo": "22. Capítulo XXI (Esopo) - Capítulo XXII (Hesiodo, Pausanias, Píndaro, Sófocles, Eurípides, Esquiles) - Capítulo XXIII (Hipócrates)",
-       "archivo": "https://archive.org/download/mitologia_contada_a_los_ninos_1812_librivox/mitologia_22_caballero_64kb.mp3"
       }
      ]
     },

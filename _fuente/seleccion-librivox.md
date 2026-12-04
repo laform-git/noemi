@@ -41,3 +41,7 @@ Para comparar con las descargas de Oscar. Cada línea: título · autor · parte
 
 # Videos (YouTube, listas de reproducción) · 261203
 Canales oficiales: Smile and Learn - Español, Once Niñas y Niños (Canal Once, México), CuriosaMente. Listas narradas, 9 años en adelante. Se quitaron canales completos y Toycantando (para niños más chicos).
+
+# Agregados de la lista de Grok · 261203
+Esopo 3–6, Samaniego, Grimm 2–3, d'Aulnoy, von Schmid, Afanásiev, El Caballero Carmelo, Wilde (sin «La santa cortesana» ni poemas), Leyendas guaraníes y quechuas (sin apéndices), La Navidad en las montañas.
+No agregados: Supersticiones y leyendas mayas (texto antiguo para adultos), segundo Perrault (repetido), Rip Van Winkle (no hay versión en español en LibriVox).
