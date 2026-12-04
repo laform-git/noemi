@@ -14,30 +14,35 @@ HEAD = '''<!doctype html>
 <link rel="stylesheet" href="lectura.css">
 </head>
 <body>
-<nav class="top" aria-label="Navegación"><a href="../" class="b">‹ Mi librería</a></nav>
+<nav class="top" aria-label="Navegación"><a href="../" class="b">‹ Mi librería</a><button type="button" class="b" id="indice" hidden>☰ Índice</button></nav>
 <main class="wrap" id="texto">
 '''
 FOOT = '''</main>
-<nav class="bottom" aria-label="Más"><a href="../" class="b">‹ Volver a Mi librería</a></nav>
+<nav class="pager" id="pager" aria-label="Páginas" hidden><button type="button" class="b go" id="sig">Siguiente</button><button type="button" class="b" id="ant">Anterior</button></nav>
+<script src="lectura.js"></script>
 </body>
 </html>
 '''
 def inline(t): return re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', html.escape(t, quote=False))
 def build(md):
-    out, title, n, fuentes = [], 'Lectura', 0, False
+    out, title, n, fuentes = ['<section class="pag" data-t="Inicio">'], 'Lectura', 0, False
     for line in md.read_text().splitlines():
         L = line.strip()
         if not L: continue
         if L.startswith('# '): title = L[2:]; out.append(f'<h1>{inline(title)}</h1>')
         elif L.startswith('## '):
             h = L[3:]; fuentes = h.startswith(SIN_NUM)
-            if not fuentes: n += 1; h = f'{n}. {h}'
+            if not fuentes: n += 1
+            out.append('</section>')
+            out.append(f'<section class="pag" data-t="{html.escape(h)}">')
             out.append(f'<h2>{inline(h)}</h2>')
         elif L.startswith('> '): out.append(f'<p class="voz">{inline(L[2:])}</p>')
         elif L.startswith('? '): out.append(f'<p class="refl"><b>Para pensar en tu corazón:</b> {inline(L[2:])}</p>')
+        elif L.startswith('~ '): out.append(f'<p class="paso">{inline(L[2:])}</p>')
         elif L == 'FIN': out.append('<p class="fin">Fin.</p>')
         elif L.startswith('_') and L.endswith('_'): out.append(f'<p class="sub">{inline(L[1:-1])}</p>')
         else: out.append(f'<p class="sub">{inline(L)}</p>' if fuentes else f'<p>{inline(L)}</p>')
+    out.append('</section>')
     (OUT/f'{md.stem}.html').write_text(HEAD.format(t=html.escape(title)) + '\n'.join(out) + '\n' + FOOT)
     return md.stem, n
 for f in sorted(SRC.glob('*.md')):

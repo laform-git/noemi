@@ -1,6 +1,6 @@
 # La Virgen de Guadalupe y san Juan Diego
 
-_Una historia verdadera y bonita, para leer con calma. Cada parte tiene su título: con VoiceOver puedes saltar de un título a otro con el rotor. Después de cada parte hay una pregunta para pensar en tu corazón._
+_Una historia verdadera y bonita, para leer con calma. Cada parte es una página corta. Al final de cada página hay una pregunta para pensar en tu corazón, y luego el botón «Siguiente». Al final hay una meditación._
 
 ## Un tiempo muy triste
 
@@ -195,6 +195,32 @@ La Virgen de Guadalupe no quiere que la adoren a ella. Como en la imagen, ella s
 **Dios sale a buscarnos.** Aunque tomemos otro camino, Él viene a nuestro encuentro.
 
 **María nos lleva a Jesús.** Y nosotros podemos llevar a Jesús a nuestra familia, con cariño y paciencia.
+
+## Meditación: en el manto de la Virgen
+
+Esta meditación es para hacerla despacio, con mamá o tú sola. Hay pausas para respirar y escuchar dentro de tu corazón.
+
+~ Siéntate cómoda. Pon los pies en el suelo y las manos sobre tus piernas.
+
+~ Respira despacio por la nariz, contando hasta cuatro. Suelta el aire despacio. Hazlo tres veces.
+
+~ Imagina que es muy temprano, en diciembre. Sientes el aire fresco en tu cara y las piedras del camino bajo tus pies.
+
+~ De pronto escuchas un canto de muchísimos pájaros. Es suave y alegre. Quédate escuchándolo un momento.
+
+~ Ahora escuchas una voz dulce que dice tu nombre, con cariño, como Juan Diego escuchó «Juanito, Juan Dieguito».
+
+~ La Virgen se acerca. Sientes su manto sobre tus hombros, suave y calientito, como una cobija. Estás en el hueco de su manto, en el cruce de sus brazos.
+
+~ Hueles rosas frescas, como las que encontró Juan Diego en el cerro.
+
+~ Cuéntale a la Virgen, en silencio, lo que hoy te preocupa o te pone triste. Ella escucha todo.
+
+~ Ahora escucha lo que te dice a ti: «¿No estoy yo aquí, que soy tu madre? No tengas miedo».
+
+~ Quédate en silencio un momento, respirando despacio, sintiéndote cuidada.
+
+~ Para terminar, reza despacio un Ave María, o di: «Gracias, Madre mía. Llévame a Jesús».
 
 ## Una oración
 
