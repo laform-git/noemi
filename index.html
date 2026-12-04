@@ -18,7 +18,8 @@ body{margin:0;background:var(--bg);color:var(--fg);font:400 20px/1.45 "Atkinson 
 .wrap{max-width:720px;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) 16px 200px}
 h1{font-size:40px;line-height:1.05;margin:0 0 18px}
 h2{font-size:28px;margin:28px 0 12px}
-.atrasbar{margin:0 0 12px}
+.atrasbar{position:sticky;top:0;z-index:5;background:var(--bg);padding:max(8px,env(safe-area-inset-top)) 0 10px;border-bottom:2px solid var(--line);margin:0 0 12px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ruta{margin:0;font-weight:700;font-size:20px;line-height:1.25;color:var(--muted)}
 #atrasLib{display:inline-flex;align-items:center;min-height:56px;padding:8px 22px;border-radius:999px;border:3px solid var(--line);background:var(--card);color:var(--fg);font-family:inherit;font-weight:700;font-size:22px}
 .modo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 16px}
 .modo button{min-height:84px;border:0;border-radius:20px;font-family:inherit;font-weight:700;font-size:26px;background:var(--card);color:var(--fg);box-shadow:0 0 0 3px var(--line) inset}
@@ -52,7 +53,7 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
 </head>
 <body>
 <main class="wrap">
-  <nav class="atrasbar" aria-label="Regresar"><button type="button" id="atrasLib">‹ Atrás</button></nav>
+  <nav class="atrasbar" aria-label="Regresar"><button type="button" id="atrasLib">‹ Atrás</button><p class="ruta" id="ruta">Librería</p></nav>
   <h1>Mi librería</h1>
   <nav class="modo" id="modo" aria-label="Escuchar o leer"><button type="button" data-m="audio">🎧 Audio</button><button type="button" data-m="texto">📖 Texto</button></nav>
   <nav class="cats" id="cats" aria-label="Categorías"></nav>
@@ -93,7 +94,8 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
   $("modo").onclick=function(e){var b=e.target.closest("button");if(!b||!DATA)return;modo=b.dataset.m;store("noemi-modo",modo);book=-1;var c=+store("noemi-cat-"+modo);cat=(c>=0&&c<LST().length)?c:0;modos();cats();lista();say(modo==="texto"?"Libros para leer":"Libros para escuchar")};
   function cats(){$("cats").innerHTML=LST().map(function(c,i){return '<button type="button" aria-pressed="'+(i===cat)+'" data-i="'+i+'">'+esc(c.nombre)+'</button>'}).join("")}
   $("cats").onclick=function(e){var b=e.target.closest("button");if(!b)return;cat=+b.dataset.i;book=-1;store("noemi-cat-"+modo,cat);cats();lista();$("cat-t").focus()};
-  function lista(){
+  function ruta(){var r=["Librería",modo==="texto"?"Texto":"Audio"];if(DATA&&C())r.push(C().nombre);if(B())r.push(B().titulo);$("ruta").textContent=r.join(" / ")}
+  function lista(){ruta();
     var c=C(),bk=B();$("cat-t").tabIndex=-1;
     if(bk){
       $("cat-t").textContent=bk.titulo;
