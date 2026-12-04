@@ -11043,5 +11043,77 @@
     }
    ]
   }
+ ],
+ "texto": [
+  {
+   "nombre": "Cuentos y fábulas",
+   "items": [
+    {
+     "titulo": "Fábulas de Esopo 1",
+     "autor": "Esopo",
+     "enlace": "https://www.gutenberg.org/ebooks/21143.html.images"
+    },
+    {
+     "titulo": "Fábulas de Esopo 2",
+     "autor": "Esopo",
+     "enlace": "https://www.gutenberg.org/ebooks/20029.html.images"
+    },
+    {
+     "titulo": "Fábulas de Samaniego",
+     "autor": "Félix María de Samaniego",
+     "enlace": "https://www.gutenberg.org/ebooks/55206.html.images"
+    },
+    {
+     "titulo": "Fábulas literarias",
+     "autor": "Tomás de Iriarte",
+     "enlace": "https://www.gutenberg.org/ebooks/29497.html.images"
+    },
+    {
+     "titulo": "Fábulas y cuentos en verso",
+     "autor": "María Goyri",
+     "enlace": "https://www.gutenberg.org/ebooks/64058.html.images"
+    }
+   ]
+  },
+  {
+   "nombre": "Libros",
+   "items": [
+    {
+     "titulo": "Platero y yo",
+     "autor": "Juan Ramón Jiménez",
+     "enlace": "https://www.gutenberg.org/ebooks/9980.html.images"
+    },
+    {
+     "titulo": "Corazón: diario de un niño",
+     "autor": "Edmondo De Amicis",
+     "enlace": "https://www.gutenberg.org/ebooks/73486.html.images"
+    },
+    {
+     "titulo": "El libro de la selva (Las tierras vírgenes)",
+     "autor": "Rudyard Kipling",
+     "enlace": "https://www.gutenberg.org/ebooks/69552.html.images"
+    },
+    {
+     "titulo": "La isla del tesoro",
+     "autor": "Robert L. Stevenson",
+     "enlace": "https://www.gutenberg.org/ebooks/45438.html.images"
+    }
+   ]
+  },
+  {
+   "nombre": "Historia y tradiciones",
+   "items": [
+    {
+     "titulo": "La Virgen de Guadalupe y Juan Diego",
+     "autor": "Relato para niños",
+     "enlace": "lecturas/guadalupe.html"
+    },
+    {
+     "titulo": "La Edad de Oro",
+     "autor": "José Martí",
+     "enlace": "https://www.gutenberg.org/ebooks/19898.html.images"
+    }
+   ]
+  }
  ]
 }
