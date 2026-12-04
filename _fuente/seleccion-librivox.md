@@ -45,3 +45,8 @@ Canales oficiales: Smile and Learn - Español, Once Niñas y Niños (Canal Once,
 # Agregados de la lista de Grok · 261203
 Esopo 3–6, Samaniego, Grimm 2–3, d'Aulnoy, von Schmid, Afanásiev, El Caballero Carmelo, Wilde (sin «La santa cortesana» ni poemas), Leyendas guaraníes y quechuas (sin apéndices), La Navidad en las montañas.
 No agregados: Supersticiones y leyendas mayas (texto antiguo para adultos), segundo Perrault (repetido), Rip Van Winkle (no hay versión en español en LibriVox).
+
+# Ampliación · 261203
++46 libros LibriVox (novelas clásicas y ciencia ficción, mitos y leyendas incluyendo mexicanas, historia del descubrimiento y la conquista, poesía; Ciencia: Ramón y Cajal). Nueva categoría Poesía.
+Podcasts: 9 (Cráneo, Niñas rebeldes, Cuentos para niños y niñas, Cuentopía, Mitología griega y romana, Dioses héroes y monstruos, Historiografía mexicana, Astrobitácora, Descubrimientos de Radio Educación).
+Videos: 39 listas en 8 carpetas (Happy Learning, Smile and Learn, CuriosaMente, Astrum Español, El Robot de Platón, Academia Play, Canal Encuentro, Once Niñas y Niños). Matemáticas: 4 listas.

@@ -74,7 +74,7 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
   function say(t){$("aviso").textContent="";setTimeout(function(){$("aviso").textContent=t},50)}
   function C(){return DATA.categorias[cat]}
   function B(){return book>=0?C().items[book]:null}
-  function items(){return DATA?(B()?B().partes:C().items):[]}
+  function items(){return DATA?(B()?(B().partes||[]):C().items):[]}
   function isVid(x){return x&&/(^video\/|\.mp4$|\.mov$)/i.test(x.archivo||"")}
   function media(){return isVid(items()[cur])?vid:aud}
   fetch("medios.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){DATA=d;var c=+store("noemi-cat");if(c>=0&&c<d.categorias.length)cat=c;cats();lista()}).catch(function(){$("lista").innerHTML='<li class="vacio">No se pudo cargar la lista. Revisa el internet.</li>'});
@@ -84,6 +84,8 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
     var c=C(),bk=B();$("cat-t").tabIndex=-1;
     if(bk){
       $("cat-t").textContent=bk.titulo;
+      if(bk.enlaces){$("lista").innerHTML='<li><button type="button" class="item volver" id="volver">‹ Volver a '+esc(c.nombre)+'</button></li>'+
+        bk.enlaces.map(function(x){return '<li><a class="item" href="'+esc(x.enlace)+'" target="_blank" rel="noopener">'+esc(x.titulo)+'<span class="sr"> (abre otra app; para regresar, toca «Volver» arriba a la izquierda)</span></a></li>'}).join("");return}
       $("lista").innerHTML='<li><button type="button" class="item volver" id="volver">‹ Volver a '+esc(c.nombre)+'</button></li>'+
         bk.partes.map(function(x,i){return '<li><button type="button" class="item parte" data-i="'+i+'"'+(i===cur?' aria-current="true"':'')+'>'+esc(x.titulo)+'</button></li>'}).join("");
       return;
@@ -92,18 +94,19 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
     $("lista").innerHTML=c.items.length?c.items.map(function(x,i){
       if(x.enlace)return '<li><a class="item" href="'+esc(x.enlace)+'" target="_blank" rel="noopener">'+esc(x.titulo)+'<span class="sr"> (abre otra app; para regresar, toca «Volver» arriba a la izquierda)</span></a></li>';
       if(x.partes)return '<li><button type="button" class="item libro" data-b="'+i+'">'+esc(x.titulo)+(x.autor?'<small>'+esc(x.autor)+' · '+x.partes.length+' partes</small>':'')+'</button></li>';
+      if(x.enlaces)return '<li><button type="button" class="item libro" data-b="'+i+'">'+esc(x.titulo)+'<small>'+x.enlaces.length+(x.enlaces.length===1?' lista':' listas')+' de videos</small></button></li>';
       return '<li><button type="button" class="item" data-i="'+i+'"'+(i===cur?' aria-current="true"':'')+'>'+esc(x.titulo)+'</button></li>'}).join("")
       :'<li class="vacio">Todavía no hay nada aquí.</li>';
   }
   $("lista").onclick=function(e){
     var b=e.target.closest("button.item");if(!b)return;
     if(b.id==="volver"){var ob=book;book=-1;lista();var t=document.querySelector('[data-b="'+ob+'"]');if(t)t.focus();return}
-    if(b.dataset.b!=null){book=+b.dataset.b;var k=+store("noemi-libro:"+B().titulo)||0;lista();abrir(k,true);$("cat-t").focus();return}
+    if(b.dataset.b!=null){book=+b.dataset.b;if(B().enlaces){lista();$("cat-t").focus();return}var k=+store("noemi-libro:"+B().titulo)||0;lista();abrir(k,true);$("cat-t").focus();return}
     abrir(+b.dataset.i,true);
   };
   function abrir(i,go){
     var L=items();if(i<0||i>=L.length)return;
-    while(L[i]&&(L[i].enlace||L[i].partes)){i++;} if(!L[i])return;
+    while(L[i]&&(L[i].enlace||L[i].partes||L[i].enlaces)){i++;} if(!L[i])return;
     aud.pause();vid.pause();cur=i;var x=L[i],m=media();
     vid.hidden=m!==vid;m.src=x.archivo;m.playbackRate=rate;
     if(B())store("noemi-libro:"+B().titulo,i);
