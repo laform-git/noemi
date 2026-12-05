@@ -27,3 +27,7 @@ a:focus-visible,button:focus-visible{outline:4px solid var(--sky);outline-offset
 .pag[hidden]{display:none!important}
 .paginado .wrap{min-height:60vh}
 .bloque:focus{outline:none}
+
+/* El párrafo para VoiceOver cubre toda la página: al tocar en cualquier parte del texto, VoiceOver lee la página completa. */
+.pag{position:relative}
+.bloque.sr{position:absolute;inset:0;margin:0;padding:0;color:transparent;font-size:1px;line-height:1px;overflow:hidden;z-index:1;user-select:none;-webkit-user-select:none}
