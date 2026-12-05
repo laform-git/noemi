@@ -10959,14 +10959,10 @@
   {
    "nombre": "Podcasts",
    "items": [
-    {
-     "titulo": "Cráneo: ciencia para niños curiosos",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1701287435"
-    },
-    {
-     "titulo": "Cuentos de buenas noches para niñas rebeldes: mujeres que cambiaron el mundo",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1643740029"
-    },
+    {"titulo": "Niños católicos", "enlace": "https://podcasts.apple.com/mx/podcast/id1541675848"},
+    {"titulo": "El Evangelio del domingo para niños", "enlace": "https://podcasts.apple.com/mx/podcast/id1593731761"},
+    {"titulo": "Cráneo: ciencia para niños curiosos", "enlace": "https://podcasts.apple.com/mx/podcast/id1701287435"},
+    {"titulo": "Cuentos de buenas noches para niñas rebeldes: mujeres que cambiaron el mundo", "enlace": "https://podcasts.apple.com/mx/podcast/id1643740029"},
     {
      "titulo": "Cuentos para niños y niñas",
      "enlace": "https://podcasts.apple.com/mx/podcast/id1504016736"
