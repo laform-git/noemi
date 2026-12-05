@@ -1,16 +1,16 @@
 # ¿Por qué nos enfermamos?
 
-_Una lectura sobre la energía de tu cuerpo, una llave muy especial que se llama insulina, y tres cosas fáciles para cuidarla: moverte, dormir y comer comida de verdad. Cada parte es una página corta. Al final hay una meditación._
+_Una lectura seria sobre la energía de tu cuerpo, una llave muy especial que se llama insulina, y lo que de verdad pasa cuando la cansamos con demasiada azúcar. Todo lo que dice aquí es real: lo dicen los doctores. Y también te dice qué puedes hacer tú desde hoy. Cada parte es una página corta. Al final hay una meditación._
 
 ## Hay dos clases de enfermedades
 
 A veces te enfermas de gripa. Tienes mocos, tos y te sientes cansada. Unos días después te compones. Esa enfermedad la traen unos bichitos tan chiquitos que no se sienten, que se llaman **virus**.
 
-Pero hay otras enfermedades que no llegan de un día para otro. Van creciendo despacito, durante muchos años, sin que nadie se dé cuenta. Les pasan sobre todo a las personas grandes.
+Pero hay otras enfermedades que no llegan de un día para otro. Van creciendo en silencio, durante años, sin doler y sin que nadie se dé cuenta. Cuando por fin se notan, ya hicieron mucho daño, y muchas ya no tienen cura.
 
-Un científico que se llama **Benjamin Bikman** estudia esas enfermedades lentas. Él descubrió que muchas empiezan por lo mismo: por cómo el cuerpo maneja su **energía**.
+Un científico que se llama **Benjamin Bikman** estudia esas enfermedades silenciosas. Él explica que muchas empiezan por lo mismo: por cómo el cuerpo maneja su **energía**, y sobre todo por **demasiada azúcar**.
 
-Lo bueno es que tú, desde niña, puedes aprender a cuidar esa energía.
+Antes se pensaba que solo les pasaban a los abuelitos. Ya no es así. Hoy los doctores las encuentran en niños y en jóvenes. Por eso tienes que aprender esto desde ahora.
 
 ? ¿Te acuerdas de la última vez que tuviste gripa? ¿Qué te ayudó a sentirte mejor?
 
@@ -46,9 +46,33 @@ Eso mismo les pasa a las células. Si la insulina toca su puerta todo el tiempo,
 
 Entonces el páncreas hace más y más insulina para que lo escuchen. Las células se cansan todavía más. Es como un círculo que da vueltas.
 
-El doctor Bikman lo dice así: **«Demasiado de algo hace que el cuerpo deje de escucharlo»**. Con los años, ese cansancio de las células puede traer las enfermedades lentas de las personas grandes.
+El doctor Bikman lo dice así: **«Demasiado de algo hace que el cuerpo deje de escucharlo»**. Y lo más peligroso es que no duele. Puedes sentirte bien por fuera mientras por dentro tus células ya se están cansando.
 
 ? ¿Alguna vez dejaste de escuchar un sonido porque lo oías todo el día, como el refrigerador o el ventilador?
+
+## La diabetes: lo que pasa de verdad
+
+Si las células siguen sin escuchar durante años, el páncreas ya no puede más. El azúcar se queda flotando en la sangre, y eso es una enfermedad que se llama **diabetes**. No se quita. Una persona con diabetes tiene que picarse el dedo para medir su azúcar, y muchas tienen que inyectarse medicina todos los días, por el resto de su vida.
+
+En México, casi **una de cada cinco** personas adultas tiene diabetes. Y cada año hay más niños y jóvenes con ella.
+
+El azúcar de más en la sangre es como arena que raspa por dentro. Poco a poco lastima los tubitos por donde corre la sangre. Y entonces pasan cosas muy serias.
+
+? ¿Conoces a alguien que se pique el dedo para medir su azúcar? Pregúntale a mamá.
+
+## Lo que la diabetes le hace al cuerpo
+
+**Los nervios.** La diabetes puede dañar los nervios de los pies y a veces de las manos. Se sienten dormidos, con hormigueo o con dolor, y poco a poco dejan de sentir. Piensa en tus manos: con ellas lees, tocas tu iPhone y conoces el mundo. Tus manos valen muchísimo.
+
+**Los pies.** Si los pies no sienten, una herida pequeña no se nota, se infecta y no sana. A veces los doctores tienen que cortar un dedo o un pie para salvar a la persona. La diabetes es una de las causas más comunes de eso en el mundo.
+
+**Los riñones.** Los riñones limpian tu sangre. La diabetes los puede descomponer. Entonces la persona tiene que conectarse a una máquina que le limpia la sangre durante cuatro horas, tres veces cada semana. Eso se llama **diálisis**.
+
+**El corazón.** La diabetes hace mucho más fácil que el corazón se enferme y que llegue un infarto.
+
+No es un cuento para asustarte. Es lo que encuentran los doctores todos los días. Pero escucha bien: casi siempre **se puede evitar**, y se empieza a evitar desde niña.
+
+? ¿Qué parte de tu cuerpo quieres cuidar más? Dale gracias a Dios por ella ahorita.
 
 ## Tres cosas que cansan a las células
 
@@ -58,7 +82,7 @@ La segunda es **dormir poco**. Cuando no duermes lo suficiente, tu cuerpo se pon
 
 La tercera es **vivir preocupada o enojada mucho tiempo**. Cuando estás nerviosa, tu cuerpo saca energía de golpe, y la insulina tiene que trabajar de más.
 
-No pasa nada por un pastel en tu cumpleaños o por una noche de desvelo. Lo que cansa a las células es cuando pasa todos los días.
+Un pastel en tu cumpleaños no te enferma. Lo que enferma es el azúcar de todos los días: el refresco de diario, los dulces de diario, el pan dulce de diario. Ese es el que cansa a las células sin que te des cuenta.
 
 ? ¿Cuál de estas tres cosas te cuesta más trabajo: dejar los dulces, irte temprano a dormir o calmarte cuando estás nerviosa?
 
@@ -80,7 +104,7 @@ Después de comer, una caminata corta con mamá es un regalo para tus células.
 
 **Agua para la sed.** El agua natural no hace salir la insulina. El refresco sí, y mucho.
 
-Y los dulces se quedan para los días de fiesta: así saben más ricos.
+Y los dulces se quedan solo para los días de fiesta. No todos los días.
 
 ? Piensa en tu desayuno de hoy. ¿Tuvo comida de verdad? ¿Qué podrías agregar mañana?
 
@@ -90,7 +114,7 @@ Dios hizo tu cuerpo con mucho cuidado: cada célula, cada puerta y hasta la llav
 
 Cuando te mueves, duermes bien y comes comida de verdad, estás cuidando el regalo que Él te dio. Y estás ayudando a que tu cuerpo esté fuerte cuando seas grande.
 
-No tienes que hacerlo perfecto. Basta con dar un pasito cada día.
+Nadie lo puede hacer por ti. Ni mamá ni papá pueden escoger cada cosa que te llevas a la boca. Tú decides. Y cada vez que dices «no» a un refresco o a un dulce de más, estás protegiendo tus manos, tus pies, tus riñones y tu corazón para toda tu vida.
 
 ? ¿Qué pasito vas a dar mañana para que tus células te escuchen bien?
 
@@ -110,8 +134,10 @@ Esta meditación es para hacerla sentada o acostada, despacio. Puedes hacerla en
 
 ~ Escucha los sonidos de tu casa. Uno por uno, deja que se vayan. Tu cuerpo está tranquilo. Tus células también.
 
-~ Termina diciendo: «Jesús, gracias por mi cuerpo. Ayúdame a moverme, a dormir bien y a comer lo que me hace bien. Amén».
+~ Mueve los dedos de tus manos uno por uno, despacio. Siente cada uno. Estas manos son para toda tu vida.
+
+~ Termina diciendo: «Jesús, gracias por mi cuerpo. Dame fuerza para decir que no al azúcar de más. Ayúdame a moverme, a dormir bien y a comer lo que me hace bien. Amén».
 
 ## De dónde viene esta lectura
 
-De las ideas del científico Benjamin Bikman, profesor de metabolismo, en su curso «Why We Get Sick» («Por qué nos enfermamos»), contadas aquí con palabras sencillas y no tomadas del curso. De las recomendaciones de la Academia Estadounidense de Medicina del Sueño (nueve a doce horas para niños de 6 a 12 años).
+De las ideas del científico Benjamin Bikman, profesor de metabolismo, en su curso «Why We Get Sick» («Por qué nos enfermamos»), contadas aquí con palabras sencillas y no tomadas del curso. De la Encuesta Nacional de Salud y Nutrición de México 2022 (diabetes en adultos), y de lo que explican los Centros para el Control de Enfermedades de Estados Unidos y la Federación Internacional de Diabetes sobre los nervios, los pies, los riñones y el corazón. De las recomendaciones de la Academia Estadounidense de Medicina del Sueño (nueve a doce horas para niños de 6 a 12 años).

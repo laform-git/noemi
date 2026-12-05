@@ -1,6 +1,6 @@
 # El viaje del azúcar
 
-_Una lectura sobre lo que pasa en tu cuerpo cuando comes: qué comidas mandan el azúcar a tu sangre de golpe, por qué eso hace trabajar de más a la insulina, y trucos fáciles para que el azúcar viaje despacito. Cada parte es una página corta. Al final hay una meditación._
+_Una lectura seria sobre lo que pasa en tu cuerpo cuando comes azúcar: qué comidas la mandan a tu sangre de golpe, cuánta es demasiada, cómo engaña a tu cerebro y qué daño hace de verdad. Todo es real. Y al final, lo que tú puedes hacer. Cada parte es una página corta. Al final hay una meditación._
 
 ## Todo empieza en tu boca
 
@@ -36,11 +36,31 @@ Con la comida de escalera, la energía sube despacito y dura mucho más. Sin sus
 
 ? ¿Alguna vez te dio mucha hambre o sueño un rato después de comer dulces?
 
+## ¿Cuánta azúcar es demasiada?
+
+Los doctores dicen que una niña de tu edad debe comer **menos de seis cucharaditas** de azúcar agregada en todo el día. Todo el día junto.
+
+Un refresco de botella de medio litro, de los que se venden en la tiendita, tiene como **quince cucharaditas**. Eso es más del doble de lo de todo un día, en una sola botella.
+
+Haz este experimento con mamá: toma una cuchara chiquita y un vaso. Mete en el vaso quince cucharaditas de azúcar, una por una, contando en voz alta. Luego toca el montón con tus dedos y siente cuánto es. Eso es lo que hay dentro de un solo refresco.
+
+? Cuando cuentes las quince cucharaditas, ¿cuánto tiempo tardaste? ¿Te imaginas comerte todo eso de un trago?
+
+## El azúcar engaña a tu cerebro
+
+El azúcar hace que tu cerebro sienta un gustito muy fuerte. Y el cerebro aprende rápido: quiere más, y más, y más. Por eso es tan difícil dejar los dulces cuando ya te acostumbraste.
+
+Eso no quiere decir que seas mala o que no tengas fuerza. Quiere decir que el azúcar es tramposo. Las compañías que hacen dulces y refrescos lo saben, y por eso les ponen tanta.
+
+La buena noticia es que el cerebro también se puede desacostumbrar. Si dejas el azúcar unas semanas, la fruta empieza a saberte más dulce y los refrescos te van a saber empalagosos.
+
+? ¿Sientes que tu cuerpo te pide dulce aunque no tengas hambre? Eso es el azúcar hablando, no tú.
+
 ## El azúcar escondido
 
 Algunas comidas tienen azúcar escondido, aunque no lo parezca.
 
-Un refresco puede tener como **diez cucharaditas** de azúcar. Un jugo de caja tiene casi lo mismo. El yogur de sabor, el cereal de caja, la cátsup y muchas barritas también tienen azúcar.
+Un jugo de caja puede tener casi tanta azúcar como un refresco. El yogur de sabor, el cereal de caja, la cátsup y muchas barritas también tienen azúcar.
 
 Por eso la fruta entera es mucho mejor que el jugo. Cuando muerdes una manzana, sientes que truena y que tienes que masticarla. Eso que masticas se llama **fibra**, y hace que el azúcar viaje despacito. El jugo ya no tiene esa fibra.
 
@@ -50,13 +70,15 @@ Puedes pedirle a mamá que te lea cuánta azúcar tiene una comida, o preguntarl
 
 ## Cuando pasa todos los días
 
-Si la montaña rusa pasa de vez en cuando, tu cuerpo se compone solito. El problema es cuando pasa todos los días, muchas veces al día, durante muchos años.
+Si la montaña rusa pasa de vez en cuando, tu cuerpo se compone solito. El problema es cuando pasa todos los días, muchas veces al día. Y eso no se siente: no duele, hasta que un día ya hizo daño.
 
-Entonces la insulina tiene que trabajar sin descanso, y las células se cansan de escucharla. El azúcar que sobra se va al **hígado**, que lo guarda como grasa, como una bodega que recibe más cajas de las que puede sacar.
+**El hígado.** El azúcar que sobra se va al hígado, que lo convierte en grasa y la guarda adentro, como una bodega llena de cajas que ya no caben. Se llama **hígado graso**, y hoy muchos niños en México ya lo tienen sin saberlo.
 
-Con los años, eso puede cansar también al corazón y a la cabeza, que necesitan energía limpia para funcionar bien. Y el azúcar que se queda en tu boca alimenta a los bichitos que hacen agujeros en los dientes.
+**Las células.** La insulina trabaja sin descanso y las células se cansan de escucharla. Ese cansancio, con los años, se vuelve **diabetes**, una enfermedad que no se quita y que lastima los nervios, los pies, los riñones y el corazón.
 
-Por eso los doctores dicen: el azúcar, poquito y de vez en cuando.
+**Los dientes.** El azúcar que se queda en tu boca alimenta a los bichitos que hacen agujeros en los dientes. Duelen mucho, y un diente picado no vuelve a crecer.
+
+Por eso los doctores no dicen «poquito menos». Dicen: el azúcar, solo de vez en cuando.
 
 ? Pasa tu lengua por tus dientes. ¿Ya te los lavaste hoy?
 
@@ -70,7 +92,9 @@ Por eso los doctores dicen: el azúcar, poquito y de vez en cuando.
 
 **Camina después de comer.** Unos minutos de caminata con mamá ayudan a tus músculos a usar el azúcar sin necesitar tanta insulina.
 
-**Dulces para las fiestas.** Así se sienten especiales y saben más ricos.
+**Dulces solo en las fiestas.** No todos los días.
+
+**Cero refresco.** De todo lo que comes y tomas, el refresco es lo que más daño hace. Si dejas solo eso, ya diste el paso más grande.
 
 ? ¿Cuál de estos trucos vas a probar primero?
 
@@ -80,7 +104,7 @@ Dios nos regaló el sentido del gusto: lo dulce, lo salado, lo ácido como el li
 
 Pero un regalo se cuida. Cuando escoges comida de escalera casi siempre, tu cuerpo tiene energía que dura para jugar, aprender y crecer.
 
-No se trata de no comer dulces nunca. Se trata de saber que el azúcar hace un viaje, y de ayudarle a que viaje despacito.
+Nadie puede escoger por ti lo que te llevas a la boca. Tú decides. Ahora ya sabes la verdad sobre el azúcar, y saber la verdad te hace más fuerte que el azúcar.
 
 ? ¿Qué comida le agradeces a Dios hoy?
 
@@ -100,8 +124,10 @@ Para esta meditación necesitas un pedacito de manzana, una pasita o un gajo de 
 
 ~ Fíjate en el sabor: primero cómo llega, luego cómo cambia. Esa fruta está mandando su azúcar a tu cuerpo despacito, escalón por escalón.
 
-~ Cuando la tragues, di en tu corazón: «Gracias, Dios mío, por esta comida y por mi cuerpo. Ayúdame a escoger lo que me hace bien. Amén».
+~ Piensa: esto es dulce de verdad, con su fibra, de escalera. No necesito un refresco para sentir algo rico.
+
+~ Cuando la tragues, di en tu corazón: «Gracias, Dios mío, por esta comida y por mi cuerpo. Dame fuerza para escoger lo que me hace bien. Amén».
 
 ## De dónde viene esta lectura
 
-De las tablas de índice glucémico de Atkinson, Foster-Powell y Brand-Miller (Diabetes Care, 2008), de la guía de Harvard Health sobre los carbohidratos y el índice glucémico, y de las ideas del científico Benjamin Bikman sobre la insulina, contadas aquí con palabras sencillas.
+De las recomendaciones de la Asociación Americana del Corazón sobre azúcar agregada para niños (menos de 25 gramos, unas seis cucharaditas al día) y de la Organización Mundial de la Salud. Del etiquetado de los refrescos de 600 mililitros en México (más de 60 gramos de azúcar). De las tablas de índice glucémico de Atkinson, Foster-Powell y Brand-Miller (Diabetes Care, 2008), de la guía de Harvard Health sobre los carbohidratos y el índice glucémico, y de las ideas del científico Benjamin Bikman sobre la insulina, contadas aquí con palabras sencillas.
