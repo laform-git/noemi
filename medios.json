@@ -11217,6 +11217,21 @@
      "titulo": "Mi cuerpo fuerte",
      "autor": "Moverme, medir con mis pasos, comer y descansar",
      "enlace": "lecturas/cuerpo-fuerte.html"
+    },
+    {
+     "titulo": "¿Por qué nos enfermamos?",
+     "autor": "La llave de la insulina y cómo cuidarla",
+     "enlace": "lecturas/por-que-nos-enfermamos.html"
+    },
+    {
+     "titulo": "El viaje del azúcar",
+     "autor": "Comidas que suben rápido o despacito, y trucos para tu energía",
+     "enlace": "lecturas/viaje-del-azucar.html"
+    },
+    {
+     "titulo": "Cambia y gana: los carbohidratos",
+     "autor": "Refrescos, pan, pasta, dulces y qué comer en su lugar",
+     "enlace": "lecturas/cambia-y-gana.html"
     }
    ]
   }
