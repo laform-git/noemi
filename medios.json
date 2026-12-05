@@ -10960,12 +10960,36 @@
    "nombre": "Podcasts",
    "items": [
     {
+     "titulo": "Niños católicos",
+     "nota": "Apple Podcasts o Spotify",
+     "enlaces": [
+      {"titulo": "Escuchar en Apple Podcasts", "enlace": "https://podcasts.apple.com/mx/podcast/id1541675848"},
+      {"titulo": "Escuchar en Spotify", "enlace": "https://open.spotify.com/show/1F38S0qocsuJcvycaXBiA2"}
+     ]
+    },
+    {
+     "titulo": "El Evangelio del domingo para niños",
+     "nota": "Apple Podcasts o Spotify",
+     "enlaces": [
+      {"titulo": "Escuchar en Apple Podcasts", "enlace": "https://podcasts.apple.com/mx/podcast/id1593731761"},
+      {"titulo": "Escuchar en Spotify", "enlace": "https://open.spotify.com/show/2jnyWhT5geQApaQaiUgBCw"}
+     ]
+    },
+    {
      "titulo": "Cráneo: ciencia para niños curiosos",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1701287435"
+     "nota": "Apple Podcasts o Spotify",
+     "enlaces": [
+      {"titulo": "Escuchar en Apple Podcasts", "enlace": "https://podcasts.apple.com/mx/podcast/id1701287435"},
+      {"titulo": "Escuchar en Spotify", "enlace": "https://open.spotify.com/show/6b03C9GAPmaNEr559VLAuU"}
+     ]
     },
     {
      "titulo": "Cuentos de buenas noches para niñas rebeldes: mujeres que cambiaron el mundo",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1643740029"
+     "nota": "Apple Podcasts o Spotify",
+     "enlaces": [
+      {"titulo": "Escuchar en Apple Podcasts", "enlace": "https://podcasts.apple.com/mx/podcast/id1643740029"},
+      {"titulo": "Escuchar en Spotify", "enlace": "https://open.spotify.com/show/6kVhh2EGBUDIDgX7rvLylZ"}
+     ]
     },
     {
      "titulo": "Cuentos para niños y niñas",

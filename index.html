@@ -121,7 +121,7 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
     $("lista").innerHTML=c.items.length?c.items.map(function(x,i){
       if(x.enlace){var ext=/^https?:/.test(x.enlace);return '<li><a class="item'+(x.autor?' libro':'')+'" href="'+esc(x.enlace)+'"'+(ext?' target="_blank" rel="noopener"':'')+'>'+esc(x.titulo)+(x.autor?'<small>'+esc(x.autor)+'</small>':'')+(ext?'<span class="sr"> (abre otra página; para regresar, toca «Volver» arriba a la izquierda)</span>':'')+'</a></li>';}
       if(x.partes)return '<li><button type="button" class="item libro" data-b="'+i+'">'+esc(x.titulo)+(x.autor?'<small>'+esc(x.autor)+' · '+x.partes.length+' partes</small>':'')+'</button></li>';
-      if(x.enlaces)return '<li><button type="button" class="item libro" data-b="'+i+'">'+esc(x.titulo)+'<small>'+x.enlaces.length+(x.enlaces.length===1?' lista':' listas')+' de videos</small></button></li>';
+      if(x.enlaces)return '<li><button type="button" class="item libro" data-b="'+i+'">'+esc(x.titulo)+'<small>'+(x.nota?esc(x.nota):x.enlaces.length+(x.enlaces.length===1?' lista':' listas')+' de videos')+'</small></button></li>';
       return '<li><button type="button" class="item" data-i="'+i+'"'+(i===cur?' aria-current="true"':'')+'>'+esc(x.titulo)+'</button></li>'}).join("")
       :'<li class="vacio">Todavía no hay nada aquí.</li>';
   }
