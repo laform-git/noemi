@@ -11203,6 +11203,21 @@
      "titulo": "La Virgen de Guadalupe y san Juan Diego",
      "autor": "La historia completa, para niñas y niños",
      "enlace": "lecturas/guadalupe.html"
+    },
+    {
+     "titulo": "El Rosario en tus manos",
+     "autor": "Una oración que se reza con los dedos",
+     "enlace": "lecturas/rosario.html"
+    },
+    {
+     "titulo": "La Misa, parte por parte",
+     "autor": "Lo que pasa en la Misa y por qué importa",
+     "enlace": "lecturas/la-misa.html"
+    },
+    {
+     "titulo": "Fe, esperanza y caridad",
+     "autor": "Tres regalos de Dios en tu corazón",
+     "enlace": "lecturas/fe-esperanza-caridad.html"
     }
    ]
   },
