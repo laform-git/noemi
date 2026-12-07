@@ -9,3 +9,4 @@
 - STANDING RULES for everything in her library (Oscar 261203): always written for age 9–10, Spanish (MX); paged (one part per screen, big Siguiente/Anterior, Índice) for VoiceOver; every reading includes an age-appropriate meditation (sound/touch/smell imagery, never visual); she reads only with VoiceOver and touch, never with eyes.
 - Reading pages: lecturas/lectura.js gives each page ONE hidden <p class="bloque sr"> with all its text, covering the page; the visible text is aria-hidden. VoiceOver reads the whole page in one swipe or touch (role="text" alone still split it). Focus goes to that paragraph on Siguiente/Anterior.
 - Home page (261206): all sections on one page; audio sections named "Audio …", readings "Lee …", plus Música, Podcasts, Videos. Levels: Librería → sección → libro/carpeta.
+- NO personal content (Oscar 261206): no family voice messages, no recordings or notes from Oscar's personal files, no Mexican music section.
