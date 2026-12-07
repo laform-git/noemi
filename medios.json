@@ -10873,6 +10873,11 @@
    "nombre": "Sonidos del mundo",
    "items": [
     {
+     "titulo": "Juego: ¿Qué sonido es?",
+     "autor": "Escucha y adivina, diez sonidos",
+     "enlace": "juegos/que-sonido.html"
+    },
+    {
      "titulo": "Animales de la granja",
      "autor": "Escucha y adivina",
      "partes": [
@@ -11113,6 +11118,21 @@
      "titulo": "La Virgen de Guadalupe y san Juan Diego",
      "autor": "La historia completa, para niñas y niños",
      "enlace": "lecturas/guadalupe.html"
+    },
+    {
+     "titulo": "Las parábolas de Jesús",
+     "autor": "Cinco historias que contó Jesús",
+     "enlace": "lecturas/parabolas.html"
+    },
+    {
+     "titulo": "La Virgen María",
+     "autor": "Su vida, Lourdes y Fátima",
+     "enlace": "lecturas/virgen-maria.html"
+    },
+    {
+     "titulo": "Mis oraciones",
+     "autor": "Para aprenderlas de memoria",
+     "enlace": "lecturas/mis-oraciones.html"
     }
    ]
   },
@@ -11138,6 +11158,26 @@
      "titulo": "Cambia y gana: los carbohidratos",
      "autor": "Refrescos, pan, pasta, dulces y qué comer en su lugar",
      "enlace": "lecturas/cambia-y-gana.html"
+    }
+   ]
+  },
+  {
+   "nombre": "Lee leyendas de México",
+   "items": [
+    {
+     "titulo": "Leyendas de México",
+     "autor": "El conejo en la luna, los volcanes, el maíz y el colibrí",
+     "enlace": "lecturas/leyendas-mexicanas.html"
+    }
+   ]
+  },
+  {
+   "nombre": "Lee héroes valientes",
+   "items": [
+    {
+     "titulo": "Héroes valientes",
+     "autor": "Luis Braille, Helen Keller, José Feliciano y más",
+     "enlace": "lecturas/heroes-valientes.html"
     }
    ]
   },

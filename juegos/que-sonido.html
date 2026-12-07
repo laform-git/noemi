@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¿Qué sonido es? · Mi librería</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="../lecturas/lectura.css">
+<style>
+.juego{display:grid;gap:14px}
+.juego .b{width:100%;justify-content:center;min-height:76px;font-size:26px;border-radius:20px}
+.juego .oir{background:#1d4ed8;border-color:#1d4ed8;color:#fff;min-height:96px;font-size:28px}
+.juego .op{background:#ffd23f;border-color:#ffd23f;color:#5c4400}
+.juego .sig{background:#F97316;border-color:#F97316;color:#fff}
+.res{font-size:26px;font-weight:700;margin:6px 0}
+.pts{font-size:20px;color:var(--muted);font-weight:700}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Navegación"><a href="../" class="b" onclick="if(document.referrer.indexOf(location.origin+'/noemi/')===0&&history.length>1){history.back();return false}">‹ Mi librería</a></nav>
+<main class="wrap">
+<h1 tabindex="-1" id="tit">¿Qué sonido es?</h1>
+<p id="intro">Escucha un sonido y adivina qué es. Son diez sonidos. Para empezar, toca dos veces el botón «Empezar».</p>
+<p class="pts" id="pts" hidden></p>
+<div class="juego">
+  <button type="button" class="b oir" id="empezar">▶ Empezar</button>
+  <button type="button" class="b oir" id="oir" hidden>🔊 Escuchar el sonido</button>
+  <div id="ops" class="juego" role="group" aria-label="¿Qué es?"></div>
+  <p class="res" id="res" tabindex="-1" aria-live="polite"></p>
+  <button type="button" class="b sig" id="sig" hidden>Siguiente sonido</button>
+  <button type="button" class="b" id="otra" hidden>Jugar otra vez</button>
+</div>
+</main>
+<audio id="aud" preload="auto"></audio>
+<script>
+(function(){
+  var SND=[["La vaca", "https://archive.org/download/Sound_Effects/mooing%20cow.mp3"], ["El caballo", "https://archive.org/download/Sound_Effects/horse%201.mp3"], ["El gallo", "https://archive.org/download/Sound_Effects/rooster.mp3"], ["La gallina", "https://archive.org/download/Sound_Effects/hen%201.mp3"], ["Los pollitos y patitos", "https://archive.org/download/Sound_Effects/chirping%20ducklings.mp3"], ["El cerdo", "https://archive.org/download/Sound_Effects/pig%20snort.mp3"], ["La oveja", "https://archive.org/download/Sound_Effects/sheep%201.mp3"], ["La cabra", "https://archive.org/download/Sound_Effects/goat%202.mp3"], ["El burro", "https://archive.org/download/Sound_Effects/donkey%201.mp3"], ["El pato", "https://archive.org/download/Sound_Effects/duck%202.mp3"], ["El guajolote", "https://archive.org/download/Sound_Effects/turkeys%201.mp3"], ["El perro", "https://archive.org/download/Sound_Effects/barking%20dog%201.mp3"], ["El gato", "https://archive.org/download/Sound_Effects/cat%20meow%201.mp3"], ["El león", "https://archive.org/download/Sound_Effects/lion%20roar%201.mp3"], ["El elefante", "https://archive.org/download/Sound_Effects/elephant%201.mp3"], ["El lobo", "https://archive.org/download/Sound_Effects/howling%20wolf.mp3"], ["El oso", "https://archive.org/download/Sound_Effects/growling%20bear%202.mp3"], ["El mono", "https://archive.org/download/Sound_Effects/monkey%20screech.mp3"], ["El búho", "https://archive.org/download/Sound_Effects/owl%202.mp3"], ["La rana", "https://archive.org/download/Sound_Effects/bullfrog%202.mp3"], ["Los grillos", "https://archive.org/download/Sound_Effects/crickets.mp3"], ["Las abejas", "https://archive.org/download/Sound_Effects/bee%20swarm%201.mp3"], ["El lobo marino", "https://archive.org/download/Sound_Effects/SeaLion3.mp3"], ["Pájaros junto al río", "https://archive.org/download/Sound_Effects/birds%20by%20river.mp3"], ["El timbre", "https://archive.org/download/Sound_Effects/Doorbell.mp3"], ["La puerta que se abre", "https://archive.org/download/Sound_Effects/DoorOpen.mp3"], ["El reloj cucú", "https://archive.org/download/Sound_Effects/Cuckoo%20Clock.mp3"], ["La campana de la escuela", "https://archive.org/download/Sound_Effects/school%20bell.mp3"], ["Tomar agua", "https://archive.org/download/Sound_Effects/drinking%20water.mp3"], ["Un bebé feliz", "https://archive.org/download/Sound_Effects/happy%20baby%201.mp3"], ["Risas", "https://archive.org/download/Sound_Effects/general%20laughter.mp3"], ["Aplausos", "https://archive.org/download/Sound_Effects/Applause.mp3"], ["La lluvia", "https://archive.org/download/Sound_Effects/rainstorm.mp3"], ["El trueno", "https://archive.org/download/Sound_Effects/rolling%20thunder.mp3"], ["El viento", "https://archive.org/download/Sound_Effects/howling%20wind%202.mp3"], ["Las olas del mar", "https://archive.org/download/Sound_Effects/wave%20crashing.mp3"], ["La cascada", "https://archive.org/download/Sound_Effects/waterfall%202.mp3"], ["Un arroyo con pájaros", "https://archive.org/download/Sound_Effects/mountain%20stream%20w%3A%20birds%201.mp3"], ["Ballenas cantando", "https://archive.org/download/whale-songs-whale-sound-effects/Humpback_whale_song_2.mp3"]], $=function(i){return document.getElementById(i)}, aud=$("aud"), ronda=0, pts=0, cur=null, orden=[], RONDAS=10;
+  function mezcla(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+  function oir(){aud.pause();aud.src=cur[1];aud.currentTime=0;aud.play().catch(function(){});}
+  function nueva(){
+    if(ronda>=RONDAS){fin();return}
+    cur=orden[ronda];ronda++;
+    var otros=mezcla(SND.filter(function(s){return s[0]!==cur[0]})).slice(0,2);
+    var ops=mezcla([cur].concat(otros));
+    $("ops").innerHTML=ops.map(function(o){return '<button type="button" class="b op" data-t="'+o[0].replace(/"/g,'&quot;')+'">'+o[0]+'</button>'}).join("");
+    $("res").textContent="";$("sig").hidden=true;$("oir").hidden=false;$("pts").hidden=false;
+    $("pts").textContent="Sonido "+ronda+" de "+RONDAS+". Llevas "+pts+(pts===1?" punto.":" puntos.");
+    oir();setTimeout(function(){$("oir").focus()},60);
+  }
+  function fin(){
+    $("ops").innerHTML="";$("oir").hidden=true;$("sig").hidden=true;$("otra").hidden=false;
+    var msg = pts>=8?"¡Excelente oído!":pts>=5?"¡Muy bien!":"¡Buen trabajo! Con práctica tu oído se hace más fuerte.";
+    $("res").textContent="Terminaste. Adivinaste "+pts+" de "+RONDAS+". "+msg;$("pts").hidden=true;
+    setTimeout(function(){$("res").focus()},60);
+  }
+  $("empezar").onclick=function(){orden=mezcla(SND);ronda=0;pts=0;$("empezar").hidden=true;$("intro").hidden=true;$("otra").hidden=true;nueva()};
+  $("otra").onclick=$("empezar").onclick;
+  $("oir").onclick=oir;
+  $("ops").onclick=function(e){var b=e.target.closest("button");if(!b||$("ops").dataset.listo)return;
+    aud.pause();var ok=b.dataset.t===cur[0];if(ok)pts++;
+    $("ops").querySelectorAll("button").forEach(function(x){x.disabled=true});
+    $("res").textContent=(ok?"¡Correcto! ":"Casi. ")+"Era: "+(cur[0].charAt(0).toLowerCase()+cur[0].slice(1))+".";
+    $("pts").textContent="Sonido "+ronda+" de "+RONDAS+". Llevas "+pts+(pts===1?" punto.":" puntos.");
+    $("sig").hidden=false;$("sig").textContent=ronda>=RONDAS?"Ver mi resultado":"Siguiente sonido";
+    setTimeout(function(){$("res").focus()},60)};
+  $("sig").onclick=nueva;
+})();
+</script>
+</body>
+</html>
