@@ -1,7 +1,7 @@
 {
  "categorias": [
   {
-   "nombre": "Libros",
+   "nombre": "Audio libros",
    "items": [
     {
      "titulo": "La isla del tesoro",
@@ -3294,7 +3294,7 @@
    ]
   },
   {
-   "nombre": "Cuentos",
+   "nombre": "Audio cuentos",
    "items": [
     {
      "titulo": "Cuentos de la selva",
@@ -5579,7 +5579,7 @@
    ]
   },
   {
-   "nombre": "Leyendas y mitos",
+   "nombre": "Audio leyendas y mitos",
    "items": [
     {
      "titulo": "La mitología contada a los niños",
@@ -7274,7 +7274,7 @@
    ]
   },
   {
-   "nombre": "Historia y biografías",
+   "nombre": "Audio historia y biografías",
    "items": [
     {
      "titulo": "La Edad de Oro",
@@ -9087,7 +9087,7 @@
    ]
   },
   {
-   "nombre": "Ciencia",
+   "nombre": "Audio ciencia",
    "items": [
     {
      "titulo": "El arroyo: historia de un río",
@@ -9354,7 +9354,7 @@
    ]
   },
   {
-   "nombre": "Matemáticas",
+   "nombre": "Videos de matemáticas",
    "items": [
     {
      "titulo": "Las matemáticas en la naturaleza (video)",
@@ -9375,7 +9375,7 @@
    ]
   },
   {
-   "nombre": "Poesía",
+   "nombre": "Audio poesía",
    "items": [
     {
      "titulo": "Fábulas y verdades",
@@ -10802,6 +10802,41 @@
    ]
   },
   {
+   "nombre": "Lee historias de fe",
+   "items": [
+    {
+     "titulo": "La Virgen de Guadalupe y san Juan Diego",
+     "autor": "La historia completa, para niñas y niños",
+     "enlace": "lecturas/guadalupe.html"
+    }
+   ]
+  },
+  {
+   "nombre": "Lee mi salud",
+   "items": [
+    {
+     "titulo": "Mi cuerpo fuerte",
+     "autor": "Moverme, medir con mis pasos, comer y descansar",
+     "enlace": "lecturas/cuerpo-fuerte.html"
+    },
+    {
+     "titulo": "¿Por qué nos enfermamos?",
+     "autor": "La llave de la insulina y cómo cuidarla",
+     "enlace": "lecturas/por-que-nos-enfermamos.html"
+    },
+    {
+     "titulo": "El viaje del azúcar",
+     "autor": "Comidas que suben rápido o despacito, y trucos para tu energía",
+     "enlace": "lecturas/viaje-del-azucar.html"
+    },
+    {
+     "titulo": "Cambia y gana: los carbohidratos",
+     "autor": "Refrescos, pan, pasta, dulces y qué comer en su lugar",
+     "enlace": "lecturas/cambia-y-gana.html"
+    }
+   ]
+  },
+  {
    "nombre": "Música",
    "items": [
     {
@@ -10959,10 +10994,22 @@
   {
    "nombre": "Podcasts",
    "items": [
-    {"titulo": "Niños católicos", "enlace": "https://podcasts.apple.com/mx/podcast/id1541675848"},
-    {"titulo": "El Evangelio del domingo para niños", "enlace": "https://podcasts.apple.com/mx/podcast/id1593731761"},
-    {"titulo": "Cráneo: ciencia para niños curiosos", "enlace": "https://podcasts.apple.com/mx/podcast/id1701287435"},
-    {"titulo": "Cuentos de buenas noches para niñas rebeldes: mujeres que cambiaron el mundo", "enlace": "https://podcasts.apple.com/mx/podcast/id1643740029"},
+    {
+     "titulo": "Niños católicos",
+     "enlace": "https://podcasts.apple.com/mx/podcast/id1541675848"
+    },
+    {
+     "titulo": "El Evangelio del domingo para niños",
+     "enlace": "https://podcasts.apple.com/mx/podcast/id1593731761"
+    },
+    {
+     "titulo": "Cráneo: ciencia para niños curiosos",
+     "enlace": "https://podcasts.apple.com/mx/podcast/id1701287435"
+    },
+    {
+     "titulo": "Cuentos de buenas noches para niñas rebeldes: mujeres que cambiaron el mundo",
+     "enlace": "https://podcasts.apple.com/mx/podcast/id1643740029"
+    },
     {
      "titulo": "Cuentos para niños y niñas",
      "enlace": "https://podcasts.apple.com/mx/podcast/id1504016736"
@@ -11191,43 +11238,6 @@
        "enlace": "https://www.youtube.com/playlist?list=PLVBlddRXYB8d4jfnkgYLYv2iMim149z6n"
       }
      ]
-    }
-   ]
-  }
- ],
- "texto": [
-  {
-   "nombre": "Historias de fe",
-   "items": [
-    {
-     "titulo": "La Virgen de Guadalupe y san Juan Diego",
-     "autor": "La historia completa, para niñas y niños",
-     "enlace": "lecturas/guadalupe.html"
-    }
-   ]
-  },
-  {
-   "nombre": "Mi cuerpo y mi salud",
-   "items": [
-    {
-     "titulo": "Mi cuerpo fuerte",
-     "autor": "Moverme, medir con mis pasos, comer y descansar",
-     "enlace": "lecturas/cuerpo-fuerte.html"
-    },
-    {
-     "titulo": "¿Por qué nos enfermamos?",
-     "autor": "La llave de la insulina y cómo cuidarla",
-     "enlace": "lecturas/por-que-nos-enfermamos.html"
-    },
-    {
-     "titulo": "El viaje del azúcar",
-     "autor": "Comidas que suben rápido o despacito, y trucos para tu energía",
-     "enlace": "lecturas/viaje-del-azucar.html"
-    },
-    {
-     "titulo": "Cambia y gana: los carbohidratos",
-     "autor": "Refrescos, pan, pasta, dulces y qué comer en su lugar",
-     "enlace": "lecturas/cambia-y-gana.html"
     }
    ]
   }

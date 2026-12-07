@@ -18,7 +18,8 @@ body{margin:0;background:var(--bg);color:var(--fg);font:400 20px/1.45 "Atkinson 
 .wrap{max-width:720px;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) 16px 200px}
 h1{font-size:40px;line-height:1.05;margin:0 0 18px}
 h2{font-size:28px;margin:28px 0 12px}
-body.n0 #cats,body.n0 #cat-t,body.n0 #lista,body.n1 #modo,body.n1 #cat-t,body.n1 #lista,body.n1 .wrap>h1,body.n2 #modo,body.n2 #cats,body.n2 .wrap>h1,body.n3 #modo,body.n3 #cats,body.n3 .wrap>h1{display:none}
+body.n0 #cats,body.n0 #cat-t,body.n0 #lista,#modo{display:none!important}
+body.n1 #cat-t,body.n1 #lista,body.n2 #modo,body.n2 #cats,body.n2 .wrap>h1,body.n3 #modo,body.n3 #cats,body.n3 .wrap>h1{display:none}
 .ruta button{background:none;border:0;padding:6px 2px;font:inherit;color:var(--sky);text-decoration:underline;cursor:pointer}
 .ruta .sep{margin:0 6px}
 body.n0 .modo button{min-height:120px;font-size:30px}
@@ -59,7 +60,7 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
 <main class="wrap">
   <nav class="atrasbar" aria-label="Regresar"><button type="button" id="atrasLib">‹ Atrás</button><p class="ruta" id="ruta" aria-label="Estás en">Librería</p></nav>
   <h1>Librería</h1>
-  <nav class="modo" id="modo" aria-label="Escuchar o leer"><button type="button" data-m="audio">🎧 Audio</button><button type="button" data-m="texto">📖 Texto</button></nav>
+  <nav class="modo" id="modo" hidden></nav>
   <nav class="cats" id="cats" aria-label="Categorías"></nav>
   <h2 id="cat-t"></h2>
   <ol id="lista"></ol>
@@ -84,27 +85,27 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
 (function(){
   var $=function(i){return document.getElementById(i)};
   function store0(k){try{return localStorage.getItem(k)}catch(e){return null}}
-  var aud=$("aud"),vid=$("vid"),DATA=null,cat=0,enCat=false,depth=0,modo=store0("noemi-modo")==="texto"?"texto":"audio",book=-1,cur=-1,rate=1,sleepT=null,sleepMin=0;
+  var aud=$("aud"),vid=$("vid"),DATA=null,cat=0,enCat=false,depth=0,modo="audio",book=-1,cur=-1,rate=1,sleepT=null,sleepMin=0;
   function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
   function say(t){$("aviso").textContent="";setTimeout(function(){$("aviso").textContent=t},50)}
-  function LST(){return modo==='texto'?(DATA.texto||[]):DATA.categorias}
+  function LST(){return DATA.categorias}
   function C(){return LST()[cat]}
   function B(){return book>=0?C().items[book]:null}
   function items(){return DATA?(B()?(B().partes||[]):C().items):[]}
   function isVid(x){return x&&/(^video\/|\.mp4$|\.mov$)/i.test(x.archivo||"")}
   function media(){return isVid(items()[cur])?vid:aud}
-  fetch("medios.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){DATA=d;var c=+store("noemi-cat-"+modo);if(c>=0&&c<LST().length)cat=c;try{history.replaceState({d:0},"")}catch(x){}modos();cats();vista()}).catch(function(){$("lista").innerHTML='<li class="vacio">No se pudo cargar la lista. Revisa el internet.</li>'});
+  fetch("medios.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){DATA=d;var c=+store("noemi-cat");if(c>=0&&c<LST().length)cat=c;depth=1;try{history.replaceState({d:1},"")}catch(x){}modos();cats();vista()}).catch(function(){$("lista").innerHTML='<li class="vacio">No se pudo cargar la lista. Revisa el internet.</li>'});
   function modos(){document.body.classList.toggle("texto",modo==="texto");}
   $("modo").onclick=function(e){var b=e.target.closest("button");if(!b||!DATA)return;modo=b.dataset.m;store("noemi-modo",modo);book=-1;var c=+store("noemi-cat-"+modo);cat=(c>=0&&c<LST().length)?c:0;modos();cats();bajar(1);var f=$("cats").querySelector("button");if(f)f.focus()};
-  function cats(){$("cats").innerHTML=LST().map(function(c,i){return '<button type="button" aria-pressed="'+(i===cat)+'" data-i="'+i+'">'+esc(c.nombre)+'</button>'}).join("")}
-  $("cats").onclick=function(e){var b=e.target.closest("button");if(!b)return;cat=+b.dataset.i;book=-1;store("noemi-cat-"+modo,cat);cats();bajar(2);lista();$("cat-t").focus()};
+  function cats(){$("cats").innerHTML=LST().map(function(c,i){return '<button type="button" data-i="'+i+'">'+esc(c.nombre)+'</button>'}).join("")}
+  $("cats").onclick=function(e){var b=e.target.closest("button");if(!b)return;cat=+b.dataset.i;book=-1;store("noemi-cat",cat);cats();bajar(2);lista();$("cat-t").focus()};
   function bajar(d){depth=d;enCat=d>=2;try{history.pushState({d:d},"")}catch(x){}vista();window.scrollTo(0,0)}
   function vista(){var b=document.body;for(var k=0;k<4;k++)b.classList.toggle("n"+k,k===depth);b.classList.toggle("encat",depth>=2);ruta()}
   function irA(d){if(d>=depth)return;if(history.state&&history.state.d===depth){history.go(d-depth)}else{subir(d)}}
   function subir(d){var ob=book,oc=cat,od=depth;depth=d;enCat=d>=2;if(d<3)book=-1;vista();if(d>=2)lista();window.scrollTo(0,0);
     var t=null;if(d===2&&od===3)t=document.querySelector('#lista [data-b="'+ob+'"]');else if(d===1)t=document.querySelector('#cats button[data-i="'+oc+'"]');else if(d===0)t=document.querySelector('#modo button[data-m="'+modo+'"]');
     if(!t)t=$("atrasLib");setTimeout(function(){t.focus()},60)}
-  function ruta(){var r=[["Librería",0]];if(depth>=1)r.push([modo==="texto"?"Texto":"Audio",1]);if(depth>=2&&DATA&&C())r.push([C().nombre,2]);if(depth>=3&&B())r.push([B().titulo,3]);
+  function ruta(){var r=[["Librería",1]];if(depth>=2&&DATA&&C())r.push([C().nombre,2]);if(depth>=3&&B())r.push([B().titulo,3]);
     $("ruta").innerHTML=r.map(function(p,k){var last=k===r.length-1;return (k?'<span class="sep" aria-hidden="true">/</span>':'')+(last?'<span aria-current="page">'+esc(p[0])+'</span>':'<button type="button" data-d="'+p[1]+'">'+esc(p[0])+'</button>')}).join("")}
   $("ruta").onclick=function(e){var b=e.target.closest("button");if(b)irA(+b.dataset.d)};
   function lista(){ruta();
@@ -155,7 +156,7 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
     m.addEventListener("error",function(){if(m.src)say("No se pudo reproducir. Revisa el internet.")});
   });
   function save(){var x=items()[cur];if(x&&x.archivo)store("noemi-pos:"+x.archivo,media().currentTime)}
-  $("atrasLib").onclick=function(){ if(depth>0){irA(depth-1)} else {location.href="https://laform-git.github.io/#noemi"} };
+  $("atrasLib").onclick=function(){ if(depth>1){irA(depth-1)} else {location.href="https://laform-git.github.io/#noemi"} };
   window.addEventListener("popstate",function(e){var d=(e.state&&typeof e.state.d==="number")?e.state.d:0;if(d<depth)subir(d)});
   $("play").onclick=tog;
   $("next").onclick=function(){abrir(cur+1,true)};
