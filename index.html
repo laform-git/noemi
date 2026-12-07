@@ -23,6 +23,12 @@ body.n1 #cat-t,body.n1 #lista,body.n2 #modo,body.n2 #cats,body.n2 .wrap>h1,body.
 .ruta button{background:none;border:0;padding:6px 2px;font:inherit;color:var(--sky);text-decoration:underline;cursor:pointer}
 .ruta .sep{margin:0 6px}
 body.n0 .modo button{min-height:120px;font-size:30px}
+body:not(.n1) #rapido{display:none}
+.rapido{display:grid;gap:12px;margin:0 0 14px}
+.rapido button{min-height:72px;border:0;border-radius:18px;padding:12px 18px;text-align:left;font-family:inherit;font-weight:700;font-size:22px;line-height:1.2;background:var(--sky);color:#fff}
+.rapido button small{display:block;font-weight:400;font-size:17px;opacity:.95;margin-top:2px}
+.rapido .fav{background:#7a3e0f}
+.item.favbtn{background:var(--card);color:var(--fg);box-shadow:0 0 0 2px var(--line) inset;min-height:60px;font-size:20px}
 .atrasbar{position:sticky;top:0;z-index:5;background:var(--bg);padding:max(8px,env(safe-area-inset-top)) 0 10px;border-bottom:2px solid var(--line);margin:0 0 12px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .ruta{margin:0;font-weight:700;font-size:20px;line-height:1.25;color:var(--muted)}
 #atrasLib{display:inline-flex;align-items:center;min-height:56px;padding:8px 22px;border-radius:999px;border:3px solid var(--line);background:var(--card);color:var(--fg);font-family:inherit;font-weight:700;font-size:22px}
@@ -61,6 +67,7 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
   <nav class="atrasbar" aria-label="Regresar"><button type="button" id="atrasLib">‹ Atrás</button><p class="ruta" id="ruta" aria-label="Estás en">Librería</p></nav>
   <h1>Librería</h1>
   <nav class="modo" id="modo" hidden></nav>
+  <div class="rapido" id="rapido"></div>
   <nav class="cats" id="cats" aria-label="Categorías"></nav>
   <h2 id="cat-t"></h2>
   <ol id="lista"></ol>
@@ -89,7 +96,7 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
   function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
   function say(t){$("aviso").textContent="";setTimeout(function(){$("aviso").textContent=t},50)}
   function LST(){return DATA.categorias}
-  function C(){return LST()[cat]}
+  function C(){return cat===-1?{nombre:"Mis favoritos",items:[]}:LST()[cat]}
   function B(){return book>=0?C().items[book]:null}
   function items(){return DATA?(B()?(B().partes||[]):C().items):[]}
   function isVid(x){return x&&/(^video\/|\.mp4$|\.mov$)/i.test(x.archivo||"")}
@@ -97,12 +104,24 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
   fetch("medios.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){DATA=d;var c=+store("noemi-cat");if(c>=0&&c<LST().length)cat=c;depth=1;try{history.replaceState({d:1},"")}catch(x){}modos();cats();vista()}).catch(function(){$("lista").innerHTML='<li class="vacio">No se pudo cargar la lista. Revisa el internet.</li>'});
   function modos(){document.body.classList.toggle("texto",modo==="texto");}
   $("modo").onclick=function(e){var b=e.target.closest("button");if(!b||!DATA)return;modo=b.dataset.m;store("noemi-modo",modo);book=-1;var c=+store("noemi-cat-"+modo);cat=(c>=0&&c<LST().length)?c:0;modos();cats();bajar(1);var f=$("cats").querySelector("button");if(f)f.focus()};
-  function cats(){$("cats").innerHTML=LST().map(function(c,i){return '<button type="button" data-i="'+i+'">'+esc(c.nombre)+'</button>'}).join("")}
+  function J(k,d){try{return JSON.parse(store(k))||d}catch(e){return d}}
+  function favs(){return J("noemi-favs",[])}
+  function esFav(cn,t){return favs().some(function(f){return f.c===cn&&f.t===t})}
+  function togFav(){var cn=C().nombre,t=B().titulo,f=favs();if(esFav(cn,t)){f=f.filter(function(x){return !(x.c===cn&&x.t===t)});say("Quitado de favoritos")}else{f.unshift({c:cn,t:t});say("Guardado en favoritos")}store("noemi-favs",JSON.stringify(f));lista()}
+  function ir(cn,t){var ci=LST().findIndex(function(c){return c.nombre===cn});if(ci<0)return false;var bi=LST()[ci].items.findIndex(function(x){return x.titulo===t});if(bi<0)return false;cat=ci;book=-1;if(depth>=2){depth=2;try{history.replaceState({d:2},"")}catch(x){}}else{bajar(2)}book=bi;bajar(3);lista();$("cat-t").focus();return true}
+  function rapido(){var h="",u=J("noemi-ultimo",null),f=favs();
+    if(u)h+='<button type="button" id="seguir">▶ Seguir escuchando<small>'+esc(u.t)+(u.p?' · '+esc(u.p):'')+'</small></button>';
+    if(f.length)h+='<button type="button" class="fav" id="verfavs">★ Mis favoritos<small>'+f.length+(f.length===1?' guardado':' guardados')+'</small></button>';
+    $("rapido").innerHTML=h}
+  $("rapido").onclick=function(e){var b=e.target.closest("button");if(!b)return;
+    if(b.id==="seguir"){var u=J("noemi-ultimo",null);if(u&&ir(u.c,u.t)){abrir(u.i||0,true)}return}
+    if(b.id==="verfavs"){cat=-1;book=-1;bajar(2);lista();$("cat-t").focus()}};
+  function cats(){rapido();$("cats").innerHTML=LST().map(function(c,i){return '<button type="button" data-i="'+i+'">'+esc(c.nombre)+'</button>'}).join("")}
   $("cats").onclick=function(e){var b=e.target.closest("button");if(!b)return;cat=+b.dataset.i;book=-1;store("noemi-cat",cat);cats();bajar(2);lista();$("cat-t").focus()};
   function bajar(d){depth=d;enCat=d>=2;try{history.pushState({d:d},"")}catch(x){}vista();window.scrollTo(0,0)}
   function vista(){var b=document.body;for(var k=0;k<4;k++)b.classList.toggle("n"+k,k===depth);b.classList.toggle("encat",depth>=2);ruta()}
   function irA(d){if(d>=depth)return;if(history.state&&history.state.d===depth){history.go(d-depth)}else{subir(d)}}
-  function subir(d){var ob=book,oc=cat,od=depth;depth=d;enCat=d>=2;if(d<3)book=-1;vista();if(d>=2)lista();window.scrollTo(0,0);
+  function subir(d){var ob=book,oc=cat,od=depth;depth=d;enCat=d>=2;if(d<3)book=-1;if(d<=1)rapido();vista();if(d>=2)lista();window.scrollTo(0,0);
     var t=null;if(d===2&&od===3)t=document.querySelector('#lista [data-b="'+ob+'"]');else if(d===1)t=document.querySelector('#cats button[data-i="'+oc+'"]');else if(d===0)t=document.querySelector('#modo button[data-m="'+modo+'"]');
     if(!t)t=$("atrasLib");setTimeout(function(){t.focus()},60)}
   function ruta(){var r=[["Librería",1]];if(depth>=2&&DATA&&C())r.push([C().nombre,2]);if(depth>=3&&B())r.push([B().titulo,3]);
@@ -110,11 +129,13 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
   $("ruta").onclick=function(e){var b=e.target.closest("button");if(b)irA(+b.dataset.d)};
   function lista(){ruta();
     var c=C(),bk=B();$("cat-t").tabIndex=-1;
+    if(cat===-1){$("cat-t").textContent="Mis favoritos";var f=favs();$("lista").innerHTML=f.length?f.map(function(x,i){return '<li><button type="button" class="item libro" data-fav="'+i+'">'+esc(x.t)+'<small>'+esc(x.c)+'</small></button></li>'}).join(""):'<li class="vacio">Todavía no tienes favoritos.</li>';return}
     if(bk){
       $("cat-t").textContent=bk.titulo;
-      if(bk.enlaces){$("lista").innerHTML=
+      var fb='<li><button type="button" class="item favbtn" id="favbtn">'+(esFav(c.nombre,bk.titulo)?'★ Quitar de favoritos':'☆ Guardar en favoritos')+'</button></li>';
+      if(bk.enlaces){$("lista").innerHTML=fb+
         bk.enlaces.map(function(x){return '<li><a class="item" href="'+esc(x.enlace)+'" target="_blank" rel="noopener">'+esc(x.titulo)+'<span class="sr"> (abre otra app; para regresar, toca «Volver» arriba a la izquierda)</span></a></li>'}).join("");return}
-      $("lista").innerHTML=
+      $("lista").innerHTML=fb+
         bk.partes.map(function(x,i){return '<li><button type="button" class="item parte" data-i="'+i+'"'+(i===cur?' aria-current="true"':'')+'>'+esc(x.titulo)+'</button></li>'}).join("");
       return;
     }
@@ -128,7 +149,8 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
   }
   $("lista").onclick=function(e){
     var b=e.target.closest("button.item");if(!b)return;
-    if(b.id==="volver"){$("atrasLib").onclick();return}
+    if(b.id==="favbtn"){togFav();$("favbtn").focus();return}
+    if(b.dataset.fav!=null){var f=favs()[+b.dataset.fav];if(f)ir(f.c,f.t);return}
     if(b.dataset.b!=null){book=+b.dataset.b;bajar(3);if(B().enlaces){lista();$("cat-t").focus();return}var k=+store("noemi-libro:"+B().titulo)||0;lista();abrir(k,true);$("cat-t").focus();return}
     abrir(+b.dataset.i,true);
   };
@@ -137,7 +159,7 @@ button:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset
     while(L[i]&&(L[i].enlace||L[i].partes||L[i].enlaces)){i++;} if(!L[i])return;
     aud.pause();vid.pause();cur=i;var x=L[i],m=media();
     vid.hidden=m!==vid;m.src=x.archivo;m.playbackRate=rate;
-    if(B())store("noemi-libro:"+B().titulo,i);
+    if(B()){store("noemi-libro:"+B().titulo,i);if(cat>=0)store("noemi-ultimo",JSON.stringify({c:C().nombre,t:B().titulo,i:i,p:x.titulo}))}
     var pos=+store("noemi-pos:"+x.archivo)||0;
     m.onloadedmetadata=function(){if(pos>5&&pos<m.duration-5)m.currentTime=pos};
     $("now").textContent=(B()?B().titulo+" · ":"")+x.titulo;
