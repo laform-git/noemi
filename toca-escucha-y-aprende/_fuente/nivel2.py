@@ -12,6 +12,7 @@ COMMON = "https://www.commonsensemedia.org/es/listas/los-mejores-podcasts-biling
 BME = "https://www.bemyeyes.com/terms-conditions/"
 ONCE_SEEING = "https://club.once.es/afiliados/servicios/autonomia-personal-y-tecnologia/tiflotecnologia/valoraciones-de-accesibilidad-de-aplicaciones-para-moviles/seeing-ai-1/seeing-ai-ios.pdf"
 SONOKIDS = "https://www.sonokids.org/ballyland-early-learning/ballyland-game-apps/ballyland-magico/"
+BALLY_APP = "https://apps.apple.com/la/app/ballyland-m%C3%A1gico/id1464505914"
 AFB27 = "https://afb.org/ios-27-accessibility"
 AFB26 = "https://afb.org/blog/entry/ios-26-accessibility-features"
 
@@ -332,8 +333,8 @@ APPS = dict(
    "<ul><li>🟢 <b>Lazarillo</b> (gratis, hecha en Chile, en español). Un GPS que dice en voz alta las calles, los cruces y los lugares cercanos. Para ella, por ahora, solo caminando con un adulto. No revisé qué tan completos están sus datos en su ciudad: pruébenla en una calle que conozcan.</li></ul>"]),
   ("Para aprender VoiceOver jugando", [
    "<ul>"
-   f"<li>🟡 <b>Ballyland Mágico</b> (Sonokids). Un juego en español hecho para que niños ciegos aprendan los gestos de VoiceOver: arrastrar un dedo, dos toques, deslizar con uno y con tres dedos. {a(SONOKIDS, 'Su página')} lo presenta como juego para iPad, no para iPhone, y no la actualizan desde 2020: revisa en la App Store si sigue disponible.</li>"
-   "<li>✅ <b>Práctica de VoiceOver.</b> Está en <span class=\"path\">Configuración → Accesibilidad → VoiceOver</span>. Ella hace un gesto y el iPhone le dice cuál fue, sin abrir nada. Gratis y siempre a la mano.</li>"
+   "<li>✅ <b>Práctica de VoiceOver y Tutorial de VoiceOver.</b> Están en Configuración, Accesibilidad, VoiceOver. Ella hace un gesto y el iPhone le dice cuál fue. Gratis y siempre a la mano. Empiecen por aquí.</li>"
+   f"<li>🟡 <b>Ballyland Mágico</b> (Sonokids). Un juego en español para aprender gestos: arrastrar un dedo, dos toques, deslizar con uno y con tres dedos. {a(SONOKIDS, 'Su página')} lo presenta como juego de iPad y no lo actualizan desde 2020. Pruébenlo como extra, no como el primer paso. {a(BALLY_APP, 'Ábrelo en la App Store')} y confirma si funciona en el iPhone.</li>"
    "</ul>"]),
   ("Para escuchar", [
    "<ul>"

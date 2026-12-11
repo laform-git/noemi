@@ -6,6 +6,7 @@ from lupa import LUPA_SECS, LUPA_APPLE, LUPA_SUM
 from encontrar import PAGINAS as ENC
 from nivel3 import LECCIONES3
 from nivel4 import LECCIONES4, REPASO_INTRO
+from guias import GUIAS
 LECCIONES = NIVEL1 + LECCIONES2 + LECCIONES3 + LECCIONES4
 NIVELES = [('Nivel 1 · Primeros pasos', NIVEL1), ('Nivel 2 · Apps, música y mensajes', LECCIONES2), ('Nivel 3 · Seguridad, llamadas, cámara y braille', LECCIONES3), ('Nivel 4 · La escuela y hacer cosas sola', LECCIONES4)]
 
@@ -43,7 +44,7 @@ def leccion(L):
     nos = ''.join(f'<p>{html.escape(p["text"])}</p>' for s in L['secciones'] for p in s['pantallas'])
     rot = L.get('rotulo') or f'Lección {n}'
     return (HEAD + f'<title>{rot} · {SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="estilo.css">\n<script src="../lib/tech-theme.js" data-toggle="bottom" data-lang="es"></script>\n</head><body>\n'
-            f'<main id="app"></main>\n<noscript><div style="padding:20px;font-size:24px"><h1>{rot}: {html.escape(L["titulo"])}</h1>{nos}</div></noscript>\n'
+            f'<a class="skip" href="#contenido">Saltar al contenido</a>\n<main id="contenido"></main>\n<noscript><div style="padding:20px;font-size:24px"><h1>{rot}: {html.escape(L["titulo"])}</h1>{nos}</div></noscript>\n'
             f'<script>window.LECCION={js};</script>\n<script src="toca.js"></script>\n<script src="leccion.js"></script>\n</body></html>\n')
 
 def repaso(k, nombre, Ls):
@@ -85,7 +86,7 @@ def mama(L):
         secs.append(f'  <section class="sec say apple" style="--k:var(--sky)">\n    <h2>Aprende más con Apple</h2>\n    <p>Guías oficiales de Apple, en español, sobre lo que vio esta lección:</p>\n    <ul>{lis}</ul>\n  </section>\n')
     nxt = (f'<a class="next" href="leccion-{n+1}-mama.html"><small>Siguiente</small>Notas de la lección {n+1}</a>' if n < N
            else '<a class="next" href="./"><small>Inicio</small>Todas las lecciones</a>')
-    return (HEAD + f'<title>Lección {n} · Notas para mamá · {SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="mama.css">\n<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>\n</head><body>\n<main class="wrap">\n'
+    return (HEAD + f'<title>Lección {n} · Notas para mamá · {SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="mama.css">\n<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>\n</head><body>\n<main id="contenido" class="wrap">\n'
             f'  <p class="kicker">{SERIE} · Lección {n}</p>\n  <h1>Notas para mamá: {html.escape(L["titulo"])}</h1>\n  <p class="vo-link"><a href="voiceover.html">Encender o apagar VoiceOver</a></p>\n\n' + VOICE + '\n' + '\n'.join(secs) +
             f'\n  <nav class="end" aria-label="Más">\n    <a href="leccion-{n}.html"><small>Volver</small>La lección de ella</a>\n    {nxt}\n  </nav>\n</main>\n<script src="mama.js"></script>\n</body></html>\n')
 
@@ -111,7 +112,7 @@ def voiceover():
     secs = [f'  <section class="sec say" style="--k:var(--c{k%6+1})">\n    <h2>{h}</h2>\n    ' + '\n    '.join(parts) + '\n  </section>\n' for k, (h, parts) in enumerate(VO_SECS)]
     lis = ''.join(f'<li><a href="{u}" target="_blank" rel="noopener">{html.escape(t)}</a></li>' for t, u in VO_APPLE)
     secs.append(f'  <section class="sec say apple" style="--k:var(--sky)">\n    <h2>Aprende más con Apple</h2>\n    <ul>{lis}</ul>\n  </section>\n')
-    return (HEAD + f'<title>Encender y apagar VoiceOver · {SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="mama.css">\n<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>\n</head><body>\n<main class="wrap">\n'
+    return (HEAD + f'<title>Encender y apagar VoiceOver · {SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="mama.css">\n<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>\n</head><body>\n<main id="contenido" class="wrap">\n'
             f'  <p class="kicker">{SERIE} · Para empezar</p>\n  <h1>Encender y apagar VoiceOver</h1>\n  <p class="vo-sum"><b>Tres clics</b> al botón lateral, o di <b>«Oye Siri, activa VoiceOver»</b> o <b>«desactiva VoiceOver»</b>.</p>\n\n' + VOICE + '\n' + '\n'.join(secs) +
             '\n  <nav class="end" aria-label="Más">\n    <a href="./"><small>Inicio</small>Todas las lecciones</a>\n    <a class="next" href="leccion-1.html"><small>Empezar</small>Lección 1</a>\n  </nav>\n</main>\n<script src="mama.js"></script>\n</body></html>\n')
 
@@ -119,7 +120,7 @@ def lupa():
     secs = [f'  <section class="sec say" style="--k:var(--c{k%6+1})">\n    <h2>{h}</h2>\n    ' + '\n    '.join(parts) + '\n  </section>\n' for k, (h, parts) in enumerate(LUPA_SECS)]
     lis = ''.join(f'<li><a href="{u}" target="_blank" rel="noopener">{html.escape(t)}</a></li>' for t, u in LUPA_APPLE)
     secs.append(f'  <section class="sec say apple" style="--k:var(--sky)">\n    <h2>Aprende más con Apple</h2>\n    <ul>{lis}</ul>\n  </section>\n')
-    return (HEAD + f'<title>Cómo usar la Lupa · {SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="mama.css">\n<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>\n</head><body>\n<main class="wrap">\n'
+    return (HEAD + f'<title>Cómo usar la Lupa · {SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="mama.css">\n<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>\n</head><body>\n<main id="contenido" class="wrap">\n'
             f'  <p class="kicker">{SERIE} · Para ella y para mamá</p>\n  <h1>Cómo usar la Lupa</h1>\n  <p class="vo-sum">{LUPA_SUM}</p>\n\n' + VOICE + '\n' + '\n'.join(secs) +
             '\n  <nav class="end" aria-label="Más">\n    <a href="./"><small>Inicio</small>Todas las lecciones</a>\n    <a class="next" href="apps.html"><small>Para mamá</small>Apps recomendadas</a>\n  </nav>\n</main>\n<script src="mama.js"></script>\n</body></html>\n')
 
@@ -129,7 +130,7 @@ def encontrar(i):
     sig = ENC[i+1] if i+1 < len(ENC) else None
     nxt = f'    <a class="next" href="{sig[0]}"><small>Siguiente</small>{sig[1]}</a>\n' if sig else '    <a class="next" href="para-mama.html"><small>Para mamá</small>Todo para mamá</a>\n'
     ini = '' if i == 0 else '    <a href="encontrar.html"><small>Inicio</small>Cómo encontrar contenido</a>\n'
-    return (HEAD + f'<title>{t} · {SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="mama.css">\n<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>\n</head><body>\n<main class="wrap">\n'
+    return (HEAD + f'<title>{t} · {SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="mama.css">\n<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>\n</head><body>\n<main id="contenido" class="wrap">\n'
             f'  <p class="kicker">{SERIE} · Para mamá · Encontrar contenido</p>\n  <h1>{t}</h1>\n  <p class="vo-sum">{suma}</p>\n\n' + VOICE + '\n' + '\n'.join(secs) +
             '\n  <nav class="end" aria-label="Más">\n' + ini + nxt + '  </nav>\n</main>\n<script src="mama.js"></script>\n</body></html>\n')
 
@@ -171,10 +172,13 @@ CSS_HOME = (
  'button.danger{min-height:56px;border-radius:14px;border:2px solid #b42318;background:#fff;color:#b42318;font:700 18px var(--font);padding:0 18px;cursor:pointer}\n'
  '.diploma{border:6px double var(--ok);border-radius:24px;padding:26px 20px;text-align:center;margin:10px 0 20px}\n.diploma h1{color:var(--ok)}\n.diploma p{font-size:24px}\n'
  '.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}\n'
- 'a:focus-visible,button:focus-visible{outline:4px solid var(--sky);outline-offset:3px}\n')
+ 'a:focus-visible,button:focus-visible{outline:4px solid var(--sky);outline-offset:3px}\n'
+ '.skip{position:absolute;left:8px;top:8px;padding:12px 16px;background:#1d4ed8;color:#fff;font-weight:700;border-radius:12px;z-index:30;transform:translateY(-200%);text-decoration:none}.skip:focus{transform:none}\n'
+ '.areas{display:grid;gap:8px;margin:0 0 16px}.areas a{display:flex;align-items:center;min-height:52px;padding:10px 14px;border-radius:14px;font-weight:700;text-decoration:none;color:#1d4ed8;background:#fff;box-shadow:inset 0 0 0 3px #1d4ed8}.areas a[aria-current="page"]{background:#1d4ed8;color:#fff}\n'
+ '@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}\n')
 
 def pagina(titulo, cuerpo, script=''):
-    return (HEAD + f'<title>{titulo}</title>\n{FONT}\n<style>\n{CSS_HOME}</style>\n<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>\n</head><body>\n<main class="wrap">\n'
+    return (HEAD + f'<title>{titulo}</title>\n{FONT}\n<style>\n{CSS_HOME}</style>\n<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>\n</head><body>\n<main id="contenido" class="wrap">\n'
             + cuerpo + '</main>\n<p class="sr" id="aviso" aria-live="assertive"></p>\n<script src="toca.js"></script>\n' + (f'<script>\n{script}\n</script>\n' if script else '') + '</body></html>\n')
 
 def orden():
@@ -214,12 +218,26 @@ def index():
         return '\n'.join(items)
     niveles = ''.join(f'  <section class="lvl" aria-labelledby="n{k}">\n    <h2 id="n{k}">{html.escape(nombre.replace(" · ", ": "))}</h2>\n    <ol>\n{lista(k, Ls, nombre)}\n    </ol>\n  </section>\n'
                       for k, (nombre, Ls) in enumerate(NIVELES, 1))
-    cuerpo = (f'  <h1>{SERIE}</h1>\n  <p class="lede">Aprende a usar tu iPhone con tus oídos y tus manos.</p>\n'
+    areas = ('  <nav class="areas" aria-label="Secciones">'
+              '<a href="../iphone-y-ios/">iPhone y iOS</a>'
+              '<a href="./" aria-current="page">Toca, escucha y aprende</a>'
+              '<a href="../libreria.html">Mi librería</a></nav>\n')
+    cuerpo = (areas +
+              f'  <h1>{SERIE}</h1>\n'
+              '  <p class="lede">Esto es para ti. Aprendes a usar el iPhone con los oídos y las manos. Empieza en la lección 1. Si ya empezaste, el botón de abajo te lleva a donde te quedaste.</p>\n'
+              '  <p class="lede">Mamá: las notas de cada lección están en Notas para mamá.</p>\n'
               '  <a class="big cont" id="cont" href="leccion-1.html"><span class="t">Empieza: Lección 1</span><span class="s">¿Qué es la accesibilidad?</span></a>\n'
+              '  <section class="help" aria-labelledby="atora"><h2 id="atora">Si te atoras</h2>'
+              '<p>Tres clics al botón lateral, o di: Oye Siri, desactiva VoiceOver.</p>'
+              '<p><a href="voiceover.html">Abrir Encender y apagar VoiceOver</a></p></section>\n'
               '  <a class="big col" href="sonidos.html"><span class="t">Mis sonidos</span><span class="s" id="colN">Gana un sonido con cada lección.</span></a>\n'
               + niveles +
               '  <a class="big dip" href="diploma.html"><span class="t">Mi diploma</span><span class="s" id="dipN">Termina todo para ganarlo.</span></a>\n'
-              '  <a class="apps" href="para-mama.html">Para mamá<small>Notas de cada lección, cómo encender VoiceOver, la Lupa, apps recomendadas y ayuda de Apple.</small></a>\n')
+              '  <a class="apps" href="aprende-mas.html">Aprende más<small>Guías de VoiceOver, braille, Siri, la Lupa y leer en voz alta.</small></a>\n'
+              '  <a class="apps" href="pantalla-braille.html">Pantalla Braille<small>Un aparato de puntos que muestra lo que dice VoiceOver.</small></a>\n'
+              '  <a class="apps" href="control-por-boton.html">Control por botón<small>Otra forma de usar el iPhone, para entender a un amigo.</small></a>\n'
+              '  <a class="apps" href="https://apps.apple.com/la/app/ballyland-m%C3%A1gico/id1464505914" target="_blank" rel="noopener">Ballyland Mágico<small>Juego en español para practicar gestos. Hecho para iPad: revisa en la App Store si abre en el iPhone.</small></a>\n'
+              '  <a class="apps" href="para-mama.html">Notas para mamá<small>Cómo acompañar cada lección, la Lupa, apps y ayuda de Apple.</small></a>\n')
     return pagina(SERIE, cuerpo, 'window.ORDEN=' + json.dumps(orden(), ensure_ascii=False) + ';' + INDEX_JS)
 
 MAMA_JS = r"""
@@ -235,14 +253,33 @@ def para_mama():
         return '\n'.join(f'      <li class="lm"><b>Lección {L["num"]}: {html.escape(L["titulo"])}</b><span class="m"><a href="leccion-{L["num"]}-mama.html">Notas para mamá</a> · <a href="{L["apple"][0][1]}" target="_blank" rel="noopener">Guía de Apple</a> · <a href="leccion-{L["num"]}.html">La lección de ella</a></span></li>' for L in Ls)
     niveles = ''.join(f'  <section class="lvl" aria-labelledby="n{k}">\n    <h2 id="n{k}">{html.escape(nombre)}</h2>\n    <ol>\n{lista(Ls)}\n    </ol>\n  </section>\n'
                       for k, (nombre, Ls) in enumerate(NIVELES, 1))
-    cuerpo = (f'  <h1>Para mamá</h1>\n  <p class="lede">{SERIE}: notas de cada lección y todo lo que necesitas para acompañarla. La página de ella quedó solo con sus lecciones, para que con VoiceOver llegue rápido.</p>\n'
+    areas = ('  <nav class="areas" aria-label="Secciones">'
+              '<a href="../iphone-y-ios/">iPhone y iOS</a>'
+              '<a href="./" aria-current="page">Toca, escucha y aprende</a>'
+              '<a href="../libreria.html">Mi librería</a></nav>\n')
+    cuerpo = (areas +
+              f'  <h1>Notas para mamá</h1>\n'
+              '  <p class="lede">Esto es para ti. Cada lección de ella tiene una nota: de qué trata, qué preparar y cómo acompañarla. Empieza por la lección 1. La página de ella quedó solo con sus lecciones, para que con VoiceOver llegue rápido.</p>\n'
+              '  <section class="help" aria-labelledby="atora"><h2 id="atora">Si te atoras</h2>'
+              '<p>Tres clics al botón lateral, o di: Oye Siri, desactiva VoiceOver.</p>'
+              '<p><a href="voiceover.html">Abrir Encender y apagar VoiceOver</a></p></section>\n'
               + VO_BOX + ENC_BOX + niveles + AYUDA_APPLE + MAMA_SERIE +
-              '  <a class="apps" href="apps.html">Apps recomendadas<small>Las mejores apps para personas con discapacidad visual, y cómo elegir una nueva.</small></a>\n'
+              '  <a class="apps" href="apps.html">Apps recomendadas<small>Qué probar primero, incluida la Práctica de VoiceOver y Ballyland Mágico.</small></a>\n'
+              '  <a class="apps" href="aprende-mas.html">Aprende más<small>Guías de Apple en español, y páginas en inglés marcadas.</small></a>\n'
+              '  <section class="help"><h2>Si quieres saber más</h2>'
+              '<p>En español.</p>'
+              '<p><a href="https://www.apple.com/mx/accessibility/">Apple México: Accesibilidad</a></p>'
+              '<p><a href="https://support.apple.com/es-us/guide/iphone/iph3e2e415f/ios">Apple: activar y practicar con VoiceOver</a></p>'
+              '<p><a href="https://educacion.once.es/tiflotecnologia/3-ayudas-tecnicas-acceso-a-la-informacion/3-2-ordenador/3-2-1-accesibilidad-sin-vision-a-los-sistemas/3-2-1-a-lectores-de-pantalla/voiceover-2">ONCE, España: VoiceOver</a></p>'
+              '<p>En inglés. El traductor de Safari puede ayudar.</p>'
+              '<p><a href="https://www.perkins.org/resource/getting-started-voiceover-ipad/" lang="en">Perkins: Getting Started with VoiceOver</a>. Habla de iPad. Los gestos son los mismos en el iPhone.</p>'
+              '<p><a href="https://hadleyhelps.org/workshops/listen-with-voiceover-series" lang="en">Hadley: Listen with VoiceOver</a>. Videos cortos.</p>'
+              '<p><a href="https://www.applevis.com/guides/beginners-guide-using-ios-voiceover" lang="en">AppleVis: guía para empezar</a>.</p></section>\n'
               '  <section class="help" aria-labelledby="pr"><h2 id="pr">Su progreso y sus premios</h2>'
               '<p>Cada lección guarda en su iPhone dónde se quedó, cuántas estrellas ganó y si la terminó. Al terminar una lección gana un sonido para «Mis sonidos». Al terminar todo, su diploma. Las lecciones suenan al acertar y al terminar; ella puede apagar esos sonidos en «Mis sonidos». Si el iPhone está en silencio, quizá no se oigan.</p>'
               '<p><b>Mensajes con tu voz:</b> graben un saludo y una felicitación para una lección y pónganlos en la carpeta <code>voces/</code> con los nombres <code>hola-N.m4a</code> y <code>fin-N.m4a</code> (N es el número de la lección). La lección muestra un botón «Un mensaje para ti».</p>'
               '<p><button type="button" class="danger" id="borrar">Borrar el progreso de este iPhone</button></p></section>\n')
-    return atras(pagina(f'Para mamá · {SERIE}', cuerpo, MAMA_JS), './', 'lecciones de ella')
+    return atras(pagina(f'Notas para mamá · {SERIE}', cuerpo, MAMA_JS))
 
 SONIDOS_JS = r"""
 (function(){
@@ -268,7 +305,7 @@ SONIDOS_JS = r"""
 def sonidos():
     cuerpo = ('  <h1>Mis sonidos</h1>\n  <p class="lede" id="cuenta">Cada lección que terminas te da un sonido nuevo.</p>\n'
               '  <button type="button" class="tog" id="tog">Sonidos de premio</button>\n  <ol id="lista"></ol>\n')
-    return atras(pagina(f'Mis sonidos · {SERIE}', cuerpo, SONIDOS_JS), './', 'mis lecciones')
+    return atras(pagina(f'Mis sonidos · {SERIE}', cuerpo, SONIDOS_JS))
 
 DIPLOMA_JS = r"""
 (function(){
@@ -294,13 +331,13 @@ def diploma():
               '    <p id="est"></p>\n    <p>Ya sabes usar tu iPhone con tus oídos y tus manos. ¡Felicidades!</p>\n'
               '    <button type="button" class="tog" id="fan">Escuchar la fanfarria</button>\n  </section>\n'
               '  <section id="falta">\n    <h1 id="fh">Tu diploma</h1>\n    <p class="lede">Termina estas lecciones y repasos para ganarlo:</p>\n    <ol id="fl"></ol>\n  </section>\n')
-    return atras(pagina(f'Mi diploma · {SERIE}', cuerpo, 'window.ORDEN=' + json.dumps(orden(), ensure_ascii=False) + ';' + DIPLOMA_JS), './', 'mis lecciones')
+    return atras(pagina(f'Mi diploma · {SERIE}', cuerpo, 'window.ORDEN=' + json.dumps(orden(), ensure_ascii=False) + ';' + DIPLOMA_JS))
 
 def apps():
     secs = []
     for k, (h, parts) in enumerate(APPS['secciones']):
         secs.append(f'  <section class="sec say" style="--k:var(--c{k%6+1})">\n    <h2>{h}</h2>\n    ' + '\n    '.join(parts) + '\n  </section>\n')
-    return (HEAD + f'<title>{APPS["titulo"]} · {SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="mama.css">\n<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>\n</head><body>\n<main class="wrap">\n'
+    return (HEAD + f'<title>{APPS["titulo"]} · {SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="mama.css">\n<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>\n</head><body>\n<main id="contenido" class="wrap">\n'
             f'  <p class="kicker">{SERIE} · Para mamá</p>\n  <h1>{APPS["titulo"]} para personas con discapacidad visual</h1>\n\n' + VOICE + '\n' + '\n'.join(secs) +
             '\n  <nav class="end" aria-label="Más">\n    <a href="./"><small>Inicio</small>Todas las lecciones</a>\n    <a class="next" href="leccion-12-mama.html"><small>Notas</small>Lección 12: Apps que te ayudan</a>\n  </nav>\n</main>\n<script src="mama.js"></script>\n</body></html>\n')
 
@@ -309,27 +346,41 @@ def redirect(t):
             f'<title>{SERIE}</title>\n<meta http-equiv="refresh" content="0; url={t}">\n<link rel="canonical" href="{t}">\n'
             f'<script>location.replace("{t}"+location.hash)</script>\n</head><body><p><a href="{t}">{SERIE}</a></p></body></html>\n')
 
-def atras(s, href, label):
-    """Barra de arriba con un botón grande «‹ Atrás» que siempre lleva un nivel arriba."""
-    bar = ('<nav class="atras" aria-label="Regresar" style="max-width:760px;margin:0 auto;padding:max(12px,env(safe-area-inset-top,0px)) 16px 4px">'
-           f'<a href="{href}" onclick="if(document.referrer.indexOf(location.origin)===0&&history.length>1){{history.back();return false}}" style="display:inline-flex;align-items:center;min-height:56px;padding:8px 22px;border-radius:999px;'
+def atras(s):
+    """‹ Atrás siempre abre el inicio de Noemi. Sin history.back."""
+    bar = ('<a class="skip" href="#contenido">Saltar al contenido</a>\n'
+           '<nav class="atras" aria-label="Regresar" style="max-width:760px;margin:0 auto;padding:max(12px,env(safe-area-inset-top,0px)) 16px 4px">'
+           '<a href="../index.html" style="display:inline-flex;align-items:center;min-height:56px;padding:8px 22px;border-radius:999px;'
            'border:3px solid #cbd5e1;background:#fff;color:#14213d;font:700 22px/1.1 \'Atkinson Hyperlegible\',Verdana,system-ui,sans-serif;text-decoration:none">'
-           f'‹ Atrás<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">: {label}</span></a></nav>\n')
+           '‹ Atrás<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">: inicio de Noemi</span></a></nav>\n')
     return s.replace('<body>\n', '<body>\n' + bar, 1)
+
+def guias():
+    for G in GUIAS:
+        secs = []
+        for k, (h, parts) in enumerate(G['secciones']):
+            secs.append(f'  <section class="sec say" style="--k:var(--c{k%6+1})">\n    <h2>{h}</h2>\n    ' + '\n    '.join(parts) + '\n  </section>\n')
+        nav = '\n'.join(f'    <a href="{href}">{html.escape(texto)}</a>' for texto, href in G['nav'])
+        pag = (HEAD + f'<title>{html.escape(G["titulo"])} · {SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="mama.css">\n<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>\n</head><body>\n<main id="contenido" class="wrap">\n'
+               f'  <p class="kicker">{html.escape(G["kicker"])}</p>\n  <h1>{html.escape(G["titulo"])}</h1>\n  <p class="vo-sum">{G["sumario"]}</p>\n'
+               + '\n'.join(secs) +
+               f'\n  <nav class="end" aria-label="Más">\n{nav}\n  </nav>\n</main>\n</body></html>\n')
+        open(f'{OUT}/{G["archivo"]}', 'w').write(atras(pag))
 
 for L in LECCIONES:
     open(f'{OUT}/leccion-{L["num"]}.html', 'w').write(leccion(L))
-    open(f'{OUT}/leccion-{L["num"]}-mama.html', 'w').write(atras(mama(L), './', 'todas las lecciones'))
-open(f'{OUT}/index.html', 'w').write(atras(index(), '../', 'inicio de Noemi'))
+    open(f'{OUT}/leccion-{L["num"]}-mama.html', 'w').write(atras(mama(L)))
+open(f'{OUT}/index.html', 'w').write(atras(index()))
 open(f'{OUT}/para-mama.html', 'w').write(para_mama())
 open(f'{OUT}/sonidos.html', 'w').write(sonidos())
 open(f'{OUT}/diploma.html', 'w').write(diploma())
 for k, (nombre, Ls) in enumerate(NIVELES, 1):
     open(f'{OUT}/repaso-{k}.html', 'w').write(repaso(k, nombre, Ls))
-open(f'{OUT}/apps.html', 'w').write(atras(apps(), './', 'todas las lecciones'))
-open(f'{OUT}/voiceover.html', 'w').write(atras(voiceover(), './', 'todas las lecciones'))
-open(f'{OUT}/lupa.html', 'w').write(atras(lupa(), './', 'todas las lecciones'))
+open(f'{OUT}/apps.html', 'w').write(atras(apps()))
+open(f'{OUT}/voiceover.html', 'w').write(atras(voiceover()))
+open(f'{OUT}/lupa.html', 'w').write(atras(lupa()))
 open(f'{OUT}/leccion-1-padres.html', 'w').write(redirect('leccion-1-mama.html'))
 for i, P in enumerate(ENC):
-    open(f'{OUT}/{P[0]}', 'w').write(atras(encontrar(i), 'para-mama.html' if i == 0 else 'encontrar.html', 'para mamá' if i == 0 else 'cómo encontrar contenido'))
+    open(f'{OUT}/{P[0]}', 'w').write(atras(encontrar(i)))
+guias()
 print('ok')

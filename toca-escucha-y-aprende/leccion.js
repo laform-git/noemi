@@ -4,7 +4,7 @@
    Nivel a: un botón gigante. Nivel b: Atrás y Siguiente. Nivel c: menú de burbujas, Atrás, Siguiente y Menú.
    El progreso (dónde se quedó, estrellas, terminada) se guarda en el iPhone con toca.js, y cada acierto suena. */
 (function(){
-  var L=window.LECCION, app=document.getElementById('app'), T=window.TOCA||{get:function(){return{}},set:function(){},play:function(){},playCol:function(){},colName:function(){return''}};
+  var L=window.LECCION, app=document.getElementById('contenido'), T=window.TOCA||{get:function(){return{}},set:function(){},play:function(){},playCol:function(){},colName:function(){return''}};
   document.body.classList.add('nivel-'+L.nivel);
   var C=L.nivel==='c', KEY=L.clave||String(L.num), ROT=L.rotulo||('Lección '+L.num);
 

@@ -7,7 +7,7 @@ body{background:#fff;color:var(--fg);font-family:var(--font);margin:0;line-heigh
 button,select{font-family:var(--font);cursor:pointer}
 button:focus-visible,select:focus-visible,a:focus-visible{outline:4px solid var(--sky);outline-offset:3px}
 .kicker{font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sky);margin:0}
-h1{font-size:clamp(28px,6.6vw,38px);line-height:1.15;margin:4px 0 18px}
+h1{font-size:2rem;line-height:1.15;margin:4px 0 18px}
 .all{width:100%;min-height:84px;border:none;border-radius:20px;background:var(--sun);color:var(--sun-ink);font-size:25px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:12px}
 .all.playing{background:var(--fg);color:#fff}
 .voice{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;margin:12px 0 26px;font-size:17px}
@@ -16,12 +16,12 @@ h1{font-size:clamp(28px,6.6vw,38px);line-height:1.15;margin:4px 0 18px}
 .voice button{min-height:50px;border-radius:12px;border:2px solid var(--sky);background:#fff;color:var(--sky);font-size:16px;font-weight:700;padding:0 14px}
 .voice .hint{grid-column:1/-1;font-size:15px;color:var(--muted);margin:0}
 .sec{position:relative;border-top:6px solid var(--k);border-radius:4px 4px 16px 16px;box-shadow:0 0 0 1px var(--line) inset;padding:16px 18px 12px;margin-bottom:18px}
-.sec h2{color:var(--k);font-size:23px;margin:0 72px 8px 0;min-height:52px;display:flex;align-items:center}
-.spk{position:absolute;top:12px;right:12px;width:58px;height:58px;border-radius:50%;border:2px solid var(--line);background:#fff;color:var(--sky);display:grid;place-items:center}
-.spk svg{width:55%;height:55%}
+.sec h2{color:var(--k);font-size:1.35rem;margin:0 0 8px;min-height:44px;display:flex;align-items:center}
+.spk{position:static;width:auto;min-height:44px;height:auto;border-radius:999px;border:2px solid var(--line);background:#fff;color:var(--sky);display:inline-flex;align-items:center;gap:8px;padding:8px 14px;margin:0 0 10px;font-weight:700;font-size:1rem}
+.spk svg{width:22px;height:22px}
 .spk.on{background:var(--sun);border-color:var(--sun)}
 .reading{background:#fff8d6}
-p,li{font-size:19px}
+p,li{font-size:1.2rem}
 p{margin:0 0 10px}
 ul{margin:4px 0 8px;padding-left:22px}
 li{margin:6px 0}
@@ -72,8 +72,23 @@ a.toca{display:block;border-radius:16px;padding:16px;font-size:21px;font-weight:
 a.toca small{display:block;font-size:16px;font-weight:400}
 .help{font-size:17px;color:var(--muted)}
 .help a{color:var(--sky);font-weight:700}
+.skip{position:absolute;left:8px;top:8px;padding:12px 16px;background:#1d4ed8;color:#fff;font-weight:700;border-radius:12px;z-index:30;transform:translateY(-200%);text-decoration:none}
+.skip:focus{transform:none}
+.areas{display:grid;gap:8px;margin:0 0 18px}
+.areas a{display:flex;align-items:center;min-height:52px;padding:10px 14px;border-radius:14px;font-weight:700;text-decoration:none;background:#fff;color:#1d4ed8;box-shadow:inset 0 0 0 3px #1d4ed8}
+.areas a[aria-current="page"]{background:#1d4ed8;color:#fff}
+.trio{display:grid;gap:10px;margin:16px 0 20px}
+.trio a{display:flex;align-items:center;justify-content:center;min-height:64px;padding:12px 16px;border-radius:18px;font-size:1.35rem;font-weight:700;text-decoration:none;text-align:center}
+.trio a.ant{background:#fff;color:#14213d;box-shadow:inset 0 0 0 3px #14213d}
+.trio a.ini{background:#0f7a4a;color:#fff}
+.trio a.sig{background:#1d4ed8;color:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+a.empieza{display:block;border-radius:18px;padding:18px;margin:0 0 16px;text-decoration:none;background:#ffd23f;color:#3d2d00;font-weight:700;font-size:1.4rem;min-height:64px}
+a.empieza small{display:block;font-weight:400;font-size:1.05rem;margin-top:4px}
+.how a{color:var(--sky);font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{
-  .all,.voice,.spk,.pdf,.end,.tt-bar{display:none!important}
+  .all,.voice,.spk,.pdf,.end,.tt-bar,.trio,.areas,.skip,.atras{display:none!important}
   body{background:#fff}
   .sec{break-inside:avoid;box-shadow:0 0 0 1px #ccc inset}
   a{color:#14213d!important;text-decoration:none}
