@@ -20,14 +20,14 @@
   function stop(){ if(synth) synth.cancel(); queue=[]; playingAll=false; current=null; marks(); setAll(false); }
   function speak(t,el,done){ if(!synth){ if(done) done(); return; }
     var u=new SpeechSynthesisUtterance(t), v=voice(); u.lang=v?v.lang:'es-MX'; if(v) u.voice=v;
-    u.onstart=function(){ marks(); if(el){ el.classList.add('reading'); el.querySelector('.spk').classList.add('on'); if(playingAll){ try{el.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'})}catch(e){el.scrollIntoView()} } } };
+    u.onstart=function(){ marks(); if(el){ el.classList.add('reading'); var s=el.querySelector('.spk'); if(s) s.classList.add('on'); } };
     u.onend=function(){ if(el){ el.classList.remove('reading'); el.querySelector('.spk').classList.remove('on'); } if(done) done(); };
     synth.speak(u); }
   document.querySelectorAll('.say').forEach(function(el){
-    var b=document.createElement('button'); b.type='button'; b.className='spk'; b.innerHTML=SPK;
-    b.setAttribute('aria-label','Escuchar: '+el.querySelector('h2').textContent);
+    var b=document.createElement('button'); b.type='button'; b.className='spk'; b.innerHTML=SPK+'<span>Oír</span>';
+    b.setAttribute('aria-label','Oír esta parte: '+el.querySelector('h2').textContent);
     b.addEventListener('click',function(){ var same=current===el; stop(); if(same) return; current=el; speak(text(el),el,function(){current=null}); });
-    el.appendChild(b); });
+    var h2=el.querySelector('h2'); if(h2) h2.insertAdjacentElement('afterend', b); else el.appendChild(b); });
   function next(){ if(!playingAll) return; var el=queue.shift(); if(!el){ stop(); return; } current=el; speak(text(el),el,next); }
   document.getElementById('all').addEventListener('click',function(){ if(playingAll){ stop(); return; } stop(); queue=Array.prototype.slice.call(document.querySelectorAll('.say')); playingAll=true; setAll(true); next(); });
   document.getElementById('probar').addEventListener('click',function(){ stop(); speak('Hola. Así suena esta voz.',null); });

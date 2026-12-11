@@ -14,43 +14,99 @@
 :root{color-scheme:light dark;--bg:#fff;--fg:#14213d;--muted:#4a5568}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1115;--fg:#f1f3f7;--muted:#a9b1bf}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:400 20px/1.45 "Atkinson Hyperlegible",Verdana,system-ui,sans-serif}
-.wrap{max-width:720px;margin:0 auto;padding:max(20px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 60px max(16px,env(safe-area-inset-left))}
-h1{font-size:44px;line-height:1.05;margin:0 0 20px}
-section{border-radius:26px;padding:18px;margin:0 0 22px}
-section h2{font-size:30px;line-height:1.1;margin:0 0 14px}
+html{font-size:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1.25rem/1.45 "Atkinson Hyperlegible",Verdana,system-ui,sans-serif}
+.wrap{max-width:40rem;margin:0 auto;padding:max(1.25rem,env(safe-area-inset-top)) max(1rem,env(safe-area-inset-right)) 3.5rem max(1rem,env(safe-area-inset-left))}
+.skip{position:absolute;left:.5rem;top:.5rem;padding:.75rem 1rem;background:#1d4ed8;color:#fff;font-weight:700;border-radius:.75rem;z-index:30;transform:translateY(-200%);text-decoration:none}
+.skip:focus{transform:none}
+.topnav{display:grid;gap:.5rem;margin:0 0 1.25rem}
+.topnav a{display:flex;align-items:center;min-height:3rem;padding:.7rem 1rem;border-radius:1rem;font-weight:700;text-decoration:none;background:#fff;color:#1d4ed8;box-shadow:inset 0 0 0 3px #1d4ed8}
+h1{font-size:2.4rem;line-height:1.05;margin:0 0 1rem}
+h2{font-size:1.7rem;line-height:1.15;margin:0 0 .8rem}
+h3{font-size:1.25rem;margin:1rem 0 .4rem}
+section{border-radius:1.4rem;padding:1.1rem;margin:0 0 1.3rem}
+.empieza{background:#fff;color:var(--fg);box-shadow:inset 0 0 0 3px #14213d}
 .mama{background:#e8effd;color:#14213d}
 .noemi{background:#fff4c7;color:#3d2d00}
 .lib{background:#e6f6ee;color:#0b4f31}
-a.big{display:block;min-height:120px;border-radius:20px;padding:20px;margin:0 0 12px;text-decoration:none;color:#fff;font-weight:700;font-size:32px;line-height:1.15}
-a.big small{display:block;font-weight:400;font-size:19px;margin-top:6px;opacity:.95}
-a.mid{display:block;min-height:76px;border-radius:16px;padding:14px 18px;margin:0 0 10px;text-decoration:none;font-weight:700;font-size:23px;line-height:1.2;background:#fff;color:#1d4ed8;box-shadow:0 0 0 3px #1d4ed8 inset}
-a.mid small{display:block;font-weight:400;font-size:17px;color:#4a5568}
+p{margin:.4rem 0 .7rem}
+ol{margin:.2rem 0 .6rem;padding-left:1.3rem}
+li{margin:.35rem 0}
+a.big{display:block;min-height:6.5rem;border-radius:1.2rem;padding:1.1rem;margin:0 0 .75rem;text-decoration:none;color:#fff;font-weight:700;font-size:1.7rem;line-height:1.15}
+a.big small{display:block;font-weight:400;font-size:1.05rem;margin-top:.35rem;opacity:.95}
+a.mid{display:block;min-height:4.4rem;border-radius:1rem;padding:.9rem 1rem;margin:0 0 .6rem;text-decoration:none;font-weight:700;font-size:1.2rem;line-height:1.2;background:#fff;color:#1d4ed8;box-shadow:inset 0 0 0 3px #1d4ed8}
+a.mid small{display:block;font-weight:400;font-size:1rem;color:#4a5568}
 .b-mama{background:#1d4ed8}.b-noemi{background:#b45309}.b-lib{background:#0f7a4a}
-a:last-child{margin-bottom:0}
 a:focus-visible{outline:4px solid #1d4ed8;outline-offset:3px}
+footer{font-size:1rem;color:var(--muted)}
+footer a{color:#1d4ed8;font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<main class="wrap">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="wrap">
+  <nav class="topnav" aria-label="Secciones">
+    <a href="#iphone">iPhone y iOS</a>
+    <a href="#toca">Toca, escucha y aprende</a>
+    <a href="#libreria">Mi librería</a>
+  </nav>
+</header>
+<main id="contenido" class="wrap">
   <h1>Noemi</h1>
 
-  <section class="mama" aria-labelledby="h-mama">
-    <h2 id="h-mama">Mamá</h2>
-    <a class="big b-mama" href="iphone-y-ios/">iPhone y iOS<small>Clases de iPhone para mamá, desde cero.</small></a>
-    <a class="mid" href="toca-escucha-y-aprende/para-mama.html">Notas para mamá<small>Cómo acompañar cada lección de Noemi.</small></a>
-    <a class="mid" href="toca-escucha-y-aprende/encontrar.html">Cómo encontrar contenido para Noemi<small>Audible, Podcasts, Spotify, YouTube y audiolibros gratis.</small></a>
+  <section class="empieza" aria-labelledby="h-empieza">
+    <h2 id="h-empieza">Empieza aquí</h2>
+    <h3>Para ti, mamá</h3>
+    <p>Puedes hacerlo sola. Un paso por día. Este es el orden.</p>
+    <ol>
+      <li><a href="iphone-y-ios/leccion-30.html">iPhone y iOS, paso 1.</a> Aprendes a tocar la página, bajar, y usar Siguiente, Anterior e Inicio.</li>
+      <li><a href="toca-escucha-y-aprende/leccion-1.html">Toca, escucha y aprende, lección 1.</a> La haces con ella. Las notas están en Notas para mamá.</li>
+      <li><a href="libreria.html">Mi librería.</a> Elijan un cuento. Si califican, miren Audio libros de BARD.</li>
+    </ol>
+    <h3>Para ti, Noemi</h3>
+    <p>Con mamá al lado. El mismo orden.</p>
+    <ol>
+      <li><a href="iphone-y-ios/">iPhone y iOS.</a> Mamá empieza por el paso 1.</li>
+      <li><a href="toca-escucha-y-aprende/leccion-1.html">Toca, escucha y aprende.</a> Tu lección 1.</li>
+      <li><a href="libreria.html">Mi librería.</a> Elige un cuento.</li>
+    </ol>
   </section>
 
-  <section class="noemi" aria-labelledby="h-noemi">
-    <h2 id="h-noemi">Noemi</h2>
-    <a class="big b-noemi" href="toca-escucha-y-aprende/">Toca, escucha y aprende<small>Mis lecciones de iPhone con VoiceOver.</small></a>
+  <section class="mama" id="iphone" aria-labelledby="h-iphone">
+    <h2 id="h-iphone">iPhone y iOS</h2>
+    <p>Para ti, mamá. Clases desde cero, en tu iPhone. Empieza por el paso 1.</p>
+    <a class="big b-mama" href="iphone-y-ios/leccion-30.html">Empieza aquí: paso 1<small>Cómo usar estas páginas. Tocar, bajar, Siguiente, Anterior e Inicio.</small></a>
+    <a class="mid" href="iphone-y-ios/">Todas las lecciones, en orden<small>De lo más fácil a los ajustes y la seguridad.</small></a>
+    <h3>Si te atoras</h3>
+    <p>Tres clics al botón lateral, o di: Oye Siri, desactiva VoiceOver.</p>
+    <a class="mid" href="toca-escucha-y-aprende/voiceover.html">Encender y apagar VoiceOver<small>Todas las formas, en una página.</small></a>
   </section>
 
-  <section class="lib" aria-labelledby="h-lib">
+  <section class="noemi" id="toca" aria-labelledby="h-toca">
+    <h2 id="h-toca">Toca, escucha y aprende</h2>
+    <p>Para ti, Noemi. Lecciones de iPhone con VoiceOver. Empieza en la lección 1. Mamá puede leer las notas.</p>
+    <a class="big b-noemi" href="toca-escucha-y-aprende/leccion-1.html">Empieza: lección 1<small>¿Qué es la accesibilidad?</small></a>
+    <a class="mid" href="toca-escucha-y-aprende/">Todas mis lecciones<small>22 lecciones, repasos y el diploma.</small></a>
+    <a class="mid" href="toca-escucha-y-aprende/para-mama.html">Notas para mamá<small>Cómo acompañar cada lección.</small></a>
+    <a class="mid" href="toca-escucha-y-aprende/aprende-mas.html">Aprende más<small>VoiceOver, braille, Siri, la Lupa y Ballyland Mágico.</small></a>
+    <h3>Si te atoras</h3>
+    <p>Tres clics al botón lateral, o di: Oye Siri, desactiva VoiceOver.</p>
+  </section>
+
+  <section class="lib" id="libreria" aria-labelledby="h-lib">
     <h2 id="h-lib">Mi librería</h2>
-    <a class="big b-lib" href="libreria.html">Mi librería<small>Cuentos, libros, música, podcasts y lecturas.</small></a>
+    <p>Para ti, Noemi. Cuentos, libros, música y podcasts. Empieza por una sección. Mamá puede buscar títulos nuevos.</p>
+    <a class="big b-lib" href="libreria.html">Abrir Mi librería<small>Toca una sección y elige qué escuchar.</small></a>
+    <a class="mid" href="toca-escucha-y-aprende/encontrar.html">Cómo encontrar contenido<small>Audible, Podcasts, Spotify, YouTube y audiolibros gratis.</small></a>
+    <p>En la librería, la sección Audio libros de BARD es una app gratis del Congreso, si califican.</p>
+    <h3>Si te atoras</h3>
+    <p>Toca Atrás hasta volver aquí. Si un audio no suena, revisa el internet.</p>
   </section>
+
+  <footer>
+    <p><a href="https://support.apple.com/es-us/guide/iphone/iph3e2e415f/ios">Guía de Apple: activar y practicar con VoiceOver</a></p>
+  </footer>
 </main>
 </body>
 </html>

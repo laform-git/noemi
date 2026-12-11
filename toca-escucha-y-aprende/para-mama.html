@@ -1,6 +1,6 @@
 <!doctype html><html lang="es-MX"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Para mamá · Toca, escucha y aprende</title>
+<title>Notas para mamá · Toca, escucha y aprende</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
 <style>
 :root{color-scheme:light;--bg:#fff;--fg:#14213d;--muted:#4a5568;--line:#e2e8f0;--sky:#1d4ed8;--sun:#ffd23f;--ok:#0f7a4a;--pur:#7a3fb8;--org:#F97316;--font:"Atkinson Hyperlegible",Verdana,"Segoe UI",system-ui,sans-serif}
@@ -46,13 +46,19 @@ button.danger{min-height:56px;border-radius:14px;border:2px solid #b42318;backgr
 .diploma p{font-size:24px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 a:focus-visible,button:focus-visible{outline:4px solid var(--sky);outline-offset:3px}
+.skip{position:absolute;left:8px;top:8px;padding:12px 16px;background:#1d4ed8;color:#fff;font-weight:700;border-radius:12px;z-index:30;transform:translateY(-200%);text-decoration:none}.skip:focus{transform:none}
+.areas{display:grid;gap:8px;margin:0 0 16px}.areas a{display:flex;align-items:center;min-height:52px;padding:10px 14px;border-radius:14px;font-weight:700;text-decoration:none;color:#1d4ed8;background:#fff;box-shadow:inset 0 0 0 3px #1d4ed8}.areas a[aria-current="page"]{background:#1d4ed8;color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>
 </head><body>
-<nav class="atras" aria-label="Regresar" style="max-width:760px;margin:0 auto;padding:max(12px,env(safe-area-inset-top,0px)) 16px 4px"><a href="./" onclick="if(document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false}" style="display:inline-flex;align-items:center;min-height:56px;padding:8px 22px;border-radius:999px;border:3px solid #cbd5e1;background:#fff;color:#14213d;font:700 22px/1.1 'Atkinson Hyperlegible',Verdana,system-ui,sans-serif;text-decoration:none">‹ Atrás<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">: lecciones de ella</span></a></nav>
-<main class="wrap">
-  <h1>Para mamá</h1>
-  <p class="lede">Toca, escucha y aprende: notas de cada lección y todo lo que necesitas para acompañarla. La página de ella quedó solo con sus lecciones, para que con VoiceOver llegue rápido.</p>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<nav class="atras" aria-label="Regresar" style="max-width:760px;margin:0 auto;padding:max(12px,env(safe-area-inset-top,0px)) 16px 4px"><a href="../index.html" style="display:inline-flex;align-items:center;min-height:56px;padding:8px 22px;border-radius:999px;border:3px solid #cbd5e1;background:#fff;color:#14213d;font:700 22px/1.1 'Atkinson Hyperlegible',Verdana,system-ui,sans-serif;text-decoration:none">‹ Atrás<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">: inicio de Noemi</span></a></nav>
+<main id="contenido" class="wrap">
+  <nav class="areas" aria-label="Secciones"><a href="../iphone-y-ios/">iPhone y iOS</a><a href="./" aria-current="page">Toca, escucha y aprende</a><a href="../libreria.html">Mi librería</a></nav>
+  <h1>Notas para mamá</h1>
+  <p class="lede">Esto es para ti. Cada lección de ella tiene una nota: de qué trata, qué preparar y cómo acompañarla. Empieza por la lección 1. La página de ella quedó solo con sus lecciones, para que con VoiceOver llegue rápido.</p>
+  <section class="help" aria-labelledby="atora"><h2 id="atora">Si te atoras</h2><p>Tres clics al botón lateral, o di: Oye Siri, desactiva VoiceOver.</p><p><a href="voiceover.html">Abrir Encender y apagar VoiceOver</a></p></section>
   <a class="vo" href="voiceover.html"><span class="t">Encender y apagar VoiceOver</span><span class="s">Tres clics al botón lateral, o «Oye Siri, activa VoiceOver». Aquí están todas las formas.</span></a>
   <a class="vo" href="lupa.html" style="background:#7a3e0f"><span class="t">Cómo usar la Lupa</span><span class="s">Mantén presionado el botón de acción: lee etiquetas, encuentra puertas y personas. Para ella y para mamá.</span></a>
   <a class="vo" href="encontrar.html" style="background:#1d4ed8"><span class="t">Cómo encontrar contenido para Noemi</span><span class="s">Audible, Podcasts, Spotify, YouTube y audiolibros gratis: una página por app.</span></a>
@@ -100,7 +106,9 @@ a:focus-visible,button:focus-visible{outline:4px solid var(--sky);outline-offset
   </section>
   <section class="help" aria-labelledby="ap"><h2 id="ap">Ayuda de Apple</h2><p>Apple tiene guías en español y un equipo de soporte de accesibilidad por teléfono, chat o en tienda: <a href="https://support.apple.com/es-lamr/111749" target="_blank" rel="noopener">cómo pedir ayuda</a> · <a href="https://support.apple.com/es-lamr/guide/iphone/iph3e2e4367/ios" target="_blank" rel="noopener">guía de accesibilidad del iPhone</a>.</p></section>
   <a class="apps" href="../iphone-y-ios/" style="margin-bottom:14px">iPhone y iOS<small>Para mamá: clases de iPhone desde cero, y cómo enseñarle a su hija.</small></a>
-  <a class="apps" href="apps.html">Apps recomendadas<small>Las mejores apps para personas con discapacidad visual, y cómo elegir una nueva.</small></a>
+  <a class="apps" href="apps.html">Apps recomendadas<small>Qué probar primero, incluida la Práctica de VoiceOver y Ballyland Mágico.</small></a>
+  <a class="apps" href="aprende-mas.html">Aprende más<small>Guías de Apple en español, y páginas en inglés marcadas.</small></a>
+  <section class="help"><h2>Si quieres saber más</h2><p>En español.</p><p><a href="https://www.apple.com/mx/accessibility/">Apple México: Accesibilidad</a></p><p><a href="https://support.apple.com/es-us/guide/iphone/iph3e2e415f/ios">Apple: activar y practicar con VoiceOver</a></p><p><a href="https://educacion.once.es/tiflotecnologia/3-ayudas-tecnicas-acceso-a-la-informacion/3-2-ordenador/3-2-1-accesibilidad-sin-vision-a-los-sistemas/3-2-1-a-lectores-de-pantalla/voiceover-2">ONCE, España: VoiceOver</a></p><p>En inglés. El traductor de Safari puede ayudar.</p><p><a href="https://www.perkins.org/resource/getting-started-voiceover-ipad/" lang="en">Perkins: Getting Started with VoiceOver</a>. Habla de iPad. Los gestos son los mismos en el iPhone.</p><p><a href="https://hadleyhelps.org/workshops/listen-with-voiceover-series" lang="en">Hadley: Listen with VoiceOver</a>. Videos cortos.</p><p><a href="https://www.applevis.com/guides/beginners-guide-using-ios-voiceover" lang="en">AppleVis: guía para empezar</a>.</p></section>
   <section class="help" aria-labelledby="pr"><h2 id="pr">Su progreso y sus premios</h2><p>Cada lección guarda en su iPhone dónde se quedó, cuántas estrellas ganó y si la terminó. Al terminar una lección gana un sonido para «Mis sonidos». Al terminar todo, su diploma. Las lecciones suenan al acertar y al terminar; ella puede apagar esos sonidos en «Mis sonidos». Si el iPhone está en silencio, quizá no se oigan.</p><p><b>Mensajes con tu voz:</b> graben un saludo y una felicitación para una lección y pónganlos en la carpeta <code>voces/</code> con los nombres <code>hola-N.m4a</code> y <code>fin-N.m4a</code> (N es el número de la lección). La lección muestra un botón «Un mensaje para ti».</p><p><button type="button" class="danger" id="borrar">Borrar el progreso de este iPhone</button></p></section>
 </main>
 <p class="sr" id="aviso" aria-live="assertive"></p>

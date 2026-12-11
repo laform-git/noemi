@@ -17,6 +17,41 @@
      "titulo": "Encender y apagar VoiceOver",
      "autor": "Todas las formas",
      "enlace": "toca-escucha-y-aprende/voiceover.html"
+    },
+    {
+     "titulo": "Aprende más",
+     "autor": "Guías de VoiceOver, braille y Siri",
+     "enlace": "toca-escucha-y-aprende/aprende-mas.html"
+    },
+    {
+     "titulo": "Pantalla Braille",
+     "autor": "Conectar una pantalla de puntos",
+     "enlace": "toca-escucha-y-aprende/pantalla-braille.html"
+    },
+    {
+     "titulo": "Control por botón",
+     "autor": "Otra forma de usar el iPhone",
+     "enlace": "toca-escucha-y-aprende/control-por-boton.html"
+    }
+   ]
+  },
+  {
+   "nombre": "Audio libros de BARD",
+   "items": [
+    {
+     "titulo": "BARD Mobile, la app",
+     "autor": "Biblioteca del Congreso. Gratis si calificas",
+     "enlace": "https://apps.apple.com/us/app/bard-mobile/id705229586"
+    },
+    {
+     "titulo": "Quién puede usar BARD",
+     "autor": "En inglés. Elegibilidad de NLS",
+     "enlace": "https://www.loc.gov/nls/thatallmayread/eligibility/"
+    },
+    {
+     "titulo": "Libros en español en BARD",
+     "autor": "En inglés. Texas Talking Book Program",
+     "enlace": "https://www.tsl.texas.gov/texastalkingbooks/2025/03/11/bard-spanish/"
     }
    ]
   },
