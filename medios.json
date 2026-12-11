@@ -11337,6 +11337,16 @@
    ]
   },
   {
+   "nombre": "Música en Spotify",
+   "items": [
+    {"titulo": "Cri-Cri, el grillo cantor", "autor": "Canciones clásicas de México para niños", "enlace": "https://open.spotify.com/album/0Nq6Qgoc8lRaZQAbx5RTYy"},
+    {"titulo": "Música católica para niños", "autor": "Canciones para rezar y cantar", "enlace": "https://open.spotify.com/playlist/5FEhpushlbpueUsg6aOOLp"},
+    {"titulo": "Villancicos para niños", "autor": "Canciones de Navidad en español", "enlace": "https://open.spotify.com/playlist/7k7UrKXkc5bIUr2OKanvcC"},
+    {"titulo": "Música clásica para niños", "autor": "Piezas famosas y divertidas", "enlace": "https://open.spotify.com/playlist/2VgTprqaE6UIMFc5BcoNfa"},
+    {"titulo": "Piano: Ludovico Einaudi", "autor": "Lo mejor, en la lista oficial", "enlace": "https://open.spotify.com/playlist/5aFhzstqyUPMzW733NVvlG"}
+   ]
+  },
+  {
    "nombre": "Podcasts",
    "items": [
     {
