@@ -1,5 +1,9 @@
 # Noemi · medios (notes for Claude)
-- Public repo with GitHub Pages: https://laform-git.github.io/noemi/ . Player = index.html, list = medios.json.
+- Public repo with GitHub Pages: https://laform-git.github.io/noemi/ . ONE link for everything Noemi (Oscar 261210).
+- Hub = index.html: three big sections, top to bottom: Mamá (iphone-y-ios/, Notas para mamá, Cómo encontrar contenido) · Noemi (toca-escucha-y-aprende/) · Mi librería (libreria.html). No Atrás on the hub: it is her top level.
+- Player = libreria.html, list = medios.json. Its «Atrás» at the top level goes to the hub (./).
+- Series moved here from the Study Library (261210); old URLs there are redirect stubs. Build: python3 toca-escucha-y-aprende/_fuente/build.py toca-escucha-y-aprende · python3 iphone-y-ios/_fuente/build.py iphone-y-ios (PDFs: node iphone-y-ios/_fuente/pdf.js). Never hand-edit their .html. lib/tech-theme.js is a copy from the Study Library.
+- Shared editing: other AI sessions (e.g. Grok) may push here. Always git pull before editing and before pushing; follow every rule in this file.
 - Only Oscar's own recordings or free content. Never copyrighted files (Bishop Barron / Word on Fire, Audible, purchased music): those go as links ("enlace") or in the private iCloud folder.
 - Add media: file in audio/ or video/ (under 100 MB each; keep the repo under ~1 GB), then one line in medios.json: {"titulo": "...", "archivo": "audio/nombre.mp3"} or {"titulo": "...", "enlace": "https://..."}.
 - Titles in Spanish, short, clear: VoiceOver reads them as buttons.

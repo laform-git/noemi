@@ -26,7 +26,7 @@
     if(i<0||i>=pags.length) return;
     pags.forEach(function(p,k){p.hidden=k!==i}); menu.hidden=true; pager.hidden=false;
     ant.hidden=i===0; sig.textContent = i===0 ? 'Empezar' : (i===pags.length-1 ? 'Volver a Mi librería' : 'Siguiente');
-    sig.onclick = i===pags.length-1 ? function(){location.href='../'} : function(){go(i+1)};
+    sig.onclick = i===pags.length-1 ? function(){location.href='../libreria.html'} : function(){go(i+1)};
     ant.onclick=function(){go(i-1)};
     var h=pags[i].querySelector('.bloque');
     try{localStorage.setItem(key,i)}catch(e){}

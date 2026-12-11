@@ -6,17 +6,17 @@
     {
      "titulo": "Toca, escucha y aprende",
      "autor": "Mis lecciones de iPhone",
-     "enlace": "../toca-escucha-y-aprende/"
+     "enlace": "toca-escucha-y-aprende/"
     },
     {
      "titulo": "Cómo usar la Lupa",
      "autor": "Leer etiquetas, encontrar puertas",
-     "enlace": "../toca-escucha-y-aprende/lupa.html"
+     "enlace": "toca-escucha-y-aprende/lupa.html"
     },
     {
      "titulo": "Encender y apagar VoiceOver",
      "autor": "Todas las formas",
-     "enlace": "../toca-escucha-y-aprende/voiceover.html"
+     "enlace": "toca-escucha-y-aprende/voiceover.html"
     }
    ]
   },
